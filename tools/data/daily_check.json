@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T15:50:06",
+  "updated_at": "2026-11-29T21:30:05",
   "total": {
     "current": {
       "rounds": 8,
@@ -15,6 +15,106 @@
     }
   },
   "rounds": [
+    {
+      "week": "2026-11-30",
+      "current": {
+        "rows": [
+          {
+            "code": "005490",
+            "name": "POSCO홀딩스",
+            "slot": "main",
+            "planned": true,
+            "slot_label": "메인"
+          },
+          {
+            "code": "010130",
+            "name": "고려아연",
+            "slot": "rank2",
+            "planned": true,
+            "slot_label": "서브 · 같은섹터2"
+          },
+          {
+            "code": "103140",
+            "name": "풍산",
+            "slot": "rank3",
+            "planned": true,
+            "slot_label": "서브 · 같은섹터3"
+          }
+        ],
+        "avg": {},
+        "result": null
+      },
+      "extra": {
+        "sectors": [
+          "원자력",
+          "방산"
+        ],
+        "rows": [
+          {
+            "code": "103140",
+            "name": "풍산",
+            "sector": "방산",
+            "icon": "🛡️",
+            "kind": "both",
+            "new": true
+          },
+          {
+            "code": "079550",
+            "name": "LIG디펜스앤에어로스페이스",
+            "sector": "방산",
+            "icon": "🛡️",
+            "kind": "nps",
+            "new": true
+          },
+          {
+            "code": "015760",
+            "name": "한국전력",
+            "sector": "원자력",
+            "icon": "⚛️",
+            "kind": "div",
+            "new": true
+          },
+          {
+            "code": "051600",
+            "name": "한전KPS",
+            "sector": "원자력",
+            "icon": "⚛️",
+            "kind": "div",
+            "new": true
+          },
+          {
+            "code": "052690",
+            "name": "한전기술",
+            "sector": "원자력",
+            "icon": "⚛️",
+            "kind": "div",
+            "new": true
+          }
+        ],
+        "dropped": [
+          "이엘씨",
+          "매커스",
+          "LX세미콘",
+          "두산테스나",
+          "심텍"
+        ],
+        "avg": {},
+        "result": null
+      },
+      "bench": [
+        {
+          "code": "KS11",
+          "name": "코스피"
+        },
+        {
+          "code": "KQ11",
+          "name": "코스닥"
+        }
+      ],
+      "days": [],
+      "status": "대기",
+      "bench_result": {}
+    },
     {
       "week": "2026-11-23",
       "current": {
