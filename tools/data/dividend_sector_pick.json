@@ -1,141 +1,147 @@
 {
-  "generated_at": "2026-11-22T21:00:04",
-  "week": "2026-11-23",
+  "generated_at": "2026-11-29T21:00:06",
+  "week": "2026-11-30",
   "window": {
-    "from": "2026-10-26",
-    "to": "2026-11-20",
+    "from": "2026-11-02",
+    "to": "2026-11-27",
     "trading_days": 20
   },
-  "dividend_as_of": "2026-11-22T20:12:21",
-  "nps_as_of": "2026-11-22T19:31:34",
+  "dividend_as_of": "2026-11-29T20:12:12",
+  "nps_as_of": "2026-11-29T19:32:39",
   "trend": [
-    {
-      "sector": "엔터",
-      "icon": "🎤",
-      "score": 28.7,
-      "days_up": 3
-    },
-    {
-      "sector": "반도체",
-      "icon": "🔲",
-      "score": 25.7,
-      "days_up": 7
-    },
     {
       "sector": "보안",
       "icon": "🔒",
-      "score": 22.8,
-      "days_up": 9
+      "score": 39.0,
+      "days_up": 8
     },
     {
-      "sector": "전력설비",
-      "icon": "⚡",
-      "score": 15.1,
-      "days_up": 3
-    },
-    {
-      "sector": "2차전지",
-      "icon": "🔋",
-      "score": 10.0,
+      "sector": "엔터",
+      "icon": "🎤",
+      "score": 26.0,
       "days_up": 4
     },
     {
       "sector": "우주항공",
       "icon": "🛰️",
-      "score": 9.8,
+      "score": 24.0,
+      "days_up": 4
+    },
+    {
+      "sector": "반도체",
+      "icon": "🔲",
+      "score": 17.8,
+      "days_up": 6
+    },
+    {
+      "sector": "로봇",
+      "icon": "🦾",
+      "score": 16.6,
+      "days_up": 2
+    },
+    {
+      "sector": "제약/바이오",
+      "icon": "💊",
+      "score": 14.9,
       "days_up": 3
     }
   ],
   "sectors_used": [
-    "반도체",
-    "보안"
+    "원자력",
+    "방산"
   ],
   "picks": [
     {
-      "code": "222800",
-      "name": "심텍",
-      "sector": "반도체",
-      "icon": "🔲",
-      "kind": "nps",
+      "code": "103140",
+      "name": "풍산",
+      "sector": "방산",
+      "icon": "🛡️",
+      "kind": "both",
       "core": true,
-      "dividend_yield": null,
-      "nps_stake": 7.14,
-      "nps_change": 1.05,
+      "dividend_yield": 3.75,
+      "nps_stake": 8.22,
+      "nps_change": 1.04,
       "nps_date": "20261002",
-      "reason": "반도체용 인쇄회로기판 · 국민연금 지분 7.14%로 +1.05%p 늘림 (10/02 공시)",
-      "new": false
-    },
-    {
-      "code": "131970",
-      "name": "두산테스나",
-      "sector": "반도체",
-      "icon": "🔲",
-      "kind": "nps",
-      "core": true,
-      "dividend_yield": null,
-      "nps_stake": 5.1,
-      "nps_change": 0.18,
-      "nps_date": "20261002",
-      "reason": "반도체 테스트 · 국민연금 지분 5.10%로 +0.18%p 늘림 (10/02 공시)",
+      "reason": " · 국민연금 지분 8.22%로 +1.04%p 늘림 (10/02 공시) · 섹터 배당주 3개 중 배당률 1위",
       "new": true
     },
     {
-      "code": "108320",
-      "name": "LX세미콘",
-      "sector": "반도체",
-      "icon": "🔲",
-      "kind": "div",
+      "code": "079550",
+      "name": "LIG디펜스앤에어로스페이스",
+      "sector": "방산",
+      "icon": "🛡️",
+      "kind": "nps",
       "core": true,
-      "dividend_yield": 6.68,
-      "nps_stake": null,
-      "nps_change": null,
-      "nps_date": null,
-      "reason": "Display Driver IC · 섹터 배당주 34개 중 배당률 1위 · PBR 0.32 자산가치 이하",
-      "new": false
+      "dividend_yield": null,
+      "nps_stake": 10.74,
+      "nps_change": 1.07,
+      "nps_date": "20261002",
+      "reason": " · 국민연금 지분 10.74%로 +1.07%p 늘림 (10/02 공시)",
+      "new": true
     },
     {
-      "code": "093520",
-      "name": "매커스",
-      "sector": "반도체",
-      "icon": "🔲",
+      "code": "015760",
+      "name": "한국전력",
+      "sector": "원자력",
+      "icon": "⚛️",
       "kind": "div",
       "core": true,
-      "dividend_yield": 4.14,
+      "dividend_yield": 6.04,
       "nps_stake": null,
       "nps_change": null,
       "nps_date": null,
-      "reason": "자일링스(Xilinx)비메모리반도체(P… · 섹터 배당주 34개 중 배당률 2위",
-      "new": false
+      "reason": " · 섹터 배당주 3개 중 배당률 1위 · PBR 0.33 자산가치 이하 · 시총 16.7조 대형주",
+      "new": true
     },
     {
-      "code": "041520",
-      "name": "이엘씨",
-      "sector": "반도체",
-      "icon": "🔲",
+      "code": "051600",
+      "name": "한전KPS",
+      "sector": "원자력",
+      "icon": "⚛️",
       "kind": "div",
       "core": true,
-      "dividend_yield": 3.61,
+      "dividend_yield": 4.95,
       "nps_stake": null,
       "nps_change": null,
       "nps_date": null,
-      "reason": "반도체장비용 유량계와 유량 제어장치 · 섹터 배당주 34개 중 배당률 3위 · PBR 0.67 자산가치 이하",
+      "reason": " · 섹터 배당주 3개 중 배당률 2위 · 시총 1.6조 대형주",
+      "new": true
+    },
+    {
+      "code": "052690",
+      "name": "한전기술",
+      "sector": "원자력",
+      "icon": "⚛️",
+      "kind": "div",
+      "core": true,
+      "dividend_yield": 2.24,
+      "nps_stake": null,
+      "nps_change": null,
+      "nps_date": null,
+      "reason": " · 섹터 배당주 3개 중 배당률 3위 · 시총 2.5조 대형주",
       "new": true
     }
   ],
   "method": "섹터 캘린더 최근 20거래일 강세 점수(등락률 합 × 최근성 가중) 상위 2개 섹터에서 배당주∩국민연금 지분확대 종목 우선, 연금 관련 3개·나머지 배당률 높은 순으로 총 5개.",
   "prev_picks": {
-    "007340": "DN오토모티브",
-    "004490": "세방전지",
     "222800": "심텍",
+    "131970": "두산테스나",
     "108320": "LX세미콘",
-    "093520": "매커스"
+    "093520": "매커스",
+    "041520": "이엘씨"
   },
   "dropped": [
-    "004490",
-    "007340"
+    "041520",
+    "093520",
+    "108320",
+    "131970",
+    "222800"
   ],
   "dropped_names": [
-    "세방전지",
-    "DN오토모티브"
+    "이엘씨",
+    "매커스",
+    "LX세미콘",
+    "두산테스나",
+    "심텍"
   ]
 }
