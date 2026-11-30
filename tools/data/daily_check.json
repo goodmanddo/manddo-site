@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T21:30:05",
+  "updated_at": "2026-11-30T15:50:06",
   "total": {
     "current": {
       "rounds": 8,
@@ -23,26 +23,40 @@
             "code": "005490",
             "name": "POSCO홀딩스",
             "slot": "main",
-            "planned": true,
-            "slot_label": "메인"
+            "buy_date": "2026-11-30",
+            "sell_date": null,
+            "slot_label": "메인",
+            "daily": {
+              "2026-11-30": -0.95
+            }
           },
           {
             "code": "010130",
             "name": "고려아연",
             "slot": "rank2",
-            "planned": true,
-            "slot_label": "서브 · 같은섹터2"
+            "buy_date": "2026-11-30",
+            "sell_date": null,
+            "slot_label": "서브 · 같은섹터2",
+            "daily": {
+              "2026-11-30": 0.24
+            }
           },
           {
             "code": "103140",
             "name": "풍산",
             "slot": "rank3",
-            "planned": true,
-            "slot_label": "서브 · 같은섹터3"
+            "buy_date": "2026-11-30",
+            "sell_date": null,
+            "slot_label": "서브 · 같은섹터3",
+            "daily": {
+              "2026-11-30": 1.33
+            }
           }
         ],
-        "avg": {},
-        "result": null
+        "avg": {
+          "2026-11-30": 0.21
+        },
+        "result": 0.21
       },
       "extra": {
         "sectors": [
@@ -56,7 +70,10 @@
             "sector": "방산",
             "icon": "🛡️",
             "kind": "both",
-            "new": true
+            "new": true,
+            "daily": {
+              "2026-11-30": 1.75
+            }
           },
           {
             "code": "079550",
@@ -64,7 +81,10 @@
             "sector": "방산",
             "icon": "🛡️",
             "kind": "nps",
-            "new": true
+            "new": true,
+            "daily": {
+              "2026-11-30": 5.8
+            }
           },
           {
             "code": "015760",
@@ -72,7 +92,10 @@
             "sector": "원자력",
             "icon": "⚛️",
             "kind": "div",
-            "new": true
+            "new": true,
+            "daily": {
+              "2026-11-30": 1.72
+            }
           },
           {
             "code": "051600",
@@ -80,7 +103,10 @@
             "sector": "원자력",
             "icon": "⚛️",
             "kind": "div",
-            "new": true
+            "new": true,
+            "daily": {
+              "2026-11-30": 0.29
+            }
           },
           {
             "code": "052690",
@@ -88,7 +114,10 @@
             "sector": "원자력",
             "icon": "⚛️",
             "kind": "div",
-            "new": true
+            "new": true,
+            "daily": {
+              "2026-11-30": 1.78
+            }
           }
         ],
         "dropped": [
@@ -98,22 +127,37 @@
           "두산테스나",
           "심텍"
         ],
-        "avg": {},
-        "result": null
+        "avg": {
+          "2026-11-30": 2.27
+        },
+        "result": 2.27
       },
       "bench": [
         {
           "code": "KS11",
-          "name": "코스피"
+          "name": "코스피",
+          "entry": 5012.87,
+          "daily": {
+            "2026-11-30": 2.97
+          }
         },
         {
           "code": "KQ11",
-          "name": "코스닥"
+          "name": "코스닥",
+          "entry": 721.9,
+          "daily": {
+            "2026-11-30": 1.82
+          }
         }
       ],
-      "days": [],
-      "status": "대기",
-      "bench_result": {}
+      "days": [
+        "2026-11-30"
+      ],
+      "status": "진행중",
+      "bench_result": {
+        "KS11": 2.97,
+        "KQ11": 1.82
+      }
     },
     {
       "week": "2026-11-23",
