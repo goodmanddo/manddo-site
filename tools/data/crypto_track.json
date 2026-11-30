@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-30T10:10:05",
+  "generated_at": "2026-11-30T12:10:02",
   "period_start": "2026-04-18",
   "period_end": "2026-11-29",
   "days": 225,
-  "total_value": 8728167,
+  "total_value": 8729977,
   "cash": 7711461,
-  "cash_weight": 88.4,
-  "bot_return": -13.26,
-  "btc_return": -27.4,
-  "defense_pp": 14.2,
+  "cash_weight": 88.3,
+  "bot_return": -13.24,
+  "btc_return": -27.3,
+  "defense_pp": 14.0,
   "defense_on": true,
   "coins": [
     {
       "code": "KRW-BTC",
       "name": "비트코인",
       "balance": 0.005,
-      "value": 408250,
+      "value": 409160,
       "weight": 4.7,
-      "price": 81650000.0,
-      "trend_pct": -27.4,
+      "price": 81832000.0,
+      "trend_pct": -27.3,
       "market_status": "🛡️ 방어 모드",
       "grid_percent": 3.0,
       "defense_mode": true
@@ -39,10 +39,10 @@
       "code": "KRW-ETH",
       "name": "이더리움",
       "balance": 0.1,
-      "value": 225500,
+      "value": 226400,
       "weight": 2.6,
-      "price": 2255000.0,
-      "trend_pct": -35.2,
+      "price": 2264000.0,
+      "trend_pct": -35.0,
       "market_status": "🛡️ 방어 모드",
       "grid_percent": 3.0,
       "defense_mode": true
@@ -1176,8 +1176,8 @@
     },
     {
       "date": "2026-11-30",
-      "bot": 84.77,
-      "btc_hold": 72.59
+      "bot": 84.78,
+      "btc_hold": 72.75
     }
   ]
 }
