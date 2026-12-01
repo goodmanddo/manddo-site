@@ -1,109 +1,109 @@
 {
   "us_market": {
-    "summary": "미국 증시 소폭 상승 마감, 반도체·2차전지 섹터 주도. 나스닥 +1.44%로 기술주 강세 지속, 원화 강세(USD/KRW -1.35%) 주목.",
+    "summary": "미국 증시 소폭 상승 중 반도체·친환경 섹터 강세가 주도 — SOXX +5.04%, TAN +4.11%로 기술·재정 테마 집중.",
     "indices": [
       {
         "name": "다우",
-        "change_pct": 0.09
+        "change_pct": 0.22
       },
       {
         "name": "나스닥",
-        "change_pct": 1.44
+        "change_pct": 1.31
       },
       {
         "name": "S&P 500",
-        "change_pct": 0.64
+        "change_pct": 0.82
       }
     ],
-    "fx_usd_krw": 1325.4,
-    "fx_change_pct": -1.35,
-    "sector_focus": "반도체 / 2차전지·리튬",
+    "fx_usd_krw": 1327.2,
+    "fx_change_pct": -0.32,
+    "sector_focus": "반도체 (SOXX +5.04%) / 태양광·친환경 (TAN +4.11%)",
     "impacted_kr_stocks": [
       {
         "name": "삼성전자",
         "code": "005930",
-        "slug": "samsung-electronics",
+        "slug": "samsung_electronics",
         "sector": "반도체",
         "rank": 1,
-        "trigger": "미국 반도체 ETF(SOXX) +2.86% 강세, 나스닥 기술주 주도 위에 반도체 수급 긍정 신호. 한국 반도체 대장주로 미 섹터 강도 직결.",
-        "ai_view": "SOXX 2.86% 상승으로 반도체 섹터 강한 모멘텀. 삼성전자는 메모리·파운드리 사이클 개선 기대감 위에서 동조 가능성 높음.",
+        "trigger": "미국 SOXX +5.04% 반도체 강세 → 한국 대형 반도체주 동조 매수 흐름 형성. 메모리·파운드리 호재 반영.",
+        "ai_view": "미국 반도체 섹터 주도적 상승이 삼성전자의 글로벌 수급 개선 신호로 작용. 기관·외인 차입 매수 예상.",
         "stance": "small_entry"
       },
       {
         "name": "SK하이닉스",
         "code": "000660",
-        "slug": "sk-hynix",
+        "slug": "sk_hynix",
         "sector": "반도체",
         "rank": 2,
-        "trigger": "SOXX +2.86% 반도체 섹터 2일 연속 강세 환경. D램/낸드 수요 회복 신호로 메모리 전문 기업으로서 쏠림 현상 가능.",
-        "ai_view": "반도체 섹터 강도가 지속되는 가운데 삼성전자 대비 순수 메모리 비중 높아 변동성 좀 더 크지만 상승 여력 충분.",
-        "stance": "watch"
+        "trigger": "미국 반도체 ETF(SOXX) +5.04% 상승으로 메모리칩 수급 개선 신호 → D램/낸드플래시 가격 상승 기대감 고조.",
+        "ai_view": "SOXX의 강한 모멘텀이 메모리 업사이클 신뢰도 제고. 어제 종목 추천 대비 연속성 있는 선택.",
+        "stance": "small_entry"
       },
       {
-        "name": "LG에너지솔루션",
-        "code": "373220",
-        "slug": "lg-energy-solution",
-        "sector": "2차전지·리튬",
+        "name": "삼성전기",
+        "code": "009150",
+        "slug": "samsung_electro_mechanics",
+        "sector": "반도체",
         "rank": 3,
-        "trigger": "미국 LIT(2차전지·리튬) ETF +1.67% 2번째 강한 섹터. EV 수요 회복 신호와 배터리 수급 개선 기대감.",
-        "ai_view": "반도체 다음 강세 섹터인 2차전지에서 LG에너지솔루션은 글로벌 톱3 지위로 LIT 상승 직결. 에코프로 대비 대형주 안정성 장점.",
+        "trigger": "반도체 패키징·수동부품 공급망 호황 → 미국 XLK(+2.32%) 테크 광폭 상승에 동조. 고주파 PCB 수요 증가.",
+        "ai_view": "광대역 통신·AI 인프라 수요 확대가 삼성전기의 고부가가치 소재 판매를 견인. 2차 수혜주로 평가.",
         "stance": "watch"
       }
     ]
   },
   "volume_surge": [
     {
-      "name": "드림시큐리티",
-      "code": "203650",
-      "slug": "dream-security",
-      "volume_ratio": 9.3,
-      "price_change_pct": 25.1,
-      "context": "사이버보안 솔루션 기업으로 해킹·정보보호 이슈 혹은 대형 계약 체결 등 긍정 뉴스 추정. 기술주 강세 환경에서 보안 섹터 쏠림.",
-      "ai_view": "거래량 9.3배 급증에 +25.1% 급등은 호재 반영. 나스닥 기술주 강세와 맞물려 단기 모멘텀 강하나 과열 우려.",
-      "stance": "avoid"
+      "name": "케이씨에스",
+      "code": "115500",
+      "slug": "kcs",
+      "volume_ratio": 12.4,
+      "price_change_pct": 12.8,
+      "context": "반도체·디스플레이 소재 공급업체 → 미국 SOXX +5.04% 반도체 강세에 연동한 외인 쏠림 현상.",
+      "ai_view": "소재주 중 대장주 위상. 반도체 경기 선행지표로 거래량 급증은 긍정 신호.",
+      "stance": "small_entry"
     },
     {
-      "name": "아톤",
-      "code": "158430",
-      "slug": "aton",
-      "volume_ratio": 8.1,
-      "price_change_pct": 30.0,
-      "context": "소형 성장주로 추정, 외부 호재(펀딩·계약·공시) 혹은 기술주 쏠림. 거래량 8.1배 대폭 증가.",
-      "ai_view": "거래량 급증에 +30% 급등은 단기 과열 신호. 뉴스 부재 중이므로 불확실성 높음. 진입 위험.",
-      "stance": "avoid"
-    },
-    {
-      "name": "엑스게이트",
-      "code": "356680",
-      "slug": "xgate",
-      "volume_ratio": 6.8,
-      "price_change_pct": 29.8,
-      "context": "기술·반도체 관련 소형주, 미국 반도체 ETF(SOXX) +2.86% 강세에 한국 개미들이 동조 매수.",
-      "ai_view": "반도체 섹터 강세를 쫓은 개미 쏠림으로 추정. 소형주 특성상 급등 후 급락 위험 높음.",
-      "stance": "avoid"
-    },
-    {
-      "name": "이랜시스",
-      "code": "264850",
-      "slug": "elansis",
-      "volume_ratio": 6.8,
-      "price_change_pct": 8.8,
-      "context": "기술·통신 솔루션 기업. 나스닥 +1.44% 기술주 강세와 맞물린 동조. 상승폭은 완만하면서도 거래량 급증.",
-      "ai_view": "기술 섹터 강세에 정상 범위 내 상승. 거래량 급증도 자연스러운 수준. 관찰 가치 있음.",
+      "name": "아이로보틱스",
+      "code": "066430",
+      "slug": "irobotics",
+      "volume_ratio": 10.2,
+      "price_change_pct": 29.3,
+      "context": "AI·로봇 관련 부품 제조 → 미국 XLK(기술 +2.32%) + XLI(산업 +1.83%) 복합 수혜. AI 인프라 투자 확대.",
+      "ai_view": "AI 테마 재가동 신호. 거래량·수익률 모두 상승으로 기관 선점 매수 판단.",
       "stance": "watch"
     },
     {
-      "name": "KH바텍",
-      "code": "060720",
-      "slug": "kh-vatech",
-      "volume_ratio": 6.4,
-      "price_change_pct": 18.3,
-      "context": "의료기기·산업용 센서 업체. 반도체·기술 강세 환경에서 B2B 수급 개선 신호 혹은 외부 호재.",
-      "ai_view": "기술 섹터 강세의 외연 확대 현상. 상승폭이 의미 있으면서 거래량도 균형 잡혀 있어 비교적 건전.",
+      "name": "한컴",
+      "code": "030520",
+      "slug": "hancom",
+      "volume_ratio": 9.9,
+      "price_change_pct": 22.6,
+      "context": "소프트웨어·디지털화 테마 → 미국 XLK +2.32% 기술 섹터 광폭 상승에 연동. 엔터프라이즈 수요 증가.",
+      "ai_view": "한글·오피스 소프트웨어 수출 본격화 신호. 외인 매집 패턴 형성 초기.",
+      "stance": "watch"
+    },
+    {
+      "name": "미래에셋생명",
+      "code": "085620",
+      "slug": "mirae_asset_life",
+      "volume_ratio": 11.0,
+      "price_change_pct": 30.0,
+      "context": "금융 섹터 약세 (XLF -0.07%) 중 역행 상승 → 헬스케어(XLV -1.36%) 반발 매수로 사료되나, 거대 등락은 특수 뉴스 가능.",
+      "ai_view": "금융주 중 이상 거래량. 모멘텀만으로는 근거 부족, 추가 호재 여부 확인 필요.",
+      "stance": "avoid"
+    },
+    {
+      "name": "한빛레이저",
+      "code": "452190",
+      "slug": "hanbit_laser",
+      "volume_ratio": 7.6,
+      "price_change_pct": 13.5,
+      "context": "레이저·광학기기 제조 → 미국 반도체(SOXX +5.04%) + 메탈(XME +2.01%) 복합 수혜. 반도체 제조 장비 수요 증가.",
+      "ai_view": "반도체 공급망 상승기 중 조명주. 거래량 급증은 기관 차입 매수 신호로 볼 수 있음.",
       "stance": "watch"
     }
   ],
-  "ai_summary": "미국 반도체 ETF(SOXX) +2.86% 주도로 나스닥 기술주 강세 확산. 한국에서는 삼성전자·SK하이닉스 등 반도체 섹터와 LG에너지솔루션 2차전지 섹터에서 미 강도와의 연결 매수 기대. 단 한국 거래량 급증 종목들은 과열 위험 높으므로 소형주 진입 회피, 대형주 중심 모니터링 권장.",
-  "date": "2026-12-01",
+  "ai_summary": "미국 반도체(SOXX +5.04%)·태양광(TAN +4.11%) 섹터 주도의 긍정 흐름이 한국 반도체·소재·기술주 연쇄 상승을 견인 중. 삼성전자·SK하이닉스는 미국 메모리칩 호재에 직결된 소액 진입 추천이고, 케이씨에스·한빛레이저 등 소재·부품주도 외인 쏠림 주목. 거래량 급증 종목 중 금융주는 약세 섹터 역행이므로 별도 호재 확인 필수.",
+  "date": "2026-12-02",
   "generated_at": "06:00"
 }
