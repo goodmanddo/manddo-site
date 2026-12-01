@@ -1,56 +1,46 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "start_date": "2026-05-03",
-  "cumulative_return": -17.21,
-  "week_return": 0.72,
-  "day_return": 0.72,
-  "today_realized_avg": 29.79,
-  "today_trade_count": 1,
-  "today_win_count": 1,
+  "cumulative_return": -17.05,
+  "week_return": 0.92,
+  "day_return": 0.19,
+  "today_realized_avg": 0.0,
+  "today_trade_count": 0,
+  "today_win_count": 0,
   "today_loss_count": 0,
   "win_rate": 40,
   "total_trades": 126,
-  "ai_commentary": "오늘은 POSCO홀딩스, 고려아연, 풍산 등 신규 편입. 1건 익절로 수익 확정. 시작 이후 누적 -17.2%.",
+  "ai_commentary": "오늘은 POSCO홀딩스, 고려아연, 풍산 등 신규 편입. 시작 이후 누적 -17.1%.",
   "new_buys": [
     {
       "name": "POSCO홀딩스",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -0.95,
+      "entry_to_current_pct": -0.38,
       "weight_pct": 25,
-      "hold_days": 0,
+      "hold_days": 1,
       "reason": "차트 구조 안정화와 수급 균형 회복으로 편입."
     },
     {
       "name": "고려아연",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": 0.24,
+      "entry_to_current_pct": 0.0,
       "weight_pct": 5,
-      "hold_days": 0,
+      "hold_days": 1,
       "reason": "단기 흐름 전환 신호와 거래량 증가 동반."
     },
     {
       "name": "풍산",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": 1.33,
+      "entry_to_current_pct": 2.56,
       "weight_pct": 5,
-      "hold_days": 0,
+      "hold_days": 1,
       "reason": "수급 개선 신호와 단기 추세 회복 구간에서 진입."
     }
   ],
-  "exits": [
-    {
-      "type": "win",
-      "name": "퀀텀레일",
-      "slug": "",
-      "market": "코스피",
-      "return_pct": 29.79,
-      "hold_days": 3,
-      "reason": "목표 수익 구간 도달. 분할 익절로 수익 확정."
-    }
-  ],
+  "exits": [],
   "weekly_losses": [],
   "holdings": [
     {
@@ -79,10 +69,6 @@
     }
   ],
   "return_history": [
-    {
-      "date": "2026-11-02",
-      "cumulative_return": -15.65
-    },
     {
       "date": "2026-11-03",
       "cumulative_return": -15.51
@@ -162,6 +148,10 @@
     {
       "date": "2026-11-30",
       "cumulative_return": -17.21
+    },
+    {
+      "date": "2026-12-01",
+      "cumulative_return": -17.05
     }
   ]
 }
