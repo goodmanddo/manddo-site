@@ -4,21 +4,21 @@
       "name": "POSCO홀딩스",
       "qty": 16,
       "avg_price": 262000,
-      "current_price": 261000,
+      "current_price": 259000,
       "opened_at": "2026-11-30"
     },
     "010130": {
       "name": "고려아연",
       "qty": 1,
       "avg_price": 828000,
-      "current_price": 828000,
+      "current_price": 824000,
       "opened_at": "2026-11-30"
     },
     "103140": {
       "name": "풍산",
       "qty": 16,
       "avg_price": 48850,
-      "current_price": 50100,
+      "current_price": 50300,
       "opened_at": "2026-11-30"
     },
     "142760": {
@@ -30,10 +30,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-11-04",
-      "total_eval": 16899835
-    },
     {
       "date": "2026-11-04",
       "total_eval": 16899835
@@ -269,6 +265,10 @@
     {
       "date": "2026-12-01",
       "total_eval": 16589652
+    },
+    {
+      "date": "2026-12-02",
+      "total_eval": 16556852
     }
   ],
   "completed_trades": [

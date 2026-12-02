@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "start_date": "2026-05-03",
-  "cumulative_return": -17.05,
-  "week_return": 0.19,
-  "day_return": 0.19,
+  "cumulative_return": -17.22,
+  "week_return": -0.01,
+  "day_return": -0.2,
   "today_realized_avg": 0.0,
   "today_trade_count": 0,
   "today_win_count": 0,
   "today_loss_count": 0,
   "win_rate": 40,
   "total_trades": 126,
-  "ai_commentary": "오늘은 POSCO홀딩스, 고려아연, 풍산 등 신규 편입. 시작 이후 누적 -17.1%.",
+  "ai_commentary": "오늘은 POSCO홀딩스, 고려아연, 풍산 등 신규 편입. 시작 이후 누적 -17.2%.",
   "new_buys": [
     {
       "name": "POSCO홀딩스",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -0.38,
+      "entry_to_current_pct": -1.15,
       "weight_pct": 25,
-      "hold_days": 1,
+      "hold_days": 2,
       "reason": "차트 구조 안정화와 수급 균형 회복으로 편입."
     },
     {
       "name": "고려아연",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": 0.0,
+      "entry_to_current_pct": -0.48,
       "weight_pct": 5,
-      "hold_days": 1,
+      "hold_days": 2,
       "reason": "단기 흐름 전환 신호와 거래량 증가 동반."
     },
     {
       "name": "풍산",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": 2.56,
+      "entry_to_current_pct": 2.97,
       "weight_pct": 5,
-      "hold_days": 1,
+      "hold_days": 2,
       "reason": "수급 개선 신호와 단기 추세 회복 구간에서 진입."
     }
   ],
@@ -69,10 +69,6 @@
     }
   ],
   "return_history": [
-    {
-      "date": "2026-11-03",
-      "cumulative_return": -15.51
-    },
     {
       "date": "2026-11-04",
       "cumulative_return": -15.5
@@ -152,6 +148,10 @@
     {
       "date": "2026-12-01",
       "cumulative_return": -17.05
+    },
+    {
+      "date": "2026-12-02",
+      "cumulative_return": -17.22
     }
   ]
 }
