@@ -28,7 +28,7 @@ LOG = SITE / "scripts" / "game_intel_report.log"
 _kf = HOME / "stock_auto_trade" / ".anthropic_key"
 API_KEY = _kf.read_text().strip() if _kf.exists() else os.environ.get("ANTHROPIC_API_KEY", "")
 
-TG_TOKEN = "8601217415:AAFP0LJDYYLHFWNn0jorKfhZzt2_yiJ31LY"  # 주식분석봇
+TG_TOKEN = next((_p.read_text().strip() for _p in [__import__("pathlib").Path.home() / ".stock_bot_token"] if _p.exists()), "")  # 주식분석봇
 TG_CHAT = "6579078641"
 
 

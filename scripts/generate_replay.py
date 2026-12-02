@@ -33,7 +33,7 @@ from kis_api import KISApi  # noqa: E402
 import anthropic  # noqa: E402
 import requests  # noqa: E402
 
-TG_TOKEN = "8601217415:AAFP0LJDYYLHFWNn0jorKfhZzt2_yiJ31LY"  # 주식분석봇
+TG_TOKEN = next((_p.read_text().strip() for _p in [__import__("pathlib").Path.home() / ".stock_bot_token"] if _p.exists()), "")  # 주식분석봇
 TG_CHAT = "6579078641"
 
 

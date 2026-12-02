@@ -26,7 +26,7 @@ NPS_KEEP_DAYS = 120  # 연금 5% 공시는 분기초(1·4·7·10월)에 몰림 �
 OUT = ROOT / "tools" / "data" / "dividend_sector_pick.json"
 LOG = ROOT / "scripts" / "dividend_sector_pick.log"
 
-TG_TOKEN = "8601217415:AAFP0LJDYYLHFWNn0jorKfhZzt2_yiJ31LY"  # 주식분석봇
+TG_TOKEN = next((_p.read_text().strip() for _p in [__import__("pathlib").Path.home() / ".stock_bot_token"] if _p.exists()), "")  # 주식분석봇
 TG_CHAT = "6579078641"
 
 LOOKBACK = 20     # 추세 판단 거래일 수
