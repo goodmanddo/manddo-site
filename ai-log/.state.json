@@ -14,6 +14,13 @@
       "current_price": 824000,
       "opened_at": "2026-11-30"
     },
+    "049120": {
+      "name": "파인디앤씨",
+      "qty": 194,
+      "avg_price": 2570,
+      "current_price": 2570,
+      "opened_at": "2026-12-02"
+    },
     "103140": {
       "name": "풍산",
       "qty": 16,
@@ -30,10 +37,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-11-04",
-      "total_eval": 16899835
-    },
     {
       "date": "2026-11-04",
       "total_eval": 16899835
@@ -269,6 +272,10 @@
     {
       "date": "2026-12-02",
       "total_eval": 16556852
+    },
+    {
+      "date": "2026-12-02",
+      "total_eval": 16556782
     }
   ],
   "completed_trades": [

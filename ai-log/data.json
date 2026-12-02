@@ -10,8 +10,17 @@
   "today_loss_count": 0,
   "win_rate": 40,
   "total_trades": 126,
-  "ai_commentary": "오늘은 POSCO홀딩스, 고려아연, 풍산 등 신규 편입. 시작 이후 누적 -17.2%.",
+  "ai_commentary": "오늘은 파인디앤씨, POSCO홀딩스, 고려아연 등 신규 편입. 시작 이후 누적 -17.2%.",
   "new_buys": [
+    {
+      "name": "파인디앤씨",
+      "slug": "",
+      "market": "코스피",
+      "entry_to_current_pct": 0.0,
+      "weight_pct": 3,
+      "hold_days": 0,
+      "reason": "수급 개선 신호와 단기 추세 회복 구간에서 진입."
+    },
     {
       "name": "POSCO홀딩스",
       "slug": "",
@@ -60,6 +69,12 @@
       "slug": "",
       "market": "코스피",
       "weight_pct": 5
+    },
+    {
+      "name": "파인디앤씨",
+      "slug": "",
+      "market": "코스피",
+      "weight_pct": 3
     },
     {
       "name": "모아라이프플러스",
