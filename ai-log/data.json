@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "start_date": "2026-05-03",
-  "cumulative_return": -16.1,
+  "cumulative_return": -16.11,
   "week_return": 1.14,
   "day_return": 1.34,
   "today_realized_avg": -6.81,
@@ -10,8 +10,17 @@
   "today_loss_count": 1,
   "win_rate": 39,
   "total_trades": 127,
-  "ai_commentary": "오늘은 POSCO홀딩스, 고려아연, 풍산 등 신규 편입. 1건은 손절 규칙에 따라 정리. 시작 이후 누적 -16.1%.",
+  "ai_commentary": "오늘은 메타바이오메드, POSCO홀딩스, 고려아연 등 신규 편입. 1건은 손절 규칙에 따라 정리. 시작 이후 누적 -16.1%.",
   "new_buys": [
+    {
+      "name": "메타바이오메드",
+      "slug": "",
+      "market": "코스피",
+      "entry_to_current_pct": 0.0,
+      "weight_pct": 3,
+      "hold_days": 0,
+      "reason": "기관·외국인 수급 흐름 개선 신호 확인."
+    },
     {
       "name": "POSCO홀딩스",
       "slug": "",
@@ -77,6 +86,12 @@
       "slug": "",
       "market": "코스피",
       "weight_pct": 5
+    },
+    {
+      "name": "메타바이오메드",
+      "slug": "",
+      "market": "코스피",
+      "weight_pct": 3
     },
     {
       "name": "모아라이프플러스",
@@ -168,7 +183,7 @@
     },
     {
       "date": "2026-12-03",
-      "cumulative_return": -16.1
+      "cumulative_return": -16.11
     }
   ]
 }

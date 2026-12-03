@@ -14,6 +14,13 @@
       "current_price": 870000,
       "opened_at": "2026-11-30"
     },
+    "059210": {
+      "name": "메타바이오메드",
+      "qty": 108,
+      "avg_price": 4620,
+      "current_price": 4620,
+      "opened_at": "2026-12-03"
+    },
     "103140": {
       "name": "풍산",
       "qty": 16,
@@ -30,10 +37,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-11-05",
-      "total_eval": 17087915
-    },
     {
       "date": "2026-11-05",
       "total_eval": 17087915
@@ -269,6 +272,10 @@
     {
       "date": "2026-12-03",
       "total_eval": 16779043
+    },
+    {
+      "date": "2026-12-03",
+      "total_eval": 16778973
     }
   ],
   "completed_trades": [
