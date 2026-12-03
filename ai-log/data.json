@@ -1,62 +1,70 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "start_date": "2026-05-03",
-  "cumulative_return": -17.22,
-  "week_return": -0.2,
-  "day_return": -0.2,
-  "today_realized_avg": 0.0,
-  "today_trade_count": 0,
+  "cumulative_return": -16.1,
+  "week_return": 1.14,
+  "day_return": 1.34,
+  "today_realized_avg": -6.81,
+  "today_trade_count": 1,
   "today_win_count": 0,
-  "today_loss_count": 0,
-  "win_rate": 40,
-  "total_trades": 126,
-  "ai_commentary": "오늘은 파인디앤씨, POSCO홀딩스, 고려아연 등 신규 편입. 시작 이후 누적 -17.2%.",
+  "today_loss_count": 1,
+  "win_rate": 39,
+  "total_trades": 127,
+  "ai_commentary": "오늘은 POSCO홀딩스, 고려아연, 풍산 등 신규 편입. 1건은 손절 규칙에 따라 정리. 시작 이후 누적 -16.1%.",
   "new_buys": [
-    {
-      "name": "파인디앤씨",
-      "slug": "",
-      "market": "코스피",
-      "entry_to_current_pct": 0.0,
-      "weight_pct": 3,
-      "hold_days": 0,
-      "reason": "수급 개선 신호와 단기 추세 회복 구간에서 진입."
-    },
     {
       "name": "POSCO홀딩스",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -1.15,
-      "weight_pct": 25,
-      "hold_days": 2,
+      "entry_to_current_pct": 2.67,
+      "weight_pct": 26,
+      "hold_days": 3,
       "reason": "차트 구조 안정화와 수급 균형 회복으로 편입."
     },
     {
       "name": "고려아연",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -0.48,
+      "entry_to_current_pct": 5.07,
       "weight_pct": 5,
-      "hold_days": 2,
+      "hold_days": 3,
       "reason": "단기 흐름 전환 신호와 거래량 증가 동반."
     },
     {
       "name": "풍산",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": 2.97,
+      "entry_to_current_pct": 9.52,
       "weight_pct": 5,
-      "hold_days": 2,
+      "hold_days": 3,
       "reason": "수급 개선 신호와 단기 추세 회복 구간에서 진입."
     }
   ],
-  "exits": [],
-  "weekly_losses": [],
+  "exits": [
+    {
+      "type": "loss",
+      "name": "파인디앤씨",
+      "slug": "",
+      "market": "코스피",
+      "return_pct": -6.81,
+      "hold_days": 1,
+      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
+    }
+  ],
+  "weekly_losses": [
+    {
+      "name": "파인디앤씨",
+      "slug": "",
+      "return_pct": -6.81,
+      "lesson": "손절 규칙을 지킨 건 맞지만, 진입 시점 재검토 필요."
+    }
+  ],
   "holdings": [
     {
       "name": "POSCO홀딩스",
       "slug": "",
       "market": "코스피",
-      "weight_pct": 25
+      "weight_pct": 26
     },
     {
       "name": "고려아연",
@@ -69,12 +77,6 @@
       "slug": "",
       "market": "코스피",
       "weight_pct": 5
-    },
-    {
-      "name": "파인디앤씨",
-      "slug": "",
-      "market": "코스피",
-      "weight_pct": 3
     },
     {
       "name": "모아라이프플러스",
@@ -84,10 +86,6 @@
     }
   ],
   "return_history": [
-    {
-      "date": "2026-11-04",
-      "cumulative_return": -15.5
-    },
     {
       "date": "2026-11-05",
       "cumulative_return": -14.56
@@ -167,6 +165,10 @@
     {
       "date": "2026-12-02",
       "cumulative_return": -17.22
+    },
+    {
+      "date": "2026-12-03",
+      "cumulative_return": -16.1
     }
   ]
 }
