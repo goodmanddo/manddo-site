@@ -2,16 +2,6 @@
   "_note": "신작 출시 예정 게임주 (운영자 편집). date=출시(예정)일 YYYYMMDD, status=confirmed(확정)/expected(잠정/미확정), bench=벤치마크 ETF(069500 코스피200 / 229200 코스닥150). ⚠ 출시일은 발표에 따라 변동되니 반드시 실제 발표 기준으로 검증·갱신하세요. 구체 '일'이 미발표면 해당 월 중순 등 잠정값을 쓰고 status=expected로 두세요.",
   "events": [
     {
-      "company": "크래프톤",
-      "code": "259960",
-      "game": "THE ASCENT Ultimate Edition (Nintendo Switch 2)",
-      "date": "20261203",
-      "status": "confirmed",
-      "bench": "069500",
-      "kind": "신작",
-      "note": "자동등록 2026-10-28 (출처 닌텐도 공식 발매 스케줄 2026-10-28)"
-    },
-    {
       "company": "카카오게임즈",
       "code": "293490",
       "game": "크로노 오디세이",
@@ -34,26 +24,6 @@
       "bench": "229200",
       "kind": "해외출시",
       "note": "자동등록 2026-10-29 (출처 인벤)"
-    },
-    {
-      "company": "크래프톤",
-      "code": "259960",
-      "game": "The Ascent Ultimate Edition (Nintendo Switch 2 글로벌(한국 포함) 출시)",
-      "date": "20261203",
-      "status": "confirmed",
-      "bench": "069500",
-      "kind": "해외출시",
-      "note": "자동등록 2026-10-31 (출처 뉴스탭)"
-    },
-    {
-      "company": "크래프톤",
-      "code": "259960",
-      "game": "The Ascent Ultimate Edition (글로벌(한국 포함) Switch 2 출시)",
-      "date": "20261203",
-      "status": "confirmed",
-      "bench": "069500",
-      "kind": "해외출시",
-      "note": "자동등록 2026-10-31 (출처 Digital Today · Games Press)"
     },
     {
       "company": "카카오게임즈",
@@ -160,16 +130,6 @@
       "note": "자동등록 2026-11-09 (출처 파이낸셜뉴스)"
     },
     {
-      "company": "크래프톤",
-      "code": "259960",
-      "game": "왈츠앤잼",
-      "date": "20261203",
-      "status": "confirmed",
-      "bench": "069500",
-      "kind": "신작",
-      "note": "자동등록 2026-11-09 (출처 테크M, 이코리아)"
-    },
-    {
       "company": "넥슨",
       "code": "032350",
       "game": "아주르 프로밀리아 (글로벌(서구권) 출시)",
@@ -180,26 +140,6 @@
       "bench": "229200",
       "kind": "해외출시",
       "note": "자동등록 2026-11-09 (출처 나무위키 인용)"
-    },
-    {
-      "company": "넥슨",
-      "code": "032350",
-      "game": "왈츠앤잼 (글로벌 출시)",
-      "date": "20261203",
-      "status": "confirmed",
-      "bench": "229200",
-      "kind": "해외출시",
-      "note": "자동등록 2026-11-12 (출처 게임주 신작 인텔)"
-    },
-    {
-      "company": "크래프톤",
-      "code": "259960",
-      "game": "왈츠앤잼 / The Ascent Switch 2",
-      "date": "20261203",
-      "status": "confirmed",
-      "bench": "069500",
-      "kind": "신작",
-      "note": "자동등록 2026-11-12 (출처 리포트 한 줄 정리)"
     },
     {
       "company": "위메이드",
@@ -764,16 +704,6 @@
       "note": "자동등록 2026-11-25 (출처 게임메카)"
     },
     {
-      "company": "크래프톤",
-      "code": "259960",
-      "game": "THE ASCENT Switch 2 (글로벌 출시)",
-      "date": "20261203",
-      "status": "confirmed",
-      "bench": "069500",
-      "kind": "해외출시",
-      "note": "자동등록 2026-11-25 (출처 리포트 본문)"
-    },
-    {
       "company": "네오위즈",
       "code": "095660",
       "game": "안녕서울: 이태원편",
@@ -1126,6 +1056,76 @@
       "bench": "229200",
       "kind": "신작",
       "note": "자동등록 2026-11-22 (출처 리포트 한 줄 정리)"
+    },
+    {
+      "company": "크래프톤",
+      "code": "259960",
+      "game": "THE ASCENT Ultimate Edition (Nintendo Switch 2)",
+      "date": "20261203",
+      "status": "confirmed",
+      "bench": "069500",
+      "kind": "신작",
+      "note": "자동등록 2026-10-28 (출처 닌텐도 공식 발매 스케줄 2026-10-28)"
+    },
+    {
+      "company": "크래프톤",
+      "code": "259960",
+      "game": "The Ascent Ultimate Edition (Nintendo Switch 2 글로벌(한국 포함) 출시)",
+      "date": "20261203",
+      "status": "confirmed",
+      "bench": "069500",
+      "kind": "해외출시",
+      "note": "자동등록 2026-10-31 (출처 뉴스탭)"
+    },
+    {
+      "company": "크래프톤",
+      "code": "259960",
+      "game": "The Ascent Ultimate Edition (글로벌(한국 포함) Switch 2 출시)",
+      "date": "20261203",
+      "status": "confirmed",
+      "bench": "069500",
+      "kind": "해외출시",
+      "note": "자동등록 2026-10-31 (출처 Digital Today · Games Press)"
+    },
+    {
+      "company": "크래프톤",
+      "code": "259960",
+      "game": "왈츠앤잼",
+      "date": "20261203",
+      "status": "confirmed",
+      "bench": "069500",
+      "kind": "신작",
+      "note": "자동등록 2026-11-09 (출처 테크M, 이코리아)"
+    },
+    {
+      "company": "넥슨",
+      "code": "032350",
+      "game": "왈츠앤잼 (글로벌 출시)",
+      "date": "20261203",
+      "status": "confirmed",
+      "bench": "229200",
+      "kind": "해외출시",
+      "note": "자동등록 2026-11-12 (출처 게임주 신작 인텔)"
+    },
+    {
+      "company": "크래프톤",
+      "code": "259960",
+      "game": "왈츠앤잼 / The Ascent Switch 2",
+      "date": "20261203",
+      "status": "confirmed",
+      "bench": "069500",
+      "kind": "신작",
+      "note": "자동등록 2026-11-12 (출처 리포트 한 줄 정리)"
+    },
+    {
+      "company": "크래프톤",
+      "code": "259960",
+      "game": "THE ASCENT Switch 2 (글로벌 출시)",
+      "date": "20261203",
+      "status": "confirmed",
+      "bench": "069500",
+      "kind": "해외출시",
+      "note": "자동등록 2026-11-25 (출처 리포트 본문)"
     }
   ]
 }
