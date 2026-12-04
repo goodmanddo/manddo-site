@@ -1,40 +1,5 @@
 {
   "last_holdings": {
-    "005490": {
-      "name": "POSCO홀딩스",
-      "qty": 16,
-      "avg_price": 262000,
-      "current_price": 269000,
-      "opened_at": "2026-11-30"
-    },
-    "010130": {
-      "name": "고려아연",
-      "qty": 1,
-      "avg_price": 828000,
-      "current_price": 870000,
-      "opened_at": "2026-11-30"
-    },
-    "046120": {
-      "name": "오르비텍",
-      "qty": 118,
-      "avg_price": 4210,
-      "current_price": 4210,
-      "opened_at": "2026-12-03"
-    },
-    "059210": {
-      "name": "메타바이오메드",
-      "qty": 108,
-      "avg_price": 4620,
-      "current_price": 4620,
-      "opened_at": "2026-12-03"
-    },
-    "103140": {
-      "name": "풍산",
-      "qty": 16,
-      "avg_price": 48850,
-      "current_price": 53500,
-      "opened_at": "2026-11-30"
-    },
     "142760": {
       "name": "모아라이프플러스",
       "qty": 4273,
@@ -44,10 +9,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-11-06",
-      "total_eval": 17018815
-    },
     {
       "date": "2026-11-06",
       "total_eval": 17018815
@@ -283,6 +244,10 @@
     {
       "date": "2026-12-03",
       "total_eval": 16778913
+    },
+    {
+      "date": "2026-12-04",
+      "total_eval": 16614673
     }
   ],
   "completed_trades": [
@@ -1288,6 +1253,46 @@
       "date": "2026-12-03",
       "is_win": false,
       "hold_days": 1
+    },
+    {
+      "name": "POSCO홀딩스",
+      "code": "005490",
+      "return_pct": -0.38,
+      "date": "2026-12-04",
+      "is_win": false,
+      "hold_days": 4
+    },
+    {
+      "name": "고려아연",
+      "code": "010130",
+      "return_pct": 8.09,
+      "date": "2026-12-04",
+      "is_win": true,
+      "hold_days": 4
+    },
+    {
+      "name": "오르비텍",
+      "code": "046120",
+      "return_pct": 0.0,
+      "date": "2026-12-04",
+      "is_win": true,
+      "hold_days": 1
+    },
+    {
+      "name": "메타바이오메드",
+      "code": "059210",
+      "return_pct": -2.6,
+      "date": "2026-12-04",
+      "is_win": false,
+      "hold_days": 1
+    },
+    {
+      "name": "풍산",
+      "code": "103140",
+      "return_pct": 6.86,
+      "date": "2026-12-04",
+      "is_win": true,
+      "hold_days": 4
     }
   ]
 }
