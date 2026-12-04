@@ -1,5 +1,12 @@
 {
   "last_holdings": {
+    "047310": {
+      "name": "파워로직스",
+      "qty": 135,
+      "avg_price": 3690,
+      "current_price": 3690,
+      "opened_at": "2026-12-04"
+    },
     "142760": {
       "name": "모아라이프플러스",
       "qty": 4273,
@@ -9,10 +16,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-11-06",
-      "total_eval": 17018815
-    },
     {
       "date": "2026-11-06",
       "total_eval": 17018815
@@ -248,6 +251,10 @@
     {
       "date": "2026-12-04",
       "total_eval": 16614673
+    },
+    {
+      "date": "2026-12-04",
+      "total_eval": 16614603
     }
   ],
   "completed_trades": [

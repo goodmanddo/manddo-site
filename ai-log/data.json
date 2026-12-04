@@ -10,8 +10,18 @@
   "today_loss_count": 2,
   "win_rate": 40,
   "total_trades": 132,
-  "ai_commentary": "2건 익절로 수익 확정. 1건은 손절 규칙에 따라 정리. 시작 이후 누적 -16.9%.",
-  "new_buys": [],
+  "ai_commentary": "오늘은 파워로직스 등 신규 편입. 2건 익절로 수익 확정. 1건은 손절 규칙에 따라 정리. 시작 이후 누적 -16.9%.",
+  "new_buys": [
+    {
+      "name": "파워로직스",
+      "slug": "",
+      "market": "코스피",
+      "entry_to_current_pct": 0.0,
+      "weight_pct": 3,
+      "hold_days": 0,
+      "reason": "변동성 축소 후 방향성 회복 구간 포착."
+    }
+  ],
   "exits": [
     {
       "type": "win",
@@ -50,6 +60,12 @@
     }
   ],
   "holdings": [
+    {
+      "name": "파워로직스",
+      "slug": "",
+      "market": "코스피",
+      "weight_pct": 3
+    },
     {
       "name": "모아라이프플러스",
       "slug": "",
