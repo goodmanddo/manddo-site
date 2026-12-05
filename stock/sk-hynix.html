@@ -11,54 +11,66 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif;background:#f5f5f0;color:#2c2c2a;padding:16px;font-size:14px}
 .wrap{max-width:740px;margin:0 auto}
-.sec{font-size:13px;font-weight:700;margin:18px 0 8px;padding-bottom:4px;border-bottom:1px solid #d3d1c7;letter-spacing:.5px}
+.sec{font-size:13px;font-weight:700;margin:18px 0 8px;padding-bottom:4px;border-bottom:1px solid #d3d1c7;color:#444}
 .card{background:#fff;border:1px solid #d3d1c7;border-radius:10px;padding:12px 14px;margin-bottom:8px}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
 .g4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px}
-.met{background:#fff;border:1px solid #d3d1c7;border-radius:10px;padding:10px 12px;margin-bottom:0}
-.ml{font-size:11px;color:#888780;margin-bottom:3px}
-.mv{font-size:17px;font-weight:800;line-height:1.1}
-.ms{font-size:11px;color:#888780;margin-top:2px}
-.tag{display:inline-block;padding:2px 7px;border-radius:12px;font-size:11px;font-weight:700;margin:2px 2px}
-.t-r{background:#fdeaea;color:#A32D2D}
-.t-g{background:#e6f7f0;color:#1D6B4E}
-.t-b{background:#e8edf7;color:#0C447C}
-.t-a{background:#fef3e2;color:#b56a00}
-.t-p{background:#f3edfb;color:#6b2fa0}
-.t-teal{background:#e0f4f4;color:#0a7272}
-.t-navy{background:#e8edf7;color:#1a2f5e}
-.navy-box{background:#1a2f5e;color:#fff;border-radius:12px;padding:16px 18px;margin-bottom:12px}
-.navy-box .title{font-size:16px;font-weight:800;margin-bottom:10px;line-height:1.4}
-.navy-box .sub{font-size:12px;opacity:.8;margin-bottom:12px}
-.navy-box .g2 .col{background:rgba(255,255,255,.08);border-radius:8px;padding:10px 12px}
-.navy-box .col-title{font-size:11px;font-weight:700;opacity:.6;margin-bottom:6px;letter-spacing:.5px}
-.navy-box li{font-size:12px;line-height:1.8;list-style:none;padding-left:0}
-.navy-box li::before{content:'▸ ';opacity:.7}
-.info-box{background:#e6f7f0;border:1px solid #a8dfca;border-radius:10px;padding:12px 14px;margin-bottom:8px}
-.warn-box{background:#fef3e2;border:1px solid #f5c97a;border-radius:10px;padding:12px 14px;margin-bottom:8px}
-.danger-box{background:#fdeaea;border:1px solid #e8aaaa;border-radius:10px;padding:12px 14px;margin-bottom:8px}
-.chart-area{background:#fff;border:1px solid #d3d1c7;border-radius:10px;overflow:hidden;margin-bottom:8px}
-.rr,.rn{display:flex;align-items:flex-start;gap:8px;margin-bottom:8px}
-.rnum{min-width:22px;height:22px;border-radius:50%;background:#1a2f5e;color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
-.rtxt{font-size:13px;line-height:1.6;flex:1}
-.zone{display:flex;align-items:flex-start;gap:8px;padding:8px 0;border-bottom:1px solid #f0ede4}
-.zone:last-child{border-bottom:none}
-.zdot{min-width:10px;height:10px;border-radius:50%;margin-top:5px}
-.ztxt{font-size:12px;line-height:1.6;flex:1}
-.ztitle{font-weight:700;font-size:13px;margin-bottom:3px}
-.row{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid #f5f4f0;font-size:12px}
+.met{background:#fff;border:1px solid #d3d1c7;border-radius:8px;padding:10px 12px;text-align:center}
+.ml{font-size:11px;color:#888;margin-bottom:3px}
+.mv{font-size:17px;font-weight:800;color:#2c2c2a}
+.ms{font-size:11px;color:#888;margin-top:2px}
+.tag{display:inline-block;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:700;margin:2px}
+.t-r{background:#fdecea;color:#A32D2D}
+.t-g{background:#e6f4ee;color:#1D7A56}
+.t-b{background:#e8f0fe;color:#1a56b0}
+.t-a{background:#fff3e0;color:#b35a00}
+.t-p{background:#f3e8ff;color:#6b21a8}
+.t-teal{background:#e0f7f4;color:#0d7a6e}
+.t-navy{background:#e8eaf6;color:#283593}
+.navy-box{background:#1a2a4a;color:#e8edf5;border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.navy-box h2{font-size:15px;font-weight:800;margin-bottom:10px;color:#a8c8f0}
+.navy-box .summary{font-size:13px;line-height:1.6;margin-bottom:12px;color:#c8d8f0}
+.navy-box .g2 .col{background:#243555;border-radius:8px;padding:10px 12px}
+.navy-box .col h4{font-size:11px;font-weight:700;margin-bottom:6px;color:#7fafd4}
+.navy-box .col li{font-size:12px;line-height:1.7;color:#c8d8f0;padding-left:12px;position:relative}
+.navy-box .col li::before{content:"•";position:absolute;left:0;color:#5a9fd4}
+.info-box{background:#e6f4ee;border:1px solid #a3d9b8;border-radius:8px;padding:12px 14px;margin-bottom:8px}
+.info-box h4{font-size:12px;font-weight:700;color:#1D7A56;margin-bottom:6px}
+.warn-box{background:#fff8e6;border:1px solid #f5d47a;border-radius:8px;padding:12px 14px;margin-bottom:8px}
+.warn-box h4{font-size:12px;font-weight:700;color:#b35a00;margin-bottom:6px}
+.danger-box{background:#fdecea;border:1px solid #f5a3a0;border-radius:8px;padding:12px 14px;margin-bottom:8px}
+.danger-box h4{font-size:12px;font-weight:700;color:#A32D2D;margin-bottom:6px}
+.zone{display:flex;align-items:flex-start;gap:8px;margin-bottom:8px;padding:8px 10px;background:#f9f9f7;border-radius:7px;border-left:3px solid #5a9fd4}
+.zone.r{border-left-color:#E24B4A}
+.zone.g{border-left-color:#1D9E75}
+.zone.a{border-left-color:#EF9F27}
+.zone .dot{width:8px;height:8px;border-radius:50%;background:#5a9fd4;flex-shrink:0;margin-top:4px}
+.zone.r .dot{background:#E24B4A}
+.zone.g .dot{background:#1D9E75}
+.zone.a .dot{background:#EF9F27}
+.zone .zt{font-size:12px;font-weight:700;color:#333;margin-bottom:2px}
+.zone .zd{font-size:11px;color:#666;line-height:1.6}
+.row{display:flex;align-items:flex-start;gap:6px;padding:5px 0;border-bottom:1px solid #f0ede7;font-size:12px;line-height:1.5}
 .row:last-child{border-bottom:none}
-.row-icon{font-size:14px;min-width:18px}
-.score-wrap{background:#e8e6de;border-radius:10px;height:10px;overflow:hidden;margin-top:6px}
-.score-fill{height:100%;border-radius:10px;transition:width .4s}
-.strategy-box{background:#fff;border:1px solid #d3d1c7;border-radius:10px;padding:12px;margin-bottom:0}
-.sp-label{font-size:11px;color:#888780;margin-bottom:4px}
-.sp{font-size:16px;font-weight:800}
-.sp-sub{font-size:11px;color:#888780;margin-top:2px}
-.phase-badge{display:inline-block;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:800}
-h4{font-size:13px;font-weight:700;margin-bottom:8px}
-.divider{height:1px;background:#e8e6de;margin:8px 0}
+.row-label{font-weight:700;min-width:70px;color:#555}
+.rr{display:flex;align-items:flex-start;gap:8px;margin-bottom:7px}
+.rn{width:22px;height:22px;border-radius:50%;background:#1a2a4a;color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.rr p{font-size:12px;line-height:1.65;color:#444}
+.rr strong{color:#1a2a4a}
+.score-wrap{background:#eee;border-radius:6px;height:10px;margin:6px 0 2px;overflow:hidden}
+.score-fill{height:100%;border-radius:6px;transition:width .5s}
+.strategy-box{background:#f9f9f7;border:1px solid #d3d1c7;border-radius:8px;padding:10px 12px;text-align:center}
+.strategy-box .st{font-size:11px;color:#888;margin-bottom:4px}
+.strategy-box .sp{font-size:16px;font-weight:800;color:#1a2a4a}
+.strategy-box .sd{font-size:11px;color:#888;margin-top:2px}
+.chart-area{background:#fff;border:1px solid #d3d1c7;border-radius:8px;overflow:hidden;margin-bottom:8px}
+.chart-title{font-size:12px;font-weight:700;padding:8px 12px;background:#f5f5f0;border-bottom:1px solid #e8e6e0;color:#444}
+h3{font-size:13px;font-weight:700;margin-bottom:8px;color:#2c2c2a}
+ul.plain li{font-size:12px;line-height:1.7;padding-left:14px;position:relative;color:#444}
+ul.plain li::before{content:"•";position:absolute;left:0;color:#888}
+.divider{height:1px;background:#e8e6e0;margin:10px 0}
+.badge{display:inline-block;padding:3px 8px;border-radius:4px;font-size:10px;font-weight:800;background:#1a2a4a;color:#fff;margin-right:4px}
 </style>
 </head>
 <body>
@@ -69,30 +81,29 @@ h4{font-size:13px;font-weight:700;margin-bottom:8px}
 
 <!-- ① 종합 박스 -->
 <div class="navy-box">
-  <div class="title">🔍 SK하이닉스 (000660) — 세력·차트 종합 분석</div>
-  <div class="sub">현재가 1,332,000원 | 52주 위치 33.4% | 역배열 구조 속 단기 반등 국면</div>
-  <div style="background:rgba(255,255,255,.12);border-radius:8px;padding:10px 12px;margin-bottom:12px;font-size:13px;line-height:1.7">
-    ⚡ <strong>핵심 요약</strong>: 60/120일선 완전 역배열 하락추세 속, 단기 5·20일선 정배열 전환으로 단기 반등 국면 진입. 1,350~1,370 저항대(볼린저 상단·전 고점)를 종가 돌파해야 추가 상승 유효. 거래량 평균 하회로 세력 개입 미확인 — 관망 또는 분할 대응이 적합.
+  <h2>🔍 SK하이닉스 (000660) 세력·차트 종합 분석</h2>
+  <div class="summary">
+    ▶ 52주 고점(₩2,987,000) 대비 <strong style="color:#f5a85a">-57.5% 위치</strong>에서 단기 반등세 진행 중 — MA5·MA20 위로 회복했으나 MA60·MA120이 여전히 역배열 압박 중. 오늘 장중 고가(₩1,431,000) 대비 급격한 되돌림 발생, <strong style="color:#f07070">세력 분산 or 차익실현 경계 필요</strong>. 피보나치 61.8% 되돌림(₩1,450,652) 근접에서 저항 확인 국면.
   </div>
   <div class="g2">
     <div class="col">
-      <div class="col-title">📗 구조적 강점</div>
+      <h4>✅ 구조적 강점</h4>
       <ul>
-        <li>5일·20일선 정배열 단기 복원</li>
-        <li>저점권(501K→1332K) 반등 추세 형성</li>
-        <li>MACD 히스토그램 상향 전환 중</li>
-        <li>RSI 56 — 과매수 아닌 추세 초입</li>
-        <li>볼린저 중심선(998K~1347K) 중단 위 안착</li>
+        <li>MA5·MA20 단기 정배열 형성 중</li>
+        <li>MACD 히스토그램 상향 전환(시그널 상회)</li>
+        <li>RSI 60.2 — 50선 상방 돌파 유지</li>
+        <li>7,200만주 거래량 폭증봉(16일봉) 이후 반등 주도</li>
+        <li>볼린저 중심선(MA20=₩1,177,200) 완전 상향 돌파</li>
       </ul>
     </div>
     <div class="col">
-      <div class="col-title">📕 핵심 리스크</div>
+      <h4>⚠️ 핵심 리스크</h4>
       <ul>
-        <li>60일선(1,450K)·120일선(1,701K) 강한 역배열</li>
-        <li>52주 고가 2,987K 대비 현재 -55% 괴리</li>
-        <li>거래량 20일 평균 하회 (408만 → 339만)</li>
-        <li>볼린저 상단(1,347K) 근접 — 단기 저항</li>
-        <li>HBM 경쟁 심화·매크로 불확실성 지속</li>
+        <li>MA60(₩1,441,600)·MA120(₩1,694,066) 역배열 완전 유지</li>
+        <li>당일 장중 고가→종가 급락(-11.4%) 윗꼬리 장대음봉</li>
+        <li>52주 고가 대비 -57.5% 역사적 낙폭구간</li>
+        <li>피보나치 61.8%(₩1,450,652) 저항 확인 실패</li>
+        <li>외국인·기관 순매수 5일 데이터 미확인 (수급 불명확)</li>
       </ul>
     </div>
   </div>
@@ -103,75 +114,48 @@ h4{font-size:13px;font-weight:700;margin-bottom:8px}
 <div class="g3" style="margin-bottom:8px">
   <div class="met">
     <div class="ml">현재가</div>
-    <div class="mv" style="color:#A32D2D">1,332,000</div>
-    <div class="ms">전일비 +67,000 (+5.21%)</div>
+    <div class="mv" style="color:#A32D2D">₩1,268,000</div>
+    <div class="ms">전일대비 <span style="color:#A32D2D">▼ 64,000</span></div>
   </div>
   <div class="met">
-    <div class="ml">52주 고/저가</div>
-    <div class="mv" style="font-size:13px">2,987,000 <span style="color:#888">↕</span> 501,000</div>
-    <div class="ms">고가 대비 -55.4% 위치</div>
+    <div class="ml">52주 범위</div>
+    <div class="mv" style="font-size:13px">₩501,000<br>~ ₩2,987,000</div>
+    <div class="ms">범위 ₩2,486,000</div>
   </div>
   <div class="met">
     <div class="ml">52주 위치</div>
-    <div class="mv" style="color:#EF9F27">33.4%</div>
-    <div class="ms">저점 구간 (역사적 저평가)</div>
+    <div class="mv" style="color:#EF9F27">30.9%</div>
+    <div class="ms">하위 31% 구간</div>
   </div>
 </div>
 
-<!-- 52주 위치 바 -->
-<div class="card" style="padding:14px 16px">
-  <div style="display:flex;justify-content:space-between;font-size:11px;color:#888780;margin-bottom:6px">
-    <span>52주 저가 501,000</span>
-    <span style="font-weight:700;color:#A32D2D">▼ 현재 1,332,000 (33.4%)</span>
-    <span>52주 고가 2,987,000</span>
-  </div>
-  <svg viewBox="0 0 660 28" width="100%" height="28">
+<div class="card">
+  <div style="margin-bottom:6px;font-size:12px;font-weight:700;color:#555">52주 가격 위치 분포</div>
+  <svg width="100%" viewBox="0 0 660 54" xmlns="http://www.w3.org/2000/svg">
     <defs>
-      <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
-        <stop offset="0%" stop-color="#0C447C"/>
-        <stop offset="50%" stop-color="#EF9F27"/>
-        <stop offset="100%" stop-color="#A32D2D"/>
+      <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" style="stop-color:#0C447C"/>
+        <stop offset="30.9%" style="stop-color:#EF9F27"/>
+        <stop offset="62%" style="stop-color:#1D9E75"/>
+        <stop offset="100%" style="stop-color:#A32D2D"/>
       </linearGradient>
     </defs>
-    <rect x="0" y="8" width="660" height="12" rx="6" fill="#e8e6de"/>
-    <rect x="0" y="8" width="220" height="12" rx="6" fill="url(#barGrad)"/>
-    <polygon points="220,2 226,14 214,14" fill="#A32D2D"/>
-    <!-- 피보나치 레벨 마커 -->
-    <line x1="383" y1="6" x2="383" y2="22" stroke="#888780" stroke-width="1" stroke-dasharray="2 2"/>
-    <text x="383" y="4" font-size="9" fill="#888780" text-anchor="middle">61.8%</text>
-    <line x1="460" y1="6" x2="460" y2="22" stroke="#888780" stroke-width="1" stroke-dasharray="2 2"/>
-    <text x="460" y="4" font-size="9" fill="#888780" text-anchor="middle">50%</text>
+    <rect x="10" y="18" width="640" height="14" rx="7" fill="url(#barGrad)" opacity=".25"/>
+    <rect x="10" y="18" width="197" height="14" rx="7" fill="url(#barGrad)" opacity=".8"/>
+    <!-- 52주 저가 -->
+    <text x="10" y="12" font-size="10" fill="#0C447C" font-weight="700">₩501,000</text>
+    <!-- 현재가 마커 -->
+    <line x1="207" y1="10" x2="207" y2="38" stroke="#EF9F27" stroke-width="2.5"/>
+    <polygon points="207,8 202,16 212,16" fill="#EF9F27"/>
+    <text x="207" y="52" font-size="10" fill="#EF9F27" font-weight="800" text-anchor="middle">₩1,268K</text>
+    <!-- 피보나치 61.8% 위치 -->
+    <line x1="384" y1="13" x2="384" y2="38" stroke="#6b21a8" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <text x="384" y="11" font-size="9" fill="#6b21a8" text-anchor="middle">Fib61.8%</text>
+    <!-- 52주 고가 -->
+    <text x="650" y="12" font-size="10" fill="#A32D2D" font-weight="700" text-anchor="end">₩2,987,000</text>
   </svg>
-  <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:4px">
-    <span class="tag t-r">역배열 하락추세</span>
-    <span class="tag t-a">52주 저점권 반등</span>
-    <span class="tag t-b">RSI 56.3 중립</span>
-    <span class="tag t-g">단기 정배열 전환</span>
-    <span class="tag t-navy">볼린저 중단 상방</span>
-    <span class="tag t-teal">세력 개입 불명확</span>
-  </div>
-</div>
-
-<!-- ③ 일봉 차트 분석 -->
-<div class="sec">📈 일봉 차트 분석 (최근 20일)</div>
-
-<div class="chart-area">
-<svg viewBox="0 0 680 290" width="100%" style="display:block">
-  <defs>
-    <linearGradient id="upZone" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#EAF3DE" stop-opacity=".7"/>
-      <stop offset="100%" stop-color="#EAF3DE" stop-opacity=".1"/>
-    </linearGradient>
-    <linearGradient id="dnZone" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FCEBEB" stop-opacity=".7"/>
-      <stop offset="100%" stop-color="#FCEBEB" stop-opacity=".1"/>
-    </linearGradient>
-  </defs>
-
-  <!-- 배경 구간 하이라이트 -->
-  <!-- 하락구간 (1~7번째) -->
-  <rect x="22" y="20" width="210" height="160" rx="4" fill="url(#dnZone)"/>
-  <text x="26" y="34" font-size="9" fill="#A32D2D" font-weight="700">▼ 하락·정리 구간</text>
-  <!-- 반등구간 (8~12번째) -->
-  <rect x="232" y="20" width="150" height="160" rx="4" fill="#f5f5f0" fill-opacity=".6"/>
-  <text x="236" y="34" font-size="9" fill="#888780" font-weight="700">≈ 바닥 지지</text>
+  <div style="margin-top:6px">
+    <span class="tag t-r">MA60 역배열 ₩1,441,600</span>
+    <span class="tag t-r">MA120 역배열 ₩1,694,066</span>
+    <span class="tag t-g">MA5 ₩1,280,000</span>
+    <span class="tag t-g">MA20 ₩1,177,200</span>
