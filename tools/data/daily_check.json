@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T15:50:06",
+  "updated_at": "2026-12-06T21:30:05",
   "total": {
     "current": {
       "rounds": 9,
@@ -15,6 +15,106 @@
     }
   },
   "rounds": [
+    {
+      "week": "2026-12-07",
+      "current": {
+        "rows": [
+          {
+            "code": "006400",
+            "name": "삼성SDI",
+            "slot": "main",
+            "planned": true,
+            "slot_label": "메인"
+          },
+          {
+            "code": "005930",
+            "name": "삼성전자",
+            "slot": "rank2",
+            "planned": true,
+            "slot_label": "서브 · 같은섹터2"
+          },
+          {
+            "code": "006260",
+            "name": "LS",
+            "slot": "rank3",
+            "planned": true,
+            "slot_label": "서브 · 같은섹터3"
+          }
+        ],
+        "avg": {},
+        "result": null
+      },
+      "extra": {
+        "sectors": [
+          "전력설비",
+          "반도체"
+        ],
+        "rows": [
+          {
+            "code": "222800",
+            "name": "심텍",
+            "sector": "반도체",
+            "icon": "🔲",
+            "kind": "nps",
+            "new": true
+          },
+          {
+            "code": "131970",
+            "name": "두산테스나",
+            "sector": "반도체",
+            "icon": "🔲",
+            "kind": "nps",
+            "new": true
+          },
+          {
+            "code": "025540",
+            "name": "한국단자",
+            "sector": "전력설비",
+            "icon": "⚡",
+            "kind": "div",
+            "new": true
+          },
+          {
+            "code": "147830",
+            "name": "제룡산업",
+            "sector": "전력설비",
+            "icon": "⚡",
+            "kind": "div",
+            "new": true
+          },
+          {
+            "code": "015860",
+            "name": "일진홀딩스",
+            "sector": "전력설비",
+            "icon": "⚡",
+            "kind": "div",
+            "new": true
+          }
+        ],
+        "dropped": [
+          "한국전력",
+          "한전KPS",
+          "한전기술",
+          "LIG디펜스앤에어로스페이스",
+          "풍산"
+        ],
+        "avg": {},
+        "result": null
+      },
+      "bench": [
+        {
+          "code": "KS11",
+          "name": "코스피"
+        },
+        {
+          "code": "KQ11",
+          "name": "코스닥"
+        }
+      ],
+      "days": [],
+      "status": "대기",
+      "bench_result": {}
+    },
     {
       "week": "2026-11-30",
       "current": {
