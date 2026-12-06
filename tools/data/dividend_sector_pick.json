@@ -1,147 +1,147 @@
 {
-  "generated_at": "2026-11-29T21:00:06",
-  "week": "2026-11-30",
+  "generated_at": "2026-12-06T21:00:06",
+  "week": "2026-12-07",
   "window": {
-    "from": "2026-11-02",
-    "to": "2026-11-27",
+    "from": "2026-11-09",
+    "to": "2026-12-04",
     "trading_days": 20
   },
-  "dividend_as_of": "2026-11-29T20:12:12",
-  "nps_as_of": "2026-11-29T19:32:39",
+  "dividend_as_of": "2026-12-06T20:12:57",
+  "nps_as_of": "2026-12-06T19:30:33",
   "trend": [
     {
-      "sector": "보안",
-      "icon": "🔒",
-      "score": 39.0,
-      "days_up": 8
-    },
-    {
-      "sector": "엔터",
-      "icon": "🎤",
-      "score": 26.0,
-      "days_up": 4
-    },
-    {
-      "sector": "우주항공",
-      "icon": "🛰️",
-      "score": 24.0,
-      "days_up": 4
+      "sector": "전력설비",
+      "icon": "⚡",
+      "score": 43.6,
+      "days_up": 7
     },
     {
       "sector": "반도체",
       "icon": "🔲",
-      "score": 17.8,
-      "days_up": 6
+      "score": 30.6,
+      "days_up": 8
     },
     {
-      "sector": "로봇",
-      "icon": "🦾",
-      "score": 16.6,
-      "days_up": 2
+      "sector": "보안",
+      "icon": "🔒",
+      "score": 30.1,
+      "days_up": 8
     },
     {
-      "sector": "제약/바이오",
-      "icon": "💊",
-      "score": 14.9,
+      "sector": "우주항공",
+      "icon": "🛰️",
+      "score": 28.1,
+      "days_up": 5
+    },
+    {
+      "sector": "엔터",
+      "icon": "🎤",
+      "score": 13.7,
+      "days_up": 3
+    },
+    {
+      "sector": "원자력",
+      "icon": "⚛️",
+      "score": 12.4,
       "days_up": 3
     }
   ],
   "sectors_used": [
-    "원자력",
-    "방산"
+    "전력설비",
+    "반도체"
   ],
   "picks": [
     {
-      "code": "103140",
-      "name": "풍산",
-      "sector": "방산",
-      "icon": "🛡️",
-      "kind": "both",
-      "core": true,
-      "dividend_yield": 3.75,
-      "nps_stake": 8.22,
-      "nps_change": 1.04,
-      "nps_date": "20261002",
-      "reason": " · 국민연금 지분 8.22%로 +1.04%p 늘림 (10/02 공시) · 섹터 배당주 3개 중 배당률 1위",
-      "new": true
-    },
-    {
-      "code": "079550",
-      "name": "LIG디펜스앤에어로스페이스",
-      "sector": "방산",
-      "icon": "🛡️",
+      "code": "222800",
+      "name": "심텍",
+      "sector": "반도체",
+      "icon": "🔲",
       "kind": "nps",
       "core": true,
       "dividend_yield": null,
-      "nps_stake": 10.74,
-      "nps_change": 1.07,
+      "nps_stake": 7.14,
+      "nps_change": 1.05,
       "nps_date": "20261002",
-      "reason": " · 국민연금 지분 10.74%로 +1.07%p 늘림 (10/02 공시)",
+      "reason": "반도체용 인쇄회로기판 · 국민연금 지분 7.14%로 +1.05%p 늘림 (10/02 공시)",
       "new": true
     },
     {
-      "code": "015760",
-      "name": "한국전력",
-      "sector": "원자력",
-      "icon": "⚛️",
-      "kind": "div",
+      "code": "131970",
+      "name": "두산테스나",
+      "sector": "반도체",
+      "icon": "🔲",
+      "kind": "nps",
       "core": true,
-      "dividend_yield": 6.04,
-      "nps_stake": null,
-      "nps_change": null,
-      "nps_date": null,
-      "reason": " · 섹터 배당주 3개 중 배당률 1위 · PBR 0.33 자산가치 이하 · 시총 16.7조 대형주",
+      "dividend_yield": null,
+      "nps_stake": 5.1,
+      "nps_change": 0.18,
+      "nps_date": "20261002",
+      "reason": "반도체 테스트 · 국민연금 지분 5.10%로 +0.18%p 늘림 (10/02 공시)",
       "new": true
     },
     {
-      "code": "051600",
-      "name": "한전KPS",
-      "sector": "원자력",
-      "icon": "⚛️",
+      "code": "025540",
+      "name": "한국단자",
+      "sector": "전력설비",
+      "icon": "⚡",
       "kind": "div",
       "core": true,
-      "dividend_yield": 4.95,
+      "dividend_yield": 7.41,
       "nps_stake": null,
       "nps_change": null,
       "nps_date": null,
-      "reason": " · 섹터 배당주 3개 중 배당률 2위 · 시총 1.6조 대형주",
+      "reason": "전기변환장치(광커넥터,통신용콘넥터,정밀… · 섹터 배당주 11개 중 배당률 1위 · PBR 0.40 자산가치 이하",
       "new": true
     },
     {
-      "code": "052690",
-      "name": "한전기술",
-      "sector": "원자력",
-      "icon": "⚛️",
+      "code": "147830",
+      "name": "제룡산업",
+      "sector": "전력설비",
+      "icon": "⚡",
       "kind": "div",
       "core": true,
-      "dividend_yield": 2.24,
+      "dividend_yield": 4.86,
       "nps_stake": null,
       "nps_change": null,
       "nps_date": null,
-      "reason": " · 섹터 배당주 3개 중 배당률 3위 · 시총 2.5조 대형주",
+      "reason": "송배전 금구류 및 합성수지 제품 · 섹터 배당주 11개 중 배당률 2위 · PER 6.0 이익 대비 저렴",
+      "new": true
+    },
+    {
+      "code": "015860",
+      "name": "일진홀딩스",
+      "sector": "전력설비",
+      "icon": "⚡",
+      "kind": "div",
+      "core": true,
+      "dividend_yield": 2.7,
+      "nps_stake": null,
+      "nps_change": null,
+      "nps_date": null,
+      "reason": "전기산업용기기(개폐기,차단기,배전반) · 섹터 배당주 11개 중 배당률 3위 · PBR 0.48 자산가치 이하",
       "new": true
     }
   ],
   "method": "섹터 캘린더 최근 20거래일 강세 점수(등락률 합 × 최근성 가중) 상위 2개 섹터에서 배당주∩국민연금 지분확대 종목 우선, 연금 관련 3개·나머지 배당률 높은 순으로 총 5개.",
   "prev_picks": {
-    "222800": "심텍",
-    "131970": "두산테스나",
-    "108320": "LX세미콘",
-    "093520": "매커스",
-    "041520": "이엘씨"
+    "103140": "풍산",
+    "079550": "LIG디펜스앤에어로스페이스",
+    "015760": "한국전력",
+    "051600": "한전KPS",
+    "052690": "한전기술"
   },
   "dropped": [
-    "041520",
-    "093520",
-    "108320",
-    "131970",
-    "222800"
+    "015760",
+    "051600",
+    "052690",
+    "079550",
+    "103140"
   ],
   "dropped_names": [
-    "이엘씨",
-    "매커스",
-    "LX세미콘",
-    "두산테스나",
-    "심텍"
+    "한국전력",
+    "한전KPS",
+    "한전기술",
+    "LIG디펜스앤에어로스페이스",
+    "풍산"
   ]
 }
