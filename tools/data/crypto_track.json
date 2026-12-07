@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-07T16:10:05",
+  "generated_at": "2026-12-07T18:10:04",
   "period_start": "2026-04-18",
   "period_end": "2026-12-06",
   "days": 232,
-  "total_value": 8584421,
+  "total_value": 8590561,
   "cash": 7891086,
   "cash_weight": 91.9,
-  "bot_return": -14.7,
-  "btc_return": -41.7,
-  "defense_pp": 27.0,
+  "bot_return": -14.64,
+  "btc_return": -41.3,
+  "defense_pp": 26.7,
   "defense_on": true,
   "coins": [
     {
       "code": "KRW-BTC",
       "name": "비트코인",
       "balance": 0.005,
-      "value": 327685,
+      "value": 329975,
       "weight": 3.8,
-      "price": 65537000.0,
-      "trend_pct": -41.7,
+      "price": 65995000.0,
+      "trend_pct": -41.3,
       "market_status": "🛡️ 방어 모드",
       "grid_percent": 3.0,
       "defense_mode": true
@@ -27,10 +27,10 @@
       "code": "KRW-ETH",
       "name": "이더리움",
       "balance": 0.1,
-      "value": 203200,
+      "value": 205100,
       "weight": 2.4,
-      "price": 2032000.0,
-      "trend_pct": -41.6,
+      "price": 2051000.0,
+      "trend_pct": -41.1,
       "market_status": "🛡️ 방어 모드",
       "grid_percent": 3.0,
       "defense_mode": true
@@ -39,10 +39,10 @@
       "code": "KRW-XRP",
       "name": "리플",
       "balance": 150.0,
-      "value": 162450,
+      "value": 164400,
       "weight": 1.9,
-      "price": 1083.0,
-      "trend_pct": -49.1,
+      "price": 1096.0,
+      "trend_pct": -48.5,
       "market_status": "🛡️ 방어 모드",
       "grid_percent": 3.0,
       "defense_mode": true
@@ -1211,8 +1211,8 @@
     },
     {
       "date": "2026-12-07",
-      "bot": 83.36,
-      "btc_hold": 58.26
+      "bot": 83.42,
+      "btc_hold": 58.67
     }
   ]
 }
