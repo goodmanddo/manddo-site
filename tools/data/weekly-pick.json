@@ -5,7 +5,11 @@
   "week_end": "2026-12-11",
   "status": "active",
   "picks": {
-    "manddo": null,
+    "manddo": {
+      "code": "005180",
+      "name": "빙그레",
+      "reason": "배당 방어주"
+    },
     "ai": {
       "code": "006400",
       "name": "삼성SDI",
@@ -67,5 +71,5 @@
       }
     }
   },
-  "updated_at": "2026-12-07 09:00:11"
+  "updated_at": "2026-12-07 09:30:05"
 }
