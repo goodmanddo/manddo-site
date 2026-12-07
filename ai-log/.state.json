@@ -41,13 +41,30 @@
       "avg_price": 117,
       "current_price": 117,
       "opened_at": "2026-11-12"
+    },
+    "170790": {
+      "name": "파이오링크",
+      "qty": 30,
+      "avg_price": 16640,
+      "current_price": 16640,
+      "opened_at": "2026-12-07"
+    },
+    "206560": {
+      "name": "덱스터",
+      "qty": 240,
+      "avg_price": 2080,
+      "current_price": 2080,
+      "opened_at": "2026-12-07"
+    },
+    "304840": {
+      "name": "타임X AI",
+      "qty": 228,
+      "avg_price": 2181,
+      "current_price": 2190,
+      "opened_at": "2026-12-07"
     }
   },
   "history": [
-    {
-      "date": "2026-11-09",
-      "total_eval": 17069135
-    },
     {
       "date": "2026-11-09",
       "total_eval": 17069135
@@ -283,6 +300,10 @@
     {
       "date": "2026-12-07",
       "total_eval": 16247785
+    },
+    {
+      "date": "2026-12-07",
+      "total_eval": 16249515
     }
   ],
   "completed_trades": [

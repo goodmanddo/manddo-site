@@ -1,9 +1,9 @@
 {
   "date": "2026-12-07",
   "start_date": "2026-05-03",
-  "cumulative_return": -18.76,
-  "week_return": -3.17,
-  "day_return": -2.21,
+  "cumulative_return": -18.75,
+  "week_return": -3.16,
+  "day_return": -2.2,
   "today_realized_avg": 0.0,
   "today_trade_count": 0,
   "today_win_count": 0,
@@ -47,6 +47,33 @@
       "weight_pct": 17,
       "hold_days": 0,
       "reason": "변동성 축소 후 방향성 회복 구간 포착."
+    },
+    {
+      "name": "파이오링크",
+      "slug": "",
+      "market": "코스피",
+      "entry_to_current_pct": 0.0,
+      "weight_pct": 3,
+      "hold_days": 0,
+      "reason": "거래량 확대와 차트 흐름 안정으로 신규 편입."
+    },
+    {
+      "name": "덱스터",
+      "slug": "",
+      "market": "코스피",
+      "entry_to_current_pct": 0.0,
+      "weight_pct": 3,
+      "hold_days": 0,
+      "reason": "변동성 축소 후 방향성 회복 구간 포착."
+    },
+    {
+      "name": "타임X AI",
+      "slug": "",
+      "market": "코스피",
+      "entry_to_current_pct": 0.41,
+      "weight_pct": 3,
+      "hold_days": 0,
+      "reason": "거래량 확대와 차트 흐름 안정으로 신규 편입."
     },
     {
       "name": "파워로직스",
@@ -93,6 +120,24 @@
     },
     {
       "name": "모아라이프플러스",
+      "slug": "",
+      "market": "코스피",
+      "weight_pct": 3
+    },
+    {
+      "name": "파이오링크",
+      "slug": "",
+      "market": "코스피",
+      "weight_pct": 3
+    },
+    {
+      "name": "덱스터",
+      "slug": "",
+      "market": "코스피",
+      "weight_pct": 3
+    },
+    {
+      "name": "타임X AI",
       "slug": "",
       "market": "코스피",
       "weight_pct": 3
@@ -181,7 +226,7 @@
     },
     {
       "date": "2026-12-07",
-      "cumulative_return": -18.76
+      "cumulative_return": -18.75
     }
   ]
 }
