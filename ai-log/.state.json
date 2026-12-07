@@ -1,11 +1,39 @@
 {
   "last_holdings": {
+    "005930": {
+      "name": "삼성전자",
+      "qty": 4,
+      "avg_price": 192600,
+      "current_price": 185500,
+      "opened_at": "2026-12-07"
+    },
+    "006260": {
+      "name": "LS",
+      "qty": 3,
+      "avg_price": 224500,
+      "current_price": 225500,
+      "opened_at": "2026-12-07"
+    },
+    "006400": {
+      "name": "삼성SDI",
+      "qty": 9,
+      "avg_price": 457500,
+      "current_price": 441500,
+      "opened_at": "2026-12-07"
+    },
     "047310": {
       "name": "파워로직스",
       "qty": 135,
       "avg_price": 3690,
-      "current_price": 3690,
+      "current_price": 3260,
       "opened_at": "2026-12-04"
+    },
+    "091160": {
+      "name": "KODEX 반도체",
+      "qty": 30,
+      "avg_price": 94861,
+      "current_price": 89850,
+      "opened_at": "2026-12-07"
     },
     "142760": {
       "name": "모아라이프플러스",
@@ -16,10 +44,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-11-09",
-      "total_eval": 17069195
-    },
     {
       "date": "2026-11-09",
       "total_eval": 17069135
@@ -255,6 +279,10 @@
     {
       "date": "2026-12-04",
       "total_eval": 16614603
+    },
+    {
+      "date": "2026-12-07",
+      "total_eval": 16247785
     }
   ],
   "completed_trades": [
