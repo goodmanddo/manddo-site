@@ -4,35 +4,35 @@
       "name": "삼성전자",
       "qty": 4,
       "avg_price": 192600,
-      "current_price": 185500,
+      "current_price": 187000,
       "opened_at": "2026-12-07"
     },
     "006260": {
       "name": "LS",
       "qty": 3,
       "avg_price": 224500,
-      "current_price": 225500,
+      "current_price": 235500,
       "opened_at": "2026-12-07"
     },
     "006400": {
       "name": "삼성SDI",
       "qty": 9,
       "avg_price": 457500,
-      "current_price": 441500,
+      "current_price": 474500,
       "opened_at": "2026-12-07"
     },
     "047310": {
       "name": "파워로직스",
       "qty": 135,
       "avg_price": 3690,
-      "current_price": 3260,
+      "current_price": 3150,
       "opened_at": "2026-12-04"
     },
     "091160": {
       "name": "KODEX 반도체",
       "qty": 30,
       "avg_price": 94861,
-      "current_price": 89850,
+      "current_price": 92000,
       "opened_at": "2026-12-07"
     },
     "142760": {
@@ -41,34 +41,9 @@
       "avg_price": 117,
       "current_price": 117,
       "opened_at": "2026-11-12"
-    },
-    "170790": {
-      "name": "파이오링크",
-      "qty": 30,
-      "avg_price": 16640,
-      "current_price": 16640,
-      "opened_at": "2026-12-07"
-    },
-    "206560": {
-      "name": "덱스터",
-      "qty": 240,
-      "avg_price": 2080,
-      "current_price": 2080,
-      "opened_at": "2026-12-07"
-    },
-    "304840": {
-      "name": "타임X AI",
-      "qty": 228,
-      "avg_price": 2181,
-      "current_price": 2190,
-      "opened_at": "2026-12-07"
     }
   },
   "history": [
-    {
-      "date": "2026-11-10",
-      "total_eval": 17416129
-    },
     {
       "date": "2026-11-10",
       "total_eval": 17416119
@@ -304,6 +279,10 @@
     {
       "date": "2026-12-07",
       "total_eval": 16249515
+    },
+    {
+      "date": "2026-12-08",
+      "total_eval": 16549640
     }
   ],
   "completed_trades": [
@@ -1349,6 +1328,30 @@
       "date": "2026-12-04",
       "is_win": true,
       "hold_days": 4
+    },
+    {
+      "name": "파이오링크",
+      "code": "170790",
+      "return_pct": 0.3,
+      "date": "2026-12-08",
+      "is_win": true,
+      "hold_days": 1
+    },
+    {
+      "name": "덱스터",
+      "code": "206560",
+      "return_pct": -9.38,
+      "date": "2026-12-08",
+      "is_win": false,
+      "hold_days": 1
+    },
+    {
+      "name": "타임X AI",
+      "code": "304840",
+      "return_pct": -6.46,
+      "date": "2026-12-08",
+      "is_win": false,
+      "hold_days": 1
     }
   ]
 }

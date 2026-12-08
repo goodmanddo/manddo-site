@@ -1,98 +1,103 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "start_date": "2026-05-03",
-  "cumulative_return": -18.75,
-  "week_return": -2.2,
-  "day_return": -2.2,
-  "today_realized_avg": 0.0,
-  "today_trade_count": 0,
-  "today_win_count": 0,
-  "today_loss_count": 0,
+  "cumulative_return": -17.25,
+  "week_return": -0.39,
+  "day_return": 1.85,
+  "today_realized_avg": -5.18,
+  "today_trade_count": 3,
+  "today_win_count": 1,
+  "today_loss_count": 2,
   "win_rate": 40,
-  "total_trades": 132,
-  "ai_commentary": "오늘은 삼성전자, LS, 삼성SDI 등 신규 편입. 시작 이후 누적 -18.8%.",
+  "total_trades": 135,
+  "ai_commentary": "오늘은 삼성전자, LS, 삼성SDI 등 신규 편입. 2건은 손절 규칙에 따라 정리. 시작 이후 누적 -17.3%.",
   "new_buys": [
     {
       "name": "삼성전자",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -3.69,
+      "entry_to_current_pct": -2.91,
       "weight_pct": 5,
-      "hold_days": 0,
+      "hold_days": 1,
       "reason": "최근 매물대 정리 후 수급 우호 전환 포착."
     },
     {
       "name": "LS",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": 0.45,
+      "entry_to_current_pct": 4.9,
       "weight_pct": 4,
-      "hold_days": 0,
+      "hold_days": 1,
       "reason": "기관·외국인 수급 흐름 개선 신호 확인."
     },
     {
       "name": "삼성SDI",
       "slug": "samsung-sdi",
       "market": "코스피",
-      "entry_to_current_pct": -3.5,
-      "weight_pct": 24,
-      "hold_days": 0,
+      "entry_to_current_pct": 3.72,
+      "weight_pct": 26,
+      "hold_days": 1,
       "reason": "최근 매물대 정리 후 수급 우호 전환 포착."
     },
     {
       "name": "KODEX 반도체",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -5.28,
+      "entry_to_current_pct": -3.02,
       "weight_pct": 17,
-      "hold_days": 0,
+      "hold_days": 1,
       "reason": "변동성 축소 후 방향성 회복 구간 포착."
-    },
-    {
-      "name": "파이오링크",
-      "slug": "",
-      "market": "코스피",
-      "entry_to_current_pct": 0.0,
-      "weight_pct": 3,
-      "hold_days": 0,
-      "reason": "거래량 확대와 차트 흐름 안정으로 신규 편입."
-    },
-    {
-      "name": "덱스터",
-      "slug": "",
-      "market": "코스피",
-      "entry_to_current_pct": 0.0,
-      "weight_pct": 3,
-      "hold_days": 0,
-      "reason": "변동성 축소 후 방향성 회복 구간 포착."
-    },
-    {
-      "name": "타임X AI",
-      "slug": "",
-      "market": "코스피",
-      "entry_to_current_pct": 0.41,
-      "weight_pct": 3,
-      "hold_days": 0,
-      "reason": "거래량 확대와 차트 흐름 안정으로 신규 편입."
     },
     {
       "name": "파워로직스",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -11.65,
+      "entry_to_current_pct": -14.63,
       "weight_pct": 3,
-      "hold_days": 3,
+      "hold_days": 4,
       "reason": "변동성 축소 후 방향성 회복 구간 포착."
     }
   ],
-  "exits": [],
-  "weekly_losses": [],
+  "exits": [
+    {
+      "type": "loss",
+      "name": "덱스터",
+      "slug": "",
+      "market": "코스피",
+      "return_pct": -9.38,
+      "hold_days": 1,
+      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
+    },
+    {
+      "type": "loss",
+      "name": "타임X AI",
+      "slug": "",
+      "market": "코스피",
+      "return_pct": -6.46,
+      "hold_days": 1,
+      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
+    }
+  ],
+  "weekly_losses": [
+    {
+      "name": "타임X AI",
+      "slug": "",
+      "return_pct": -6.46,
+      "lesson": "손절 규칙을 지킨 건 맞지만, 진입 시점 재검토 필요."
+    },
+    {
+      "name": "덱스터",
+      "slug": "",
+      "return_pct": -9.38,
+      "lesson": "손절 규칙을 지킨 건 맞지만, 진입 시점 재검토 필요."
+    }
+  ],
   "holdings": [
     {
       "name": "삼성SDI",
       "slug": "samsung-sdi",
       "market": "코스피",
-      "weight_pct": 24
+      "weight_pct": 26
     },
     {
       "name": "KODEX 반도체",
@@ -123,31 +128,9 @@
       "slug": "",
       "market": "코스피",
       "weight_pct": 3
-    },
-    {
-      "name": "파이오링크",
-      "slug": "",
-      "market": "코스피",
-      "weight_pct": 3
-    },
-    {
-      "name": "덱스터",
-      "slug": "",
-      "market": "코스피",
-      "weight_pct": 3
-    },
-    {
-      "name": "타임X AI",
-      "slug": "",
-      "market": "코스피",
-      "weight_pct": 3
     }
   ],
   "return_history": [
-    {
-      "date": "2026-11-09",
-      "cumulative_return": -14.65
-    },
     {
       "date": "2026-11-10",
       "cumulative_return": -12.92
@@ -227,6 +210,10 @@
     {
       "date": "2026-12-07",
       "cumulative_return": -18.75
+    },
+    {
+      "date": "2026-12-08",
+      "cumulative_return": -17.25
     }
   ]
 }
