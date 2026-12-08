@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T22:01:09",
-  "count": 83,
+  "generated_at": "2026-12-08T09:01:33",
+  "count": 85,
   "milestone_note": "각 수치는 '출시 D-40/D-30/D-7 시점 종가 대비 현재 수익률'. 출시일은 잠정이며 변동될 수 있음.",
   "items": [
     {
@@ -14,24 +14,24 @@
       "date_label": "",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 12200,
-      "dday": 5,
+      "price": 12260,
+      "dday": 4,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": 5.2,
-          "excess": 11.2
+          "ret": 5.7,
+          "excess": 13.7
         },
         "d30": {
           "status": "done",
-          "ret": 2.5,
-          "excess": 2.4
+          "ret": 3.0,
+          "excess": 5.1
         },
         "d7": {
           "status": "done",
-          "ret": 2.7,
-          "excess": 4.2
+          "ret": 3.2,
+          "excess": 6.8
         }
       },
       "post_ret": null
@@ -47,24 +47,24 @@
       "date_label": "",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 12200,
-      "dday": 5,
+      "price": 12260,
+      "dday": 4,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": 5.2,
-          "excess": 11.2
+          "ret": 5.7,
+          "excess": 13.8
         },
         "d30": {
           "status": "done",
-          "ret": 2.5,
-          "excess": 2.4
+          "ret": 3.0,
+          "excess": 5.1
         },
         "d7": {
           "status": "done",
-          "ret": 2.7,
-          "excess": 4.2
+          "ret": 3.2,
+          "excess": 6.9
         }
       },
       "post_ret": null
@@ -80,24 +80,24 @@
       "date_label": "",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31050,
-      "dday": 5,
+      "price": 30900,
+      "dday": 4,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": 4.5,
-          "excess": 16.5
+          "ret": 4.0,
+          "excess": 18.0
         },
         "d30": {
           "status": "done",
-          "ret": -2.1,
-          "excess": 0.8
+          "ret": -2.5,
+          "excess": 2.6
         },
         "d7": {
           "status": "done",
-          "ret": 2.0,
-          "excess": 2.7
+          "ret": 1.5,
+          "excess": 4.4
         }
       },
       "post_ret": null
@@ -113,24 +113,24 @@
       "date_label": "",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 12200,
-      "dday": 5,
+      "price": 12210,
+      "dday": 4,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": 5.2,
-          "excess": 11.2
+          "ret": 5.3,
+          "excess": 13.9
         },
         "d30": {
           "status": "done",
-          "ret": 2.5,
-          "excess": 2.4
+          "ret": 2.6,
+          "excess": 5.2
         },
         "d7": {
           "status": "done",
-          "ret": 2.7,
-          "excess": 4.2
+          "ret": 2.8,
+          "excess": 7.0
         }
       },
       "post_ret": null
@@ -146,24 +146,24 @@
       "date_label": "",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 7320,
-      "dday": 5,
+      "price": 7230,
+      "dday": 4,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": -22.0,
-          "excess": -16.0
+          "ret": -22.9,
+          "excess": -14.2
         },
         "d30": {
           "status": "done",
-          "ret": -9.0,
-          "excess": -9.1
+          "ret": -10.1,
+          "excess": -7.3
         },
         "d7": {
           "status": "done",
-          "ret": 0.1,
-          "excess": 1.6
+          "ret": -1.1,
+          "excess": 3.2
         }
       },
       "post_ret": null
@@ -179,19 +179,19 @@
       "date_label": "2026년 연내 출시 목표 (잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 24,
+      "price": 31500,
+      "dday": 23,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": -1.7,
-          "excess": -9.0
+          "ret": -1.3,
+          "excess": -6.2
         },
         "d30": {
           "status": "done",
-          "ret": 2.5,
-          "excess": 4.1
+          "ret": 2.9,
+          "excess": 6.7
         },
         "d7": {
           "status": "pending"
@@ -210,19 +210,19 @@
       "date_label": "2026년 연내 출시 목표 (잠정)",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 186200,
-      "dday": 24,
+      "price": 185800,
+      "dday": 23,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": 3.7,
-          "excess": -5.1
+          "ret": 3.5,
+          "excess": -2.8
         },
         "d30": {
           "status": "done",
-          "ret": 0.5,
-          "excess": 6.2
+          "ret": 0.3,
+          "excess": 8.1
         },
         "d7": {
           "status": "pending"
@@ -241,19 +241,19 @@
       "date_label": "2026년 하반기 (잠정)",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 12200,
-      "dday": 24,
+      "price": 12260,
+      "dday": 23,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": -4.8,
-          "excess": -13.6
+          "ret": -4.4,
+          "excess": -10.7
         },
         "d30": {
           "status": "done",
-          "ret": -3.0,
-          "excess": 2.7
+          "ret": -2.5,
+          "excess": 5.3
         },
         "d7": {
           "status": "pending"
@@ -272,19 +272,19 @@
       "date_label": "2026년 연내 출시 목표(잠정)",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 7320,
-      "dday": 24,
+      "price": 7300,
+      "dday": 23,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": 5.9,
-          "excess": -2.9
+          "ret": 5.6,
+          "excess": -0.7
         },
         "d30": {
           "status": "done",
-          "ret": 0.8,
-          "excess": 6.5
+          "ret": 0.6,
+          "excess": 8.4
         },
         "d7": {
           "status": "pending"
@@ -303,19 +303,19 @@
       "date_label": "2026년 연내 출시 목표(잠정)",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 186200,
-      "dday": 24,
+      "price": 185800,
+      "dday": 23,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": 3.7,
-          "excess": -5.1
+          "ret": 3.5,
+          "excess": -2.8
         },
         "d30": {
           "status": "done",
-          "ret": 0.5,
-          "excess": 6.2
+          "ret": 0.3,
+          "excess": 8.1
         },
         "d7": {
           "status": "pending"
@@ -334,19 +334,19 @@
       "date_label": "2026년 연내 예정",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 24,
+      "price": 31500,
+      "dday": 23,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": -1.7,
-          "excess": -9.0
+          "ret": -1.3,
+          "excess": -6.2
         },
         "d30": {
           "status": "done",
-          "ret": 2.5,
-          "excess": 4.1
+          "ret": 2.9,
+          "excess": 6.7
         },
         "d7": {
           "status": "pending"
@@ -365,19 +365,19 @@
       "date_label": "2026년 연내 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 9740,
-      "dday": 24,
+      "price": 9700,
+      "dday": 23,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": -2.6,
-          "excess": -11.4
+          "ret": -3.0,
+          "excess": -9.2
         },
         "d30": {
           "status": "done",
-          "ret": -7.6,
-          "excess": -1.9
+          "ret": -8.0,
+          "excess": -0.1
         },
         "d7": {
           "status": "pending"
@@ -396,19 +396,19 @@
       "date_label": "2026년 연내(잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 196200,
-      "dday": 24,
+      "price": 197300,
+      "dday": 23,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": -3.1,
-          "excess": -10.4
+          "ret": -2.6,
+          "excess": -7.5
         },
         "d30": {
           "status": "done",
-          "ret": -5.4,
-          "excess": -3.8
+          "ret": -4.9,
+          "excess": -1.1
         },
         "d7": {
           "status": "pending"
@@ -427,19 +427,19 @@
       "date_label": "연내 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 14450,
-      "dday": 24,
+      "price": 14250,
+      "dday": 23,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": -0.8,
-          "excess": -9.6
+          "ret": -2.2,
+          "excess": -8.0
         },
         "d30": {
           "status": "done",
-          "ret": -2.7,
-          "excess": 3.0
+          "ret": -4.0,
+          "excess": 4.3
         },
         "d7": {
           "status": "pending"
@@ -458,19 +458,19 @@
       "date_label": "12월 글로벌 테스트 후 출시 미확정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 7320,
-      "dday": 24,
+      "price": 7230,
+      "dday": 23,
       "launched": false,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": 5.9,
-          "excess": -2.9
+          "ret": 4.6,
+          "excess": -1.2
         },
         "d30": {
           "status": "done",
-          "ret": 0.8,
-          "excess": 6.5
+          "ret": -0.4,
+          "excess": 7.9
         },
         "d7": {
           "status": "pending"
@@ -489,8 +489,8 @@
       "date_label": "2027년 1분기 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 12200,
-      "dday": 55,
+      "price": 12260,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -516,8 +516,8 @@
       "date_label": "2027년 1분기 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 12200,
-      "dday": 55,
+      "price": 12260,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -543,8 +543,8 @@
       "date_label": "2027년 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 8800,
-      "dday": 55,
+      "price": 8740,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -570,8 +570,8 @@
       "date_label": "2027년 예정(잠정)",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 28250,
-      "dday": 55,
+      "price": 28000,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -597,8 +597,8 @@
       "date_label": "2027년",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 196200,
-      "dday": 55,
+      "price": 196800,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -624,8 +624,8 @@
       "date_label": "2027년",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 196200,
-      "dday": 55,
+      "price": 196800,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -651,8 +651,8 @@
       "date_label": "2027년",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 196200,
-      "dday": 55,
+      "price": 196800,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -678,8 +678,8 @@
       "date_label": "2027년 1분기 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 186200,
-      "dday": 55,
+      "price": 185800,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -706,7 +706,7 @@
       "bench": "069500",
       "bench_name": "코스피200",
       "price": 31350,
-      "dday": 55,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -733,7 +733,7 @@
       "bench": "069500",
       "bench_name": "코스피200",
       "price": 31350,
-      "dday": 55,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -759,8 +759,8 @@
       "date_label": "2027년 예정(잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 196200,
-      "dday": 55,
+      "price": 196800,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -786,8 +786,8 @@
       "date_label": "2027년 예정(잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 196200,
-      "dday": 55,
+      "price": 196800,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -813,8 +813,8 @@
       "date_label": "2027년 1분기 예정(잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 55,
+      "price": 31300,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -840,8 +840,8 @@
       "date_label": "2027년 예정(잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 55,
+      "price": 31300,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -867,8 +867,8 @@
       "date_label": "2027년 초",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 55,
+      "price": 31300,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -894,8 +894,8 @@
       "date_label": "2027년 (잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 55,
+      "price": 31300,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -921,8 +921,8 @@
       "date_label": "2027년 (잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 196200,
-      "dday": 55,
+      "price": 197200,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -948,8 +948,8 @@
       "date_label": "2027년 (잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 196200,
-      "dday": 55,
+      "price": 197200,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -975,8 +975,8 @@
       "date_label": "2027년 (잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 55,
+      "price": 31300,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1002,8 +1002,8 @@
       "date_label": "2027년 (잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 55,
+      "price": 31300,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1029,8 +1029,8 @@
       "date_label": "2027년 (잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 55,
+      "price": 31300,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1056,8 +1056,35 @@
       "date_label": "2027년 (잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 55,
+      "price": 31300,
+      "dday": 54,
+      "launched": false,
+      "milestones": {
+        "d40": {
+          "status": "pending"
+        },
+        "d30": {
+          "status": "pending"
+        },
+        "d7": {
+          "status": "pending"
+        }
+      },
+      "post_ret": null
+    },
+    {
+      "company": "넷마블",
+      "code": "251270",
+      "game": "이블베인(Evil Vein)",
+      "launch_date": "20270131",
+      "status": "expected",
+      "note": "자동등록 2026-11-17 (출처 뉴스핌)",
+      "tentative": true,
+      "date_label": "2027년 (잠정)",
+      "bench": "069500",
+      "bench_name": "코스피200",
+      "price": 31300,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1083,8 +1110,8 @@
       "date_label": "2027년 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 14450,
-      "dday": 55,
+      "price": 14260,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1110,8 +1137,8 @@
       "date_label": "2027년 예정(잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 27850,
-      "dday": 55,
+      "price": 27650,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1137,8 +1164,8 @@
       "date_label": "2027년 1분기",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 55,
+      "price": 31250,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1164,8 +1191,8 @@
       "date_label": "2027년 이후 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 14450,
-      "dday": 55,
+      "price": 14260,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1191,8 +1218,8 @@
       "date_label": "2027년 이후 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 14450,
-      "dday": 55,
+      "price": 14260,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1218,8 +1245,8 @@
       "date_label": "2027년 초 FGT 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 8800,
-      "dday": 55,
+      "price": 8690,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1245,8 +1272,8 @@
       "date_label": "2027년 1분기 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 12200,
-      "dday": 55,
+      "price": 12210,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1272,8 +1299,8 @@
       "date_label": "2027년 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 28250,
-      "dday": 55,
+      "price": 27900,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1299,8 +1326,8 @@
       "date_label": "2027년 예정(잠정)",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 28250,
-      "dday": 55,
+      "price": 27900,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1326,8 +1353,8 @@
       "date_label": "2027년 CBT 후 출시(잠정)",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 7320,
-      "dday": 55,
+      "price": 7230,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1353,8 +1380,8 @@
       "date_label": "2027년(잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 55,
+      "price": 31250,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1380,8 +1407,8 @@
       "date_label": "2027년 1분기 예정",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 55,
+      "price": 31250,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1407,8 +1434,8 @@
       "date_label": "2027년 예정",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 196200,
-      "dday": 55,
+      "price": 197300,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1434,8 +1461,8 @@
       "date_label": "2027년 초 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 15570,
-      "dday": 55,
+      "price": 15530,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1461,8 +1488,8 @@
       "date_label": "2027년 (잠정)",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 8800,
-      "dday": 55,
+      "price": 8710,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1488,8 +1515,8 @@
       "date_label": "2027년 상반기",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 7320,
-      "dday": 55,
+      "price": 7230,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1515,8 +1542,8 @@
       "date_label": "2027년 상반기",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 8800,
-      "dday": 55,
+      "price": 8710,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1542,8 +1569,8 @@
       "date_label": "2027년 상반기 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 12130,
-      "dday": 55,
+      "price": 12270,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1569,8 +1596,8 @@
       "date_label": "2027년 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 8800,
-      "dday": 55,
+      "price": 8710,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1596,8 +1623,8 @@
       "date_label": "2027년 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 8800,
-      "dday": 55,
+      "price": 8710,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1623,8 +1650,8 @@
       "date_label": "2027년 상반기 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 186200,
-      "dday": 55,
+      "price": 185400,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1650,8 +1677,8 @@
       "date_label": "2027년(잠정)",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 186200,
-      "dday": 55,
+      "price": 185400,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1677,8 +1704,8 @@
       "date_label": "2027년 상반기~연내",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 186200,
-      "dday": 55,
+      "price": 185400,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1704,8 +1731,8 @@
       "date_label": "2027년 상반기·하반기",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 31350,
-      "dday": 55,
+      "price": 31250,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1731,8 +1758,8 @@
       "date_label": "2027년 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 12130,
-      "dday": 55,
+      "price": 12270,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1758,8 +1785,8 @@
       "date_label": "2027년 상반기~연내",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 186200,
-      "dday": 55,
+      "price": 185400,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1785,8 +1812,8 @@
       "date_label": "2027년 상반기",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 12130,
-      "dday": 55,
+      "price": 12270,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1812,8 +1839,8 @@
       "date_label": "2027년(잠정)",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 14450,
-      "dday": 55,
+      "price": 14250,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1839,8 +1866,8 @@
       "date_label": "2027년 1분기(잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 55,
+      "price": 31250,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1866,8 +1893,8 @@
       "date_label": "2027년 예정",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 196200,
-      "dday": 55,
+      "price": 197200,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1893,8 +1920,8 @@
       "date_label": "2027년 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 14450,
-      "dday": 55,
+      "price": 14250,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1920,8 +1947,8 @@
       "date_label": "2027년 상반기 7종·하반기 6종",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 31350,
-      "dday": 55,
+      "price": 31250,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1947,8 +1974,35 @@
       "date_label": "2027년 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 14450,
-      "dday": 55,
+      "price": 14250,
+      "dday": 54,
+      "launched": false,
+      "milestones": {
+        "d40": {
+          "status": "pending"
+        },
+        "d30": {
+          "status": "pending"
+        },
+        "d7": {
+          "status": "pending"
+        }
+      },
+      "post_ret": null
+    },
+    {
+      "company": "위메이드",
+      "code": "112040",
+      "game": "나이트 크로우 중국판(야아·夜鸦) (중국 출시)",
+      "launch_date": "20270131",
+      "status": "expected",
+      "note": "자동등록 2026-12-08 (출처 게임인사이트)",
+      "tentative": true,
+      "date_label": "2027년 예정",
+      "bench": "229200",
+      "bench_name": "코스닥150",
+      "price": 14250,
+      "dday": 54,
       "launched": false,
       "milestones": {
         "d40": {
@@ -1974,8 +2028,8 @@
       "date_label": "2027년 2분기 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 12200,
-      "dday": 144,
+      "price": 12210,
+      "dday": 143,
       "launched": false,
       "milestones": {
         "d40": {
@@ -2001,8 +2055,8 @@
       "date_label": "2027년 2분기 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 14450,
-      "dday": 144,
+      "price": 14260,
+      "dday": 143,
       "launched": false,
       "milestones": {
         "d40": {
@@ -2028,8 +2082,8 @@
       "date_label": "2027년 2분기 예정",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 196200,
-      "dday": 144,
+      "price": 197300,
+      "dday": 143,
       "launched": false,
       "milestones": {
         "d40": {
@@ -2055,8 +2109,8 @@
       "date_label": "2027년 2분기 출시 목표",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 12200,
-      "dday": 144,
+      "price": 12190,
+      "dday": 143,
       "launched": false,
       "milestones": {
         "d40": {
@@ -2082,8 +2136,8 @@
       "date_label": "2027년 하반기",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 186200,
-      "dday": 236,
+      "price": 185800,
+      "dday": 235,
       "launched": false,
       "milestones": {
         "d40": {
@@ -2109,8 +2163,8 @@
       "date_label": "2027년 하반기 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 14450,
-      "dday": 236,
+      "price": 14260,
+      "dday": 235,
       "launched": false,
       "milestones": {
         "d40": {
@@ -2136,8 +2190,8 @@
       "date_label": "2027년 하반기 예정(잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 27850,
-      "dday": 236,
+      "price": 27650,
+      "dday": 235,
       "launched": false,
       "milestones": {
         "d40": {
@@ -2163,8 +2217,8 @@
       "date_label": "2027년 중반(잠정)",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 27850,
-      "dday": 236,
+      "price": 27650,
+      "dday": 235,
       "launched": false,
       "milestones": {
         "d40": {
@@ -2190,8 +2244,8 @@
       "date_label": "2028년 이후 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 14450,
-      "dday": 420,
+      "price": 14260,
+      "dday": 419,
       "launched": false,
       "milestones": {
         "d40": {
@@ -2217,27 +2271,27 @@
       "date_label": "2026년 연내 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 28250,
-      "dday": -7,
+      "price": 27900,
+      "dday": -8,
       "launched": true,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": -15.4,
-          "excess": -1.2
+          "ret": -16.5,
+          "excess": -0.1
         },
         "d30": {
           "status": "done",
-          "ret": -9.7,
-          "excess": -5.7
+          "ret": -10.9,
+          "excess": -4.4
         },
         "d7": {
           "status": "done",
-          "ret": 6.6,
-          "excess": -3.7
+          "ret": 5.3,
+          "excess": -2.1
         }
       },
-      "post_ret": 0.2
+      "post_ret": -1.1
     },
     {
       "company": "엔씨소프트",
@@ -2250,27 +2304,27 @@
       "date_label": "2026년 말~2027년 1분기 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 186200,
-      "dday": -7,
+      "price": 185400,
+      "dday": -8,
       "launched": true,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": -13.0,
-          "excess": 1.2
+          "ret": -13.4,
+          "excess": 3.0
         },
         "d30": {
           "status": "done",
-          "ret": -7.6,
-          "excess": -3.6
+          "ret": -8.0,
+          "excess": -1.5
         },
         "d7": {
           "status": "done",
-          "ret": 10.2,
-          "excess": -0.1
+          "ret": 9.8,
+          "excess": 2.4
         }
       },
-      "post_ret": -1.1
+      "post_ret": -1.5
     },
     {
       "company": "엔씨소프트",
@@ -2283,27 +2337,27 @@
       "date_label": "2026년 연내 예정",
       "bench": "229200",
       "bench_name": "코스닥150",
-      "price": 186200,
-      "dday": -7,
+      "price": 185400,
+      "dday": -8,
       "launched": true,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": -13.0,
-          "excess": 1.2
+          "ret": -13.4,
+          "excess": 2.9
         },
         "d30": {
           "status": "done",
-          "ret": -7.6,
-          "excess": -3.6
+          "ret": -8.0,
+          "excess": -1.6
         },
         "d7": {
           "status": "done",
-          "ret": 10.2,
-          "excess": -0.1
+          "ret": 9.8,
+          "excess": 2.3
         }
       },
-      "post_ret": -1.1
+      "post_ret": -1.5
     },
     {
       "company": "크래프톤",
@@ -2316,27 +2370,27 @@
       "date_label": "2026년 연내 예정",
       "bench": "069500",
       "bench_name": "코스피200",
-      "price": 196200,
-      "dday": -7,
+      "price": 197300,
+      "dday": -8,
       "launched": true,
       "milestones": {
         "d40": {
           "status": "done",
-          "ret": 0.9,
-          "excess": 9.8
+          "ret": 1.4,
+          "excess": 12.4
         },
         "d30": {
           "status": "done",
-          "ret": 7.7,
-          "excess": 17.7
+          "ret": 8.3,
+          "excess": 20.3
         },
         "d7": {
           "status": "done",
-          "ret": 2.8,
-          "excess": -8.0
+          "ret": 3.4,
+          "excess": -4.9
         }
       },
-      "post_ret": -6.3
+      "post_ret": -5.8
     }
   ]
 }
