@@ -1,83 +1,64 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "start_date": "2026-05-03",
-  "cumulative_return": -17.25,
-  "week_return": 1.86,
-  "day_return": 1.85,
-  "today_realized_avg": -5.18,
-  "today_trade_count": 3,
-  "today_win_count": 1,
-  "today_loss_count": 2,
+  "cumulative_return": -18.18,
+  "week_return": 0.71,
+  "day_return": -1.12,
+  "today_realized_avg": 0.0,
+  "today_trade_count": 0,
+  "today_win_count": 0,
+  "today_loss_count": 0,
   "win_rate": 40,
   "total_trades": 135,
-  "ai_commentary": "오늘은 삼성전자, LS, 삼성SDI 등 신규 편입. 2건은 손절 규칙에 따라 정리. 시작 이후 누적 -17.3%.",
+  "ai_commentary": "오늘은 삼성전자, LS, 삼성SDI 등 신규 편입. 시작 이후 누적 -18.2%.",
   "new_buys": [
     {
       "name": "삼성전자",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -2.91,
-      "weight_pct": 5,
-      "hold_days": 1,
+      "entry_to_current_pct": -5.3,
+      "weight_pct": 4,
+      "hold_days": 2,
       "reason": "최근 매물대 정리 후 수급 우호 전환 포착."
     },
     {
       "name": "LS",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": 4.9,
+      "entry_to_current_pct": 3.56,
       "weight_pct": 4,
-      "hold_days": 1,
+      "hold_days": 2,
       "reason": "기관·외국인 수급 흐름 개선 신호 확인."
     },
     {
       "name": "삼성SDI",
       "slug": "samsung-sdi",
       "market": "코스피",
-      "entry_to_current_pct": 3.72,
-      "weight_pct": 26,
-      "hold_days": 1,
+      "entry_to_current_pct": 1.2,
+      "weight_pct": 25,
+      "hold_days": 2,
       "reason": "최근 매물대 정리 후 수급 우호 전환 포착."
     },
     {
       "name": "KODEX 반도체",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -3.02,
-      "weight_pct": 17,
-      "hold_days": 1,
+      "entry_to_current_pct": -5.27,
+      "weight_pct": 16,
+      "hold_days": 2,
       "reason": "변동성 축소 후 방향성 회복 구간 포착."
     },
     {
       "name": "파워로직스",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -14.63,
+      "entry_to_current_pct": -12.74,
       "weight_pct": 3,
-      "hold_days": 4,
+      "hold_days": 5,
       "reason": "변동성 축소 후 방향성 회복 구간 포착."
     }
   ],
-  "exits": [
-    {
-      "type": "loss",
-      "name": "덱스터",
-      "slug": "",
-      "market": "코스피",
-      "return_pct": -9.38,
-      "hold_days": 1,
-      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
-    },
-    {
-      "type": "loss",
-      "name": "타임X AI",
-      "slug": "",
-      "market": "코스피",
-      "return_pct": -6.46,
-      "hold_days": 1,
-      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
-    }
-  ],
+  "exits": [],
   "weekly_losses": [
     {
       "name": "타임X AI",
@@ -97,19 +78,19 @@
       "name": "삼성SDI",
       "slug": "samsung-sdi",
       "market": "코스피",
-      "weight_pct": 26
+      "weight_pct": 25
     },
     {
       "name": "KODEX 반도체",
       "slug": "",
       "market": "코스피",
-      "weight_pct": 17
+      "weight_pct": 16
     },
     {
       "name": "삼성전자",
       "slug": "",
       "market": "코스피",
-      "weight_pct": 5
+      "weight_pct": 4
     },
     {
       "name": "LS",
@@ -131,10 +112,6 @@
     }
   ],
   "return_history": [
-    {
-      "date": "2026-11-10",
-      "cumulative_return": -12.92
-    },
     {
       "date": "2026-11-11",
       "cumulative_return": -11.54
@@ -214,6 +191,10 @@
     {
       "date": "2026-12-08",
       "cumulative_return": -17.25
+    },
+    {
+      "date": "2026-12-09",
+      "cumulative_return": -18.18
     }
   ]
 }
