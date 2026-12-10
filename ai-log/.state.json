@@ -4,35 +4,35 @@
       "name": "삼성전자",
       "qty": 4,
       "avg_price": 192600,
-      "current_price": 182400,
+      "current_price": 186900,
       "opened_at": "2026-12-07"
     },
     "006260": {
       "name": "LS",
       "qty": 3,
       "avg_price": 224500,
-      "current_price": 232500,
+      "current_price": 231000,
       "opened_at": "2026-12-07"
     },
     "006400": {
       "name": "삼성SDI",
       "qty": 9,
       "avg_price": 457500,
-      "current_price": 463000,
+      "current_price": 473000,
       "opened_at": "2026-12-07"
     },
     "047310": {
       "name": "파워로직스",
       "qty": 135,
       "avg_price": 3690,
-      "current_price": 3220,
+      "current_price": 3200,
       "opened_at": "2026-12-04"
     },
     "091160": {
       "name": "KODEX 반도체",
       "qty": 30,
       "avg_price": 94861,
-      "current_price": 89865,
+      "current_price": 91625,
       "opened_at": "2026-12-07"
     },
     "142760": {
@@ -44,10 +44,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-11-12",
-      "total_eval": 17359031
-    },
     {
       "date": "2026-11-12",
       "total_eval": 17358961
@@ -283,6 +279,10 @@
     {
       "date": "2026-12-09",
       "total_eval": 16364140
+    },
+    {
+      "date": "2026-12-10",
+      "total_eval": 16517740
     }
   ],
   "completed_trades": [

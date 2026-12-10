@@ -1,60 +1,60 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "start_date": "2026-05-03",
-  "cumulative_return": -18.18,
-  "week_return": -1.12,
-  "day_return": -1.12,
+  "cumulative_return": -17.41,
+  "week_return": -0.19,
+  "day_return": 0.94,
   "today_realized_avg": 0.0,
   "today_trade_count": 0,
   "today_win_count": 0,
   "today_loss_count": 0,
   "win_rate": 40,
   "total_trades": 135,
-  "ai_commentary": "오늘은 삼성전자, LS, 삼성SDI 등 신규 편입. 시작 이후 누적 -18.2%.",
+  "ai_commentary": "오늘은 삼성전자, LS, 삼성SDI 등 신규 편입. 시작 이후 누적 -17.4%.",
   "new_buys": [
     {
       "name": "삼성전자",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -5.3,
-      "weight_pct": 4,
-      "hold_days": 2,
+      "entry_to_current_pct": -2.96,
+      "weight_pct": 5,
+      "hold_days": 3,
       "reason": "최근 매물대 정리 후 수급 우호 전환 포착."
     },
     {
       "name": "LS",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": 3.56,
+      "entry_to_current_pct": 2.9,
       "weight_pct": 4,
-      "hold_days": 2,
+      "hold_days": 3,
       "reason": "기관·외국인 수급 흐름 개선 신호 확인."
     },
     {
       "name": "삼성SDI",
       "slug": "samsung-sdi",
       "market": "코스피",
-      "entry_to_current_pct": 1.2,
-      "weight_pct": 25,
-      "hold_days": 2,
+      "entry_to_current_pct": 3.39,
+      "weight_pct": 26,
+      "hold_days": 3,
       "reason": "최근 매물대 정리 후 수급 우호 전환 포착."
     },
     {
       "name": "KODEX 반도체",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -5.27,
-      "weight_pct": 16,
-      "hold_days": 2,
+      "entry_to_current_pct": -3.41,
+      "weight_pct": 17,
+      "hold_days": 3,
       "reason": "변동성 축소 후 방향성 회복 구간 포착."
     },
     {
       "name": "파워로직스",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -12.74,
+      "entry_to_current_pct": -13.28,
       "weight_pct": 3,
-      "hold_days": 5,
+      "hold_days": 6,
       "reason": "변동성 축소 후 방향성 회복 구간 포착."
     }
   ],
@@ -78,19 +78,19 @@
       "name": "삼성SDI",
       "slug": "samsung-sdi",
       "market": "코스피",
-      "weight_pct": 25
+      "weight_pct": 26
     },
     {
       "name": "KODEX 반도체",
       "slug": "",
       "market": "코스피",
-      "weight_pct": 16
+      "weight_pct": 17
     },
     {
       "name": "삼성전자",
       "slug": "",
       "market": "코스피",
-      "weight_pct": 4
+      "weight_pct": 5
     },
     {
       "name": "LS",
@@ -112,10 +112,6 @@
     }
   ],
   "return_history": [
-    {
-      "date": "2026-11-11",
-      "cumulative_return": -11.54
-    },
     {
       "date": "2026-11-12",
       "cumulative_return": -13.21
@@ -195,6 +191,10 @@
     {
       "date": "2026-12-09",
       "cumulative_return": -18.18
+    },
+    {
+      "date": "2026-12-10",
+      "cumulative_return": -17.41
     }
   ]
 }
