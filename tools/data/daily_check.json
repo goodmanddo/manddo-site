@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:22:10",
+  "updated_at": "2026-12-13T21:30:05",
   "total": {
     "current": {
       "rounds": 10,
@@ -15,6 +15,106 @@
     }
   },
   "rounds": [
+    {
+      "week": "2026-12-14",
+      "current": {
+        "rows": [
+          {
+            "code": "035420",
+            "name": "NAVER",
+            "slot": "main",
+            "planned": true,
+            "slot_label": "메인"
+          },
+          {
+            "code": "035720",
+            "name": "카카오",
+            "slot": "rank2",
+            "planned": true,
+            "slot_label": "서브 · 같은섹터2"
+          },
+          {
+            "code": "259960",
+            "name": "크래프톤",
+            "slot": "rank3",
+            "planned": true,
+            "slot_label": "서브 · 같은섹터3"
+          }
+        ],
+        "avg": {},
+        "result": null
+      },
+      "extra": {
+        "sectors": [
+          "보안",
+          "전력설비"
+        ],
+        "rows": [
+          {
+            "code": "136540",
+            "name": "윈스테크넷",
+            "sector": "보안",
+            "icon": "🔒",
+            "kind": "div",
+            "new": true
+          },
+          {
+            "code": "143160",
+            "name": "아이디스",
+            "sector": "보안",
+            "icon": "🔒",
+            "kind": "div",
+            "new": true
+          },
+          {
+            "code": "032190",
+            "name": "다우데이타",
+            "sector": "보안",
+            "icon": "🔒",
+            "kind": "div",
+            "new": true
+          },
+          {
+            "code": "067920",
+            "name": "이글루",
+            "sector": "보안",
+            "icon": "🔒",
+            "kind": "div",
+            "new": true
+          },
+          {
+            "code": "170790",
+            "name": "파이오링크",
+            "sector": "보안",
+            "icon": "🔒",
+            "kind": "div",
+            "new": true
+          }
+        ],
+        "dropped": [
+          "일진홀딩스",
+          "한국단자",
+          "두산테스나",
+          "제룡산업",
+          "심텍"
+        ],
+        "avg": {},
+        "result": null
+      },
+      "bench": [
+        {
+          "code": "KS11",
+          "name": "코스피"
+        },
+        {
+          "code": "KQ11",
+          "name": "코스닥"
+        }
+      ],
+      "days": [],
+      "status": "대기",
+      "bench_result": {}
+    },
     {
       "week": "2026-12-07",
       "current": {
