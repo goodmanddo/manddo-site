@@ -1,14 +1,21 @@
 {
-  "updated_at": "2026-12-10T09:10:07",
+  "updated_at": "2026-12-14T09:10:07",
   "start": "2026-10-26",
   "total": {
-    "days": 13,
-    "avg": 2.92,
+    "days": 14,
+    "avg": 1.47,
     "win": 4,
-    "cum": 33.71,
-    "fill_rate": 25.1
+    "cum": 10.58,
+    "fill_rate": 23.9
   },
   "days": [
+    {
+      "date": "2026-12-10",
+      "limitup": 5,
+      "ordered": 4,
+      "filled": 0,
+      "status": "미체결"
+    },
     {
       "date": "2026-12-09",
       "limitup": 4,
@@ -35,8 +42,9 @@
       "date": "2026-12-04",
       "limitup": 8,
       "ordered": 5,
-      "filled": 0,
-      "status": "보유중"
+      "filled": 1,
+      "status": "완료",
+      "ret": -17.3
     },
     {
       "date": "2026-12-03",
