@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-27T15:20:13",
-  "n_rounds": 22,
-  "n_paired": 10,
+  "generated_at": "2026-12-14T09:02:09",
+  "n_rounds": 24,
+  "n_paired": 11,
   "paired_stock": {
-    "n": 10,
-    "winrate": 40,
-    "mean": -2.09,
-    "cum": -20.9
+    "n": 11,
+    "winrate": 45,
+    "mean": -1.78,
+    "cum": -19.6
   },
   "paired_etf": {
-    "n": 10,
-    "winrate": 50,
-    "mean": 1.25,
-    "cum": 12.5
+    "n": 11,
+    "winrate": 45,
+    "mean": 0.45,
+    "cum": 4.9
   },
   "rounds": [
     {
@@ -212,6 +212,24 @@
       "stock_ret": -1.89,
       "etf_name": "KODEX 자동차",
       "etf_ret": 7.71
+    },
+    {
+      "buy_date": "2026-11-30",
+      "sell_date": "2026-12-04",
+      "round": 31,
+      "stock_name": "POSCO홀딩스",
+      "stock_ret": -0.38,
+      "etf_name": null,
+      "etf_ret": null
+    },
+    {
+      "buy_date": "2026-12-07",
+      "sell_date": "2026-12-14",
+      "round": 32,
+      "stock_name": "삼성SDI",
+      "stock_ret": 1.31,
+      "etf_name": "KODEX 반도체",
+      "etf_ret": -7.57
     }
   ]
 }
