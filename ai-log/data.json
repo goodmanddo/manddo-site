@@ -1,92 +1,55 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "start_date": "2026-05-03",
-  "cumulative_return": -18.92,
-  "week_return": -0.9,
-  "day_return": -1.82,
-  "today_realized_avg": -6.13,
-  "today_trade_count": 4,
-  "today_win_count": 1,
-  "today_loss_count": 3,
+  "cumulative_return": -19.26,
+  "week_return": -1.32,
+  "day_return": -0.42,
+  "today_realized_avg": 0.0,
+  "today_trade_count": 0,
+  "today_win_count": 0,
+  "today_loss_count": 0,
   "win_rate": 40,
   "total_trades": 139,
-  "ai_commentary": "오늘은 NAVER, 카카오, 크래프톤 등 신규 편입. 1건 익절로 수익 확정. 3건은 손절 규칙에 따라 정리. 시작 이후 누적 -18.9%.",
+  "ai_commentary": "오늘은 더즌, NAVER, 카카오 등 신규 편입. 시작 이후 누적 -19.3%.",
   "new_buys": [
+    {
+      "name": "더즌",
+      "slug": "",
+      "market": "코스피",
+      "entry_to_current_pct": 0.0,
+      "weight_pct": 3,
+      "hold_days": 0,
+      "reason": "기관·외국인 수급 흐름 개선 신호 확인."
+    },
     {
       "name": "NAVER",
       "slug": "naver",
       "market": "코스피",
-      "entry_to_current_pct": -0.13,
+      "entry_to_current_pct": -2.44,
       "weight_pct": 13,
-      "hold_days": 0,
+      "hold_days": 1,
       "reason": "거래량 확대와 차트 흐름 안정으로 신규 편입."
     },
     {
       "name": "카카오",
       "slug": "kakao",
       "market": "코스피",
-      "entry_to_current_pct": 2.74,
+      "entry_to_current_pct": 0.97,
       "weight_pct": 3,
-      "hold_days": 0,
+      "hold_days": 1,
       "reason": "수급 개선 신호와 단기 추세 회복 구간에서 진입."
     },
     {
       "name": "크래프톤",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": 1.46,
+      "entry_to_current_pct": 0.0,
       "weight_pct": 1,
-      "hold_days": 0,
+      "hold_days": 1,
       "reason": "단기 흐름 전환 신호와 거래량 증가 동반."
-    },
-    {
-      "name": "KODEX 반도체",
-      "slug": "",
-      "market": "코스피",
-      "entry_to_current_pct": -0.24,
-      "weight_pct": 9,
-      "hold_days": 7,
-      "reason": "변동성 축소 후 방향성 회복 구간 포착."
     }
   ],
-  "exits": [
-    {
-      "type": "loss",
-      "name": "삼성전자",
-      "slug": "",
-      "market": "코스피",
-      "return_pct": -6.65,
-      "hold_days": 7,
-      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
-    },
-    {
-      "type": "loss",
-      "name": "LS",
-      "slug": "",
-      "market": "코스피",
-      "return_pct": -2.0,
-      "hold_days": 7,
-      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
-    },
-    {
-      "type": "win",
-      "name": "삼성SDI",
-      "slug": "samsung-sdi",
-      "market": "코스피",
-      "return_pct": 1.2,
-      "hold_days": 7,
-      "reason": "목표 수익 구간 도달. 분할 익절로 수익 확정."
-    },
-    {
-      "type": "loss",
-      "name": "파워로직스",
-      "slug": "",
-      "market": "코스피",
-      "return_pct": -17.07,
-      "hold_days": 10,
-      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
-    }
-  ],
+  "exits": [],
   "weekly_losses": [
     {
       "name": "파워로직스",
@@ -122,6 +85,12 @@
     },
     {
       "name": "모아라이프플러스",
+      "slug": "",
+      "market": "코스피",
+      "weight_pct": 3
+    },
+    {
+      "name": "더즌",
       "slug": "",
       "market": "코스피",
       "weight_pct": 3
@@ -217,6 +186,10 @@
     {
       "date": "2026-12-14",
       "cumulative_return": -18.92
+    },
+    {
+      "date": "2026-12-15",
+      "cumulative_return": -19.26
     }
   ]
 }
