@@ -14,6 +14,13 @@
       "current_price": 29500,
       "opened_at": "2026-12-14"
     },
+    "038060": {
+      "name": "루멘스바이오스",
+      "qty": 106,
+      "avg_price": 4695,
+      "current_price": 4695,
+      "opened_at": "2026-12-16"
+    },
     "091160": {
       "name": "KODEX 반도체",
       "qty": 16,
@@ -37,10 +44,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-11-16",
-      "total_eval": 16500405
-    },
     {
       "date": "2026-11-17",
       "total_eval": 16328680
@@ -276,6 +279,10 @@
     {
       "date": "2026-12-16",
       "total_eval": 16085818
+    },
+    {
+      "date": "2026-12-16",
+      "total_eval": 16085758
     }
   ],
   "completed_trades": [

@@ -10,8 +10,17 @@
   "today_loss_count": 0,
   "win_rate": 40,
   "total_trades": 140,
-  "ai_commentary": "오늘은 NAVER, 카카오, 크래프톤 등 신규 편입. 1건 익절로 수익 확정. 시작 이후 누적 -19.6%.",
+  "ai_commentary": "오늘은 루멘스바이오스, NAVER, 카카오 등 신규 편입. 1건 익절로 수익 확정. 시작 이후 누적 -19.6%.",
   "new_buys": [
+    {
+      "name": "루멘스바이오스",
+      "slug": "",
+      "market": "코스피",
+      "entry_to_current_pct": 0.0,
+      "weight_pct": 3,
+      "hold_days": 0,
+      "reason": "최근 매물대 정리 후 수급 우호 전환 포착."
+    },
     {
       "name": "NAVER",
       "slug": "naver",
@@ -77,6 +86,12 @@
       "slug": "",
       "market": "코스피",
       "weight_pct": 9
+    },
+    {
+      "name": "루멘스바이오스",
+      "slug": "",
+      "market": "코스피",
+      "weight_pct": 3
     },
     {
       "name": "모아라이프플러스",
