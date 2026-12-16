@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:10:08",
+  "updated_at": "2026-12-16T20:05:06",
   "start": "2026-10-26",
   "total": {
     "days": 15,
@@ -9,6 +9,13 @@
     "fill_rate": 23.6
   },
   "days": [
+    {
+      "date": "2026-12-16",
+      "limitup": 6,
+      "ordered": 5,
+      "filled": 1,
+      "status": "보유중"
+    },
     {
       "date": "2026-12-15",
       "limitup": 6,
