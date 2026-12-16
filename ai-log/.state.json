@@ -4,21 +4,21 @@
       "name": "NAVER",
       "qty": 13,
       "avg_price": 159800,
-      "current_price": 155900,
+      "current_price": 147700,
       "opened_at": "2026-12-14"
     },
     "035720": {
       "name": "카카오",
       "qty": 13,
       "avg_price": 31000,
-      "current_price": 31300,
+      "current_price": 29500,
       "opened_at": "2026-12-14"
     },
     "091160": {
       "name": "KODEX 반도체",
       "qty": 16,
       "avg_price": 87230,
-      "current_price": 86400,
+      "current_price": 89165,
       "opened_at": "2026-12-07"
     },
     "142760": {
@@ -32,22 +32,11 @@
       "name": "크래프톤",
       "qty": 1,
       "avg_price": 205500,
-      "current_price": 205500,
+      "current_price": 201000,
       "opened_at": "2026-12-14"
-    },
-    "462860": {
-      "name": "더즌",
-      "qty": 171,
-      "avg_price": 2910,
-      "current_price": 2910,
-      "opened_at": "2026-12-15"
     }
   },
   "history": [
-    {
-      "date": "2026-11-16",
-      "total_eval": 16500405
-    },
     {
       "date": "2026-11-16",
       "total_eval": 16500405
@@ -283,6 +272,10 @@
     {
       "date": "2026-12-15",
       "total_eval": 16148131
+    },
+    {
+      "date": "2026-12-16",
+      "total_eval": 16085818
     }
   ],
   "completed_trades": [
@@ -1384,6 +1377,14 @@
       "date": "2026-12-14",
       "is_win": false,
       "hold_days": 10
+    },
+    {
+      "name": "더즌",
+      "code": "462860",
+      "return_pct": 5.84,
+      "date": "2026-12-16",
+      "is_win": true,
+      "hold_days": 1
     }
   ]
 }
