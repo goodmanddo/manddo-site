@@ -1,66 +1,63 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "start_date": "2026-05-03",
-  "cumulative_return": -19.57,
-  "week_return": -0.39,
-  "day_return": -0.39,
-  "today_realized_avg": 5.84,
+  "cumulative_return": -19.39,
+  "week_return": -0.16,
+  "day_return": 0.23,
+  "today_realized_avg": -6.18,
   "today_trade_count": 1,
-  "today_win_count": 1,
-  "today_loss_count": 0,
+  "today_win_count": 0,
+  "today_loss_count": 1,
   "win_rate": 40,
-  "total_trades": 140,
-  "ai_commentary": "오늘은 루멘스바이오스, NAVER, 카카오 등 신규 편입. 1건 익절로 수익 확정. 시작 이후 누적 -19.6%.",
+  "total_trades": 141,
+  "ai_commentary": "오늘은 NAVER, 카카오, 크래프톤 등 신규 편입. 1건은 손절 규칙에 따라 정리. 시작 이후 누적 -19.4%.",
   "new_buys": [
-    {
-      "name": "루멘스바이오스",
-      "slug": "",
-      "market": "코스피",
-      "entry_to_current_pct": 0.0,
-      "weight_pct": 3,
-      "hold_days": 0,
-      "reason": "최근 매물대 정리 후 수급 우호 전환 포착."
-    },
     {
       "name": "NAVER",
       "slug": "naver",
       "market": "코스피",
-      "entry_to_current_pct": -7.57,
+      "entry_to_current_pct": -6.63,
       "weight_pct": 12,
-      "hold_days": 2,
+      "hold_days": 3,
       "reason": "거래량 확대와 차트 흐름 안정으로 신규 편입."
     },
     {
       "name": "카카오",
       "slug": "kakao",
       "market": "코스피",
-      "entry_to_current_pct": -4.84,
+      "entry_to_current_pct": -6.61,
       "weight_pct": 2,
-      "hold_days": 2,
+      "hold_days": 3,
       "reason": "수급 개선 신호와 단기 추세 회복 구간에서 진입."
     },
     {
       "name": "크래프톤",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -2.19,
+      "entry_to_current_pct": -3.41,
       "weight_pct": 1,
-      "hold_days": 2,
+      "hold_days": 3,
       "reason": "단기 흐름 전환 신호와 거래량 증가 동반."
     }
   ],
   "exits": [
     {
-      "type": "win",
-      "name": "더즌",
+      "type": "loss",
+      "name": "루멘스바이오스",
       "slug": "",
       "market": "코스피",
-      "return_pct": 5.84,
+      "return_pct": -6.18,
       "hold_days": 1,
-      "reason": "목표 수익 구간 도달. 분할 익절로 수익 확정."
+      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
     }
   ],
   "weekly_losses": [
+    {
+      "name": "루멘스바이오스",
+      "slug": "",
+      "return_pct": -6.18,
+      "lesson": "손절 규칙을 지킨 건 맞지만, 진입 시점 재검토 필요."
+    },
     {
       "name": "파워로직스",
       "slug": "",
@@ -86,12 +83,6 @@
       "slug": "",
       "market": "코스피",
       "weight_pct": 9
-    },
-    {
-      "name": "루멘스바이오스",
-      "slug": "",
-      "market": "코스피",
-      "weight_pct": 3
     },
     {
       "name": "모아라이프플러스",
@@ -196,6 +187,10 @@
     {
       "date": "2026-12-16",
       "cumulative_return": -19.57
+    },
+    {
+      "date": "2026-12-17",
+      "cumulative_return": -19.39
     }
   ]
 }

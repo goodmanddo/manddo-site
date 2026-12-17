@@ -4,28 +4,21 @@
       "name": "NAVER",
       "qty": 13,
       "avg_price": 159800,
-      "current_price": 147700,
+      "current_price": 149200,
       "opened_at": "2026-12-14"
     },
     "035720": {
       "name": "카카오",
       "qty": 13,
       "avg_price": 31000,
-      "current_price": 29500,
+      "current_price": 28950,
       "opened_at": "2026-12-14"
-    },
-    "038060": {
-      "name": "루멘스바이오스",
-      "qty": 106,
-      "avg_price": 4695,
-      "current_price": 4695,
-      "opened_at": "2026-12-16"
     },
     "091160": {
       "name": "KODEX 반도체",
       "qty": 16,
       "avg_price": 87230,
-      "current_price": 89165,
+      "current_price": 92800,
       "opened_at": "2026-12-07"
     },
     "142760": {
@@ -39,15 +32,11 @@
       "name": "크래프톤",
       "qty": 1,
       "avg_price": 205500,
-      "current_price": 201000,
+      "current_price": 198500,
       "opened_at": "2026-12-14"
     }
   },
   "history": [
-    {
-      "date": "2026-11-17",
-      "total_eval": 16328680
-    },
     {
       "date": "2026-11-17",
       "total_eval": 16328680
@@ -283,6 +272,10 @@
     {
       "date": "2026-12-16",
       "total_eval": 16085758
+    },
+    {
+      "date": "2026-12-17",
+      "total_eval": 16122035
     }
   ],
   "completed_trades": [
@@ -1391,6 +1384,14 @@
       "return_pct": 5.84,
       "date": "2026-12-16",
       "is_win": true,
+      "hold_days": 1
+    },
+    {
+      "name": "루멘스바이오스",
+      "code": "038060",
+      "return_pct": -6.18,
+      "date": "2026-12-17",
+      "is_win": false,
       "hold_days": 1
     }
   ]
