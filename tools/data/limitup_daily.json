@@ -1,14 +1,21 @@
 {
-  "updated_at": "2026-12-18T09:10:10",
+  "updated_at": "2026-12-18T20:05:06",
   "start": "2026-10-26",
   "total": {
     "days": 16,
     "avg": 1.24,
     "win": 5,
     "cum": 9.3,
-    "fill_rate": 23.2
+    "fill_rate": 22.9
   },
   "days": [
+    {
+      "date": "2026-12-18",
+      "limitup": 5,
+      "ordered": 4,
+      "filled": 0,
+      "status": "미체결"
+    },
     {
       "date": "2026-12-17",
       "limitup": 6,
