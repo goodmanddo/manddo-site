@@ -1,46 +1,14 @@
 {
   "last_holdings": {
-    "035420": {
-      "name": "NAVER",
-      "qty": 13,
-      "avg_price": 159800,
-      "current_price": 149200,
-      "opened_at": "2026-12-14"
-    },
-    "035720": {
-      "name": "카카오",
-      "qty": 13,
-      "avg_price": 31000,
-      "current_price": 28950,
-      "opened_at": "2026-12-14"
-    },
-    "091160": {
-      "name": "KODEX 반도체",
-      "qty": 16,
-      "avg_price": 87230,
-      "current_price": 92800,
-      "opened_at": "2026-12-07"
-    },
     "142760": {
       "name": "모아라이프플러스",
       "qty": 4273,
       "avg_price": 117,
       "current_price": 117,
       "opened_at": "2026-11-12"
-    },
-    "259960": {
-      "name": "크래프톤",
-      "qty": 1,
-      "avg_price": 205500,
-      "current_price": 198500,
-      "opened_at": "2026-12-14"
     }
   },
   "history": [
-    {
-      "date": "2026-11-18",
-      "total_eval": 16556775
-    },
     {
       "date": "2026-11-18",
       "total_eval": 16556775
@@ -276,6 +244,10 @@
     {
       "date": "2026-12-17",
       "total_eval": 16122035
+    },
+    {
+      "date": "2026-12-18",
+      "total_eval": 16123214
     }
   ],
   "completed_trades": [
@@ -1393,6 +1365,38 @@
       "date": "2026-12-17",
       "is_win": false,
       "hold_days": 1
+    },
+    {
+      "name": "NAVER",
+      "code": "035420",
+      "return_pct": -6.32,
+      "date": "2026-12-18",
+      "is_win": false,
+      "hold_days": 4
+    },
+    {
+      "name": "카카오",
+      "code": "035720",
+      "return_pct": -5.65,
+      "date": "2026-12-18",
+      "is_win": false,
+      "hold_days": 4
+    },
+    {
+      "name": "KODEX 반도체",
+      "code": "091160",
+      "return_pct": 5.12,
+      "date": "2026-12-18",
+      "is_win": true,
+      "hold_days": 11
+    },
+    {
+      "name": "크래프톤",
+      "code": "259960",
+      "return_pct": -4.77,
+      "date": "2026-12-18",
+      "is_win": false,
+      "hold_days": 4
     }
   ]
 }
