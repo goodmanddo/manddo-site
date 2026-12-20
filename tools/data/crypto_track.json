@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-20T22:10:21",
+  "generated_at": "2026-12-21T08:10:05",
   "period_start": "2026-04-18",
   "period_end": "2026-12-20",
   "days": 243,
-  "total_value": 8650379,
-  "cash": 6245321,
-  "cash_weight": 72.2,
-  "bot_return": -14.16,
-  "btc_return": -43.1,
-  "defense_pp": 28.9,
+  "total_value": 8602321,
+  "cash": 5781733,
+  "cash_weight": 67.2,
+  "bot_return": -14.64,
+  "btc_return": -44.2,
+  "defense_pp": 29.6,
   "defense_on": true,
   "coins": [
     {
       "code": "KRW-ETH",
       "name": "이더리움",
-      "balance": 0.49957373,
-      "value": 1066590,
-      "weight": 12.3,
-      "price": 2135000.0,
-      "trend_pct": -38.7,
+      "balance": 0.79947998,
+      "value": 1666116,
+      "weight": 19.4,
+      "price": 2084000.0,
+      "trend_pct": -40.1,
       "market_status": "🌊 고변동성",
       "grid_percent": 2.0,
       "defense_mode": false
     },
     {
-      "code": "KRW-XRP",
-      "name": "리플",
-      "balance": 649.81242152,
-      "value": 697899,
-      "weight": 8.1,
-      "price": 1074.0,
-      "trend_pct": -49.5,
-      "market_status": "🌊 고변동성",
-      "grid_percent": 2.0,
-      "defense_mode": true
-    },
-    {
       "code": "KRW-BTC",
       "name": "비트코인",
       "balance": 0.00999983,
-      "value": 640569,
-      "weight": 7.4,
-      "price": 64058000.0,
-      "trend_pct": -43.1,
+      "value": 627669,
+      "weight": 7.3,
+      "price": 62768000.0,
+      "trend_pct": -44.2,
+      "market_status": "🛡️ 방어 모드",
+      "grid_percent": 3.0,
+      "defense_mode": true
+    },
+    {
+      "code": "KRW-XRP",
+      "name": "리플",
+      "balance": 499.81242152,
+      "value": 526802,
+      "weight": 6.1,
+      "price": 1054.0,
+      "trend_pct": -50.4,
       "market_status": "🛡️ 방어 모드",
       "grid_percent": 3.0,
       "defense_mode": true
@@ -1265,9 +1265,9 @@
       "btc_hold": 55.95
     },
     {
-      "date": "2026-12-20",
-      "bot": 83.89,
-      "btc_hold": 56.95
+      "date": "2026-12-21",
+      "bot": 83.42,
+      "btc_hold": 55.8
     }
   ]
 }
