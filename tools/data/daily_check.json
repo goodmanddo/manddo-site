@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:50:06",
+  "updated_at": "2026-12-20T21:30:05",
   "total": {
     "current": {
       "rounds": 11,
@@ -15,6 +15,100 @@
     }
   },
   "rounds": [
+    {
+      "week": "2026-12-21",
+      "current": {
+        "rows": [
+          {
+            "code": "000660",
+            "name": "SK하이닉스",
+            "slot": "main",
+            "planned": true,
+            "slot_label": "메인"
+          },
+          {
+            "code": "000990",
+            "name": "DB하이텍",
+            "slot": "rank2",
+            "planned": true,
+            "slot_label": "서브 · 같은섹터2"
+          },
+          {
+            "code": "042700",
+            "name": "한미반도체",
+            "slot": "rank3",
+            "planned": true,
+            "slot_label": "서브 · 같은섹터3"
+          }
+        ],
+        "avg": {},
+        "result": null
+      },
+      "extra": {
+        "sectors": [
+          "보안",
+          "전력설비"
+        ],
+        "rows": [
+          {
+            "code": "136540",
+            "name": "윈스테크넷",
+            "sector": "보안",
+            "icon": "🔒",
+            "kind": "div",
+            "new": false
+          },
+          {
+            "code": "143160",
+            "name": "아이디스",
+            "sector": "보안",
+            "icon": "🔒",
+            "kind": "div",
+            "new": false
+          },
+          {
+            "code": "032190",
+            "name": "다우데이타",
+            "sector": "보안",
+            "icon": "🔒",
+            "kind": "div",
+            "new": false
+          },
+          {
+            "code": "067920",
+            "name": "이글루",
+            "sector": "보안",
+            "icon": "🔒",
+            "kind": "div",
+            "new": false
+          },
+          {
+            "code": "170790",
+            "name": "파이오링크",
+            "sector": "보안",
+            "icon": "🔒",
+            "kind": "div",
+            "new": false
+          }
+        ],
+        "dropped": [],
+        "avg": {},
+        "result": null
+      },
+      "bench": [
+        {
+          "code": "KS11",
+          "name": "코스피"
+        },
+        {
+          "code": "KQ11",
+          "name": "코스닥"
+        }
+      ],
+      "days": [],
+      "status": "대기",
+      "bench_result": {}
+    },
     {
       "week": "2026-12-14",
       "current": {
