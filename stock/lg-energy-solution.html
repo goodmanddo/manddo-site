@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="robots" content="noindex,follow">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG에너지솔루션 세력·차트 분석</title>
 <meta name="stock-name" content="LG에너지솔루션">
 <meta name="stock-code" content="373220">
@@ -11,46 +11,48 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif;background:#f5f5f0;color:#2c2c2a;padding:16px;font-size:14px}
 .wrap{max-width:740px;margin:0 auto}
-.sec{font-size:13px;font-weight:700;margin:18px 0 8px;padding-bottom:4px;border-bottom:1px solid #d3d1c7;color:#2c2c2a}
+.sec{font-size:13px;font-weight:700;margin:18px 0 8px;padding-bottom:4px;border-bottom:1px solid #d3d1c7;color:#444}
 .card{background:#fff;border:1px solid #d3d1c7;border-radius:10px;padding:12px 14px;margin-bottom:8px}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
 .g4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px}
-.met{background:#fff;border:1px solid #d3d1c7;border-radius:8px;padding:10px 12px;text-align:center}
-.ml{font-size:11px;color:#888780;margin-bottom:4px}
-.mv{font-size:17px;font-weight:800;line-height:1}
-.ms{font-size:11px;color:#888780;margin-top:3px}
-.tag{display:inline-block;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:700;margin:2px 2px 2px 0}
-.t-r{background:#fdecea;color:#A32D2D}
-.t-g{background:#e6f7f0;color:#1D9E75}
+.met{background:#fff;border:1px solid #d3d1c7;border-radius:8px;padding:10px 12px}
+.ml{font-size:11px;color:#888;margin-bottom:3px}
+.mv{font-size:17px;font-weight:800;color:#2c2c2a}
+.ms{font-size:11px;color:#999;margin-top:2px}
+.tag{display:inline-block;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:700;margin:2px}
+.t-r{background:#fdeaea;color:#A32D2D}
+.t-g{background:#e6f7ef;color:#1D6B4A}
 .t-b{background:#e8f0fb;color:#1a4fa0}
-.t-a{background:#fef3e2;color:#b56a00}
-.t-p{background:#f0ebfb;color:#6b35b8}
-.t-teal{background:#e0f4f4;color:#0d7a7a}
-.t-navy{background:#e8edf5;color:#1a3160}
-.zone{margin-bottom:9px;padding:9px 12px;background:#fafaf8;border-left:3px solid #d3d1c7;border-radius:0 6px 6px 0}
-.zone .dot{font-size:12px;font-weight:700;margin-bottom:4px}
-.zone p{font-size:12.5px;color:#444;line-height:1.6}
-.row{display:flex;align-items:flex-start;gap:8px;padding:5px 0;border-bottom:1px solid #f0efeb;font-size:12.5px}
-.row:last-child{border-bottom:none}
-.rr{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px}
-.rn{display:flex;align-items:center;justify-content:center;min-width:22px;height:22px;background:#1a3160;color:#fff;border-radius:50%;font-size:11px;font-weight:700;flex-shrink:0;margin-top:1px}
-.rt{font-size:12.5px;color:#333;line-height:1.6}
-.info-box{background:#e6f7f0;border:1px solid #a3d9c0;border-radius:8px;padding:11px 14px;margin-bottom:8px}
-.warn-box{background:#fef3e2;border:1px solid #f5c97a;border-radius:8px;padding:11px 14px;margin-bottom:8px}
-.danger-box{background:#fdecea;border:1px solid #e8a3a0;border-radius:8px;padding:11px 14px;margin-bottom:8px}
-.navy-box{background:#e8edf5;border:1px solid #a0b0cc;border-radius:10px;padding:14px 16px;margin-bottom:8px}
-.navy-box h2{font-size:15px;font-weight:800;color:#1a3160;margin-bottom:8px}
-.score-wrap{background:#e8e8e4;border-radius:6px;height:10px;overflow:hidden;margin-top:4px}
-.score-fill{height:10px;border-radius:6px;transition:width .5s}
-.strategy-box{background:#fff;border:1px solid #d3d1c7;border-radius:8px;padding:11px 13px;text-align:center}
-.strategy-box .sl{font-size:11px;color:#888780;margin-bottom:3px}
-.strategy-box .sp{font-size:16px;font-weight:800}
-.chart-area{width:100%;overflow:hidden;margin:8px 0}
-h3{font-size:13px;font-weight:700;margin-bottom:7px;color:#1a3160}
+.t-a{background:#fff3e0;color:#b35a00}
+.t-navy{background:#e8edf5;color:#1a3060}
+.t-teal{background:#e0f4f4;color:#0a6060}
+.t-p{background:#f3eafd;color:#5a1fa0}
+.zone{margin-bottom:9px;padding-left:14px;position:relative;line-height:1.6}
+.zone::before{content:'●';position:absolute;left:0;top:1px;font-size:9px;color:#1D9E75}
+.zone.warn::before{color:#EF9F27}
+.zone.danger::before{color:#E24B4A}
+.zone.info::before{color:#1a4fa0}
+.row{display:flex;align-items:flex-start;gap:7px;margin-bottom:6px;font-size:13px;line-height:1.5}
+.rr{display:flex;gap:8px;margin-bottom:7px;align-items:flex-start}
+.rn{background:#f0f0eb;border-radius:5px;min-width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#555;flex-shrink:0;margin-top:1px}
+.info-box{background:#e6f7ef;border:1px solid #a3d9b8;border-radius:8px;padding:11px 13px;margin-bottom:8px}
+.warn-box{background:#fff8e6;border:1px solid #f5d78a;border-radius:8px;padding:11px 13px;margin-bottom:8px}
+.danger-box{background:#fdeaea;border:1px solid #f5b8b8;border-radius:8px;padding:11px 13px;margin-bottom:8px}
+.navy-box{background:#e8edf5;border:1px solid #b0bdd9;border-radius:10px;padding:13px 15px;margin-bottom:10px}
+.score-wrap{background:#e8e8e3;border-radius:6px;height:10px;margin:5px 0 2px;overflow:hidden}
+.score-fill{height:100%;border-radius:6px}
+.strategy-box{background:#f9f9f6;border:1px solid #d3d1c7;border-radius:8px;padding:11px 12px;text-align:center}
+.sp{font-size:18px;font-weight:900;margin:4px 0 2px}
+.chart-area{background:#fff;border:1px solid #d3d1c7;border-radius:8px;overflow:hidden;margin-bottom:8px}
+h1{font-size:19px;font-weight:900;margin-bottom:2px}
+h2{font-size:14px;font-weight:800;margin-bottom:5px}
+h3{font-size:13px;font-weight:700;margin-bottom:4px;color:#444}
 ul{padding-left:16px}
-ul li{font-size:12.5px;line-height:1.7;color:#333}
-small{font-size:11px;color:#888780}
+li{margin-bottom:3px;font-size:13px;line-height:1.5}
+.divider{height:1px;background:#d3d1c7;margin:8px 0}
+.strong{font-weight:700}
+small{font-size:11px;color:#999}
 </style>
 </head>
 <body>
@@ -60,42 +62,43 @@ small{font-size:11px;color:#888780}
 <div class="wrap">
 
 <!-- 헤더 -->
-<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px">
-  <div>
-    <div style="font-size:11px;color:#888780;margin-bottom:2px">세력·차트 종합 분석</div>
-    <div style="font-size:20px;font-weight:900;color:#1a3160">LG에너지솔루션 <span style="font-size:14px;color:#888780;font-weight:400">373220</span></div>
-  </div>
-  <div style="text-align:right">
-    <div style="font-size:22px;font-weight:900;color:#A32D2D">346,500<span style="font-size:13px">원</span></div>
-    <div style="font-size:11px;color:#888780">2025 · 일봉 기준</div>
+<div style="margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid #1a3060">
+  <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px">
+    <div>
+      <h1>LG에너지솔루션 <span style="font-size:14px;color:#888;font-weight:400">373220</span></h1>
+      <div style="font-size:12px;color:#888;margin-top:2px">세력·차트 종합 분석 리포트</div>
+    </div>
+    <div style="text-align:right">
+      <div style="font-size:26px;font-weight:900;color:#A32D2D">353,500<span style="font-size:14px">원</span></div>
+      <div style="font-size:12px;color:#888">당일 시가 356,500 | 고가 360,500 | 저가 348,500</div>
+    </div>
   </div>
 </div>
 
 <!-- ① 종합 박스 -->
 <div class="navy-box">
-  <h2>📌 핵심 요약 — 강한 반등 추세이나 RSI 과열·60일선 저항 직면 구간</h2>
-  <p style="font-size:12.5px;color:#333;margin-bottom:10px;line-height:1.7">
-    52주 최저가(286,000) 근방에서 쌍바닥을 형성한 후 단기 급반등, MA5(338,800) · MA20(317,825) 위에 올라서며 단기 정배열 중. 그러나 MA60(350,308) · MA120(348,866) 저항대와 볼린저밴드 상단(348,988)이 현 위치(346,500)에 밀집하여 강한 저항으로 작용 중. RSI 70.4(과매수), 거래량은 20일 평균의 46% 수준으로 추격 매수보다는 <span style="color:#1D9E75;font-weight:700">눌림 대응 전략</span> 우위.
-  </p>
-  <div class="g2">
+  <div style="font-size:15px;font-weight:900;color:#1a3060;margin-bottom:8px">
+    ⚡ <span style="color:#A32D2D">52주 저점권에서 반등 전환 초입</span> — MA20 돌파 완성, 60/120일선 수렴 직전에서 방향성 결정 국면
+  </div>
+  <div class="g2" style="gap:10px;margin-top:6px">
     <div>
-      <div style="font-size:12px;font-weight:700;color:#1D9E75;margin-bottom:5px">▲ 구조적 강점</div>
-      <ul>
-        <li>쌍바닥(286,000·297,500) 완성 후 단기 추세 전환</li>
-        <li>MA5·MA20 정배열 진입, 단기 모멘텀 살아있음</li>
-        <li>MACD 플러스 전환(+433) — 하락 추세 종료 신호</li>
-        <li>장대양봉(299,500→324,500) 발생 후 고점 확장 중</li>
-        <li>볼린저밴드 하단(286,661) 이탈 없이 반등 성공</li>
+      <div style="font-size:12px;font-weight:800;color:#1D6B4A;margin-bottom:5px">✅ 구조적 강점</div>
+      <ul style="list-style:none;padding:0">
+        <li style="margin-bottom:4px;font-size:12px">• 20일선(328,900) 이미 돌파, 저점 대비 +24% 반등</li>
+        <li style="margin-bottom:4px;font-size:12px">• 최근 연속 양봉 흐름: MA5·20·60·120 압축 수렴</li>
+        <li style="margin-bottom:4px;font-size:12px">• RSI 63.7 — 과열 미도달, 추가 상승 여력 존재</li>
+        <li style="margin-bottom:4px;font-size:12px">• MACD(5,923) 시그널(716) 상회, 히스토그램 확대</li>
+        <li style="font-size:12px">• 볼린저 중심선 상향 돌파, 상단(366,084) 접근 중</li>
       </ul>
     </div>
     <div>
-      <div style="font-size:12px;font-weight:700;color:#A32D2D;margin-bottom:5px">▼ 핵심 리스크</div>
-      <ul>
-        <li>MA60(350,308)·MA120(348,866) 역배열 저항 밀집</li>
-        <li>RSI 70.4 과열 — 단기 되돌림 가능성 높음</li>
-        <li>거래량 20일 평균 대비 46%로 추격 힘 약화</li>
-        <li>52주 고가(497,500) 대비 여전히 -30% 위치</li>
-        <li>주봉 하락추세대 아직 미돌파 — 중기 저항 유효</li>
+      <div style="font-size:12px;font-weight:800;color:#A32D2D;margin-bottom:5px">⚠️ 핵심 리스크</div>
+      <ul style="list-style:none;padding:0">
+        <li style="margin-bottom:4px;font-size:12px">• 52주 고가(497,500) 대비 여전히 -29% 위치</li>
+        <li style="margin-bottom:4px;font-size:12px">• 오늘 거래량(181,923) 20일 평균(680,771) 대비 현저히 낮음 → 추격매수 경계</li>
+        <li style="margin-bottom:4px;font-size:12px">• 볼린저 상단(366,084)이 직전 저항으로 작용 가능</li>
+        <li style="margin-bottom:4px;font-size:12px">• 피보나치 61.8% (366,793)·78.6% (331,261) 사이 협공</li>
+        <li style="font-size:12px">• EV 시장 성장 둔화 우려, 외국인·기관 수급 공백</li>
       </ul>
     </div>
   </div>
@@ -106,78 +109,58 @@ small{font-size:11px;color:#888780}
 <div class="g3" style="margin-bottom:8px">
   <div class="met">
     <div class="ml">현재가</div>
-    <div class="mv" style="color:#A32D2D">346,500</div>
-    <div class="ms">전일비 +3,500 (+1.02%)</div>
+    <div class="mv" style="color:#A32D2D">353,500</div>
+    <div class="ms">전일 대비 +2,000 (+0.57%)</div>
   </div>
   <div class="met">
     <div class="ml">52주 범위</div>
-    <div class="mv" style="font-size:13px;color:#1a3160">286,000 ~ 497,500</div>
-    <div class="ms">범위 211,500원</div>
+    <div class="mv" style="font-size:13px">286,000 ~ 497,500</div>
+    <div class="ms">현재 위치 31.9% 구간</div>
   </div>
   <div class="met">
-    <div class="ml">52주 위치</div>
-    <div class="mv" style="color:#EF9F27">28.6%</div>
-    <div class="ms">하위권 — 저가 근접</div>
+    <div class="ml">거래량 현황</div>
+    <div class="mv" style="font-size:13px;color:#EF9F27">181,923</div>
+    <div class="ms">20일평균 680,771 대비 26.7%</div>
   </div>
 </div>
+
+<!-- 52주 위치 바 -->
 <div class="card">
-  <div style="font-size:11px;color:#888780;margin-bottom:6px">52주 가격 위치</div>
-  <svg width="100%" viewBox="0 0 640 44" style="overflow:visible">
+  <div style="font-size:12px;font-weight:700;margin-bottom:8px;color:#555">52주 가격 위치 바</div>
+  <svg width="100%" viewBox="0 0 660 44" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
         <stop offset="0%" stop-color="#0C447C"/>
-        <stop offset="28.6%" stop-color="#EF9F27"/>
+        <stop offset="31.9%" stop-color="#EF9F27"/>
         <stop offset="100%" stop-color="#A32D2D"/>
       </linearGradient>
     </defs>
-    <rect x="0" y="14" width="640" height="10" rx="5" fill="#e8e8e4"/>
-    <rect x="0" y="14" width="183" height="10" rx="5" fill="url(#barGrad)"/>
-    <circle cx="183" cy="19" r="8" fill="#EF9F27" stroke="#fff" stroke-width="2"/>
-    <text x="0" y="40" font-size="10" fill="#888780">286,000</text>
-    <text x="183" y="8" font-size="10" fill="#EF9F27" font-weight="700" text-anchor="middle">346,500</text>
-    <text x="600" y="40" font-size="10" fill="#888780" text-anchor="end">497,500</text>
-    <text x="320" y="40" font-size="10" fill="#888780" text-anchor="middle">391,750 (50%)</text>
+    <rect x="10" y="16" width="640" height="12" rx="6" fill="url(#barGrad)" opacity="0.25"/>
+    <rect x="10" y="16" width="204" height="12" rx="6" fill="url(#barGrad)" opacity="0.85"/>
+    <!-- 현재가 마커 -->
+    <polygon points="214,10 220,28 208,28" fill="#EF9F27"/>
+    <text x="204" y="8" font-size="10" fill="#b35a00" font-weight="700" text-anchor="middle">353,500</text>
+    <!-- 저가 -->
+    <text x="10" y="38" font-size="10" fill="#0C447C" font-weight="700">286,000</text>
+    <!-- 고가 -->
+    <text x="650" y="38" font-size="10" fill="#A32D2D" font-weight="700" text-anchor="end">497,500</text>
+    <!-- 피보 레벨 -->
+    <line x1="380" y1="14" x2="380" y2="30" stroke="#888" stroke-width="1" stroke-dasharray="2 2"/>
+    <text x="380" y="12" font-size="9" fill="#888" text-anchor="middle">61.8%</text>
   </svg>
-  <div style="margin-top:8px">
-    <span class="tag t-a">52주 하위 28.6%</span>
-    <span class="tag t-r">MA60 저항 돌파 전</span>
-    <span class="tag t-g">쌍바닥 반등 중</span>
-    <span class="tag t-b">볼린저 상단 접근</span>
-    <span class="tag t-r">RSI 70.4 과매수</span>
-    <span class="tag t-teal">거래량 평균 46%</span>
+  <div style="margin-top:6px;display:flex;flex-wrap:wrap;gap:4px">
+    <span class="tag t-r">52주 위치 하위 32%</span>
+    <span class="tag t-a">MA20 돌파</span>
+    <span class="tag t-g">RSI 63.7 — 적정권</span>
+    <span class="tag t-b">볼린저 중심선↑</span>
+    <span class="tag t-navy">MACD 양전환</span>
+    <span class="tag t-teal">피보 61.8% (366,793) 근접</span>
   </div>
 </div>
 
-<!-- 현황 지표 -->
-<div class="g4" style="margin-bottom:8px">
-  <div class="met">
-    <div class="ml">MA5</div>
-    <div class="mv" style="font-size:14px;color:#1D9E75">338,800</div>
-    <div class="ms">현가 위 ✓</div>
-  </div>
-  <div class="met">
-    <div class="ml">MA20</div>
-    <div class="mv" style="font-size:14px;color:#1D9E75">317,825</div>
-    <div class="ms">현가 위 ✓</div>
-  </div>
-  <div class="met">
-    <div class="ml">MA60</div>
-    <div class="mv" style="font-size:14px;color:#A32D2D">350,308</div>
-    <div class="ms">저항 중 ✗</div>
-  </div>
-  <div class="met">
-    <div class="ml">MA120</div>
-    <div class="mv" style="font-size:14px;color:#A32D2D">348,866</div>
-    <div class="ms">저항 중 ✗</div>
-  </div>
-</div>
-
-<!-- ③ 일봉 분석 -->
+<!-- ③ 일봉 차트 -->
 <div class="sec">📈 일봉 차트 분석</div>
+
 <div class="card">
-  <h3>일봉 차트 (최근 20거래일)</h3>
-  <div class="chart-area">
-    <svg viewBox="0 0 680 260" style="width:100%;display:block;background:#fafaf8;border-radius:8px">
-      <!-- 배경 구간 -->
-      <!-- 하락/횡보 구간 (1~7봉) -->
-      <rect x="20" y="20" width="175" height="175" fill="#FCEBEB
+  <div class="rr"><div class="rn">①</div><div><span class="strong">저점 반등 + MA20 돌파 완성</span>: 20일선(328,900원)을 10거래일 전부터 연속 상향 돌파. 304,000원 근처에서 형성된 더블 바텀 패턴에서 반등 개시. 현재 MA5(353,800)·MA20(328,900)·MA60(350,050)·MA120(348,962) 네 선이 350,000원대에 압축 수렴 — 대형 변동 임박 신호.</div></div>
+  <div class="rr"><div class="rn">②</div><div><span class="strong">거래량 패턴 — 세력 매집 흔적</span>: 1일차 8,198,995주 초대형 거래 발생(평균의 12배) 후
