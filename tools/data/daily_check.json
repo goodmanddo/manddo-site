@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:30:05",
+  "updated_at": "2026-12-21T15:50:06",
   "total": {
     "current": {
       "rounds": 11,
@@ -23,26 +23,51 @@
             "code": "000660",
             "name": "SK하이닉스",
             "slot": "main",
-            "planned": true,
-            "slot_label": "메인"
+            "buy_date": "2026-12-21",
+            "sell_date": null,
+            "slot_label": "메인",
+            "daily": {
+              "2026-12-21": 1.8
+            }
           },
           {
             "code": "000990",
             "name": "DB하이텍",
             "slot": "rank2",
-            "planned": true,
-            "slot_label": "서브 · 같은섹터2"
+            "buy_date": "2026-12-21",
+            "sell_date": null,
+            "slot_label": "서브 · 같은섹터2",
+            "daily": {
+              "2026-12-21": 0.0
+            }
           },
           {
             "code": "042700",
             "name": "한미반도체",
             "slot": "rank3",
-            "planned": true,
-            "slot_label": "서브 · 같은섹터3"
+            "buy_date": "2026-12-21",
+            "sell_date": null,
+            "slot_label": "서브 · 같은섹터3",
+            "daily": {
+              "2026-12-21": 0.56
+            }
+          },
+          {
+            "code": "091160",
+            "name": "KODEX 반도체",
+            "slot": "etf",
+            "buy_date": "2026-12-21",
+            "sell_date": null,
+            "slot_label": "섹터 ETF",
+            "daily": {
+              "2026-12-21": 1.56
+            }
           }
         ],
-        "avg": {},
-        "result": null
+        "avg": {
+          "2026-12-21": 0.98
+        },
+        "result": 0.98
       },
       "extra": {
         "sectors": [
@@ -56,7 +81,10 @@
             "sector": "보안",
             "icon": "🔒",
             "kind": "div",
-            "new": false
+            "new": false,
+            "daily": {
+              "2026-12-21": 5.08
+            }
           },
           {
             "code": "143160",
@@ -64,7 +92,10 @@
             "sector": "보안",
             "icon": "🔒",
             "kind": "div",
-            "new": false
+            "new": false,
+            "daily": {
+              "2026-12-21": 1.22
+            }
           },
           {
             "code": "032190",
@@ -72,7 +103,10 @@
             "sector": "보안",
             "icon": "🔒",
             "kind": "div",
-            "new": false
+            "new": false,
+            "daily": {
+              "2026-12-21": -2.14
+            }
           },
           {
             "code": "067920",
@@ -80,7 +114,10 @@
             "sector": "보안",
             "icon": "🔒",
             "kind": "div",
-            "new": false
+            "new": false,
+            "daily": {
+              "2026-12-21": 0.71
+            }
           },
           {
             "code": "170790",
@@ -88,26 +125,44 @@
             "sector": "보안",
             "icon": "🔒",
             "kind": "div",
-            "new": false
+            "new": false,
+            "daily": {
+              "2026-12-21": -3.26
+            }
           }
         ],
         "dropped": [],
-        "avg": {},
-        "result": null
+        "avg": {
+          "2026-12-21": 0.32
+        },
+        "result": 0.32
       },
       "bench": [
         {
           "code": "KS11",
-          "name": "코스피"
+          "name": "코스피",
+          "entry": 5212.94,
+          "daily": {
+            "2026-12-21": 0.64
+          }
         },
         {
           "code": "KQ11",
-          "name": "코스닥"
+          "name": "코스닥",
+          "entry": 756.89,
+          "daily": {
+            "2026-12-21": 0.07
+          }
         }
       ],
-      "days": [],
-      "status": "대기",
-      "bench_result": {}
+      "days": [
+        "2026-12-21"
+      ],
+      "status": "진행중",
+      "bench_result": {
+        "KS11": 0.64,
+        "KQ11": 0.07
+      }
     },
     {
       "week": "2026-12-14",
