@@ -1,18 +1,49 @@
 {
   "last_holdings": {
+    "000660": {
+      "name": "SK하이닉스",
+      "qty": 1,
+      "avg_price": 1226000,
+      "current_price": 1247000,
+      "opened_at": "2026-12-21"
+    },
+    "000990": {
+      "name": "DB하이텍",
+      "qty": 5,
+      "avg_price": 78800,
+      "current_price": 78800,
+      "opened_at": "2026-12-21"
+    },
+    "042700": {
+      "name": "한미반도체",
+      "qty": 2,
+      "avg_price": 179000,
+      "current_price": 179800,
+      "opened_at": "2026-12-21"
+    },
+    "091160": {
+      "name": "KODEX 반도체",
+      "qty": 15,
+      "avg_price": 93385,
+      "current_price": 94800,
+      "opened_at": "2026-12-21"
+    },
     "142760": {
       "name": "모아라이프플러스",
       "qty": 4273,
       "avg_price": 117,
       "current_price": 117,
       "opened_at": "2026-11-12"
+    },
+    "460470": {
+      "name": "아이빔테크놀로지",
+      "qty": 191,
+      "avg_price": 2615,
+      "current_price": 2470,
+      "opened_at": "2026-12-21"
     }
   },
   "history": [
-    {
-      "date": "2026-11-19",
-      "total_eval": 16817180
-    },
     {
       "date": "2026-11-19",
       "total_eval": 16817180
@@ -248,6 +279,10 @@
     {
       "date": "2026-12-18",
       "total_eval": 16123214
+    },
+    {
+      "date": "2026-12-21",
+      "total_eval": 16138804
     }
   ],
   "completed_trades": [
