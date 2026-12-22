@@ -4,28 +4,28 @@
       "name": "SK하이닉스",
       "qty": 1,
       "avg_price": 1226000,
-      "current_price": 1247000,
+      "current_price": 1182000,
       "opened_at": "2026-12-21"
     },
     "000990": {
       "name": "DB하이텍",
       "qty": 5,
       "avg_price": 78800,
-      "current_price": 78800,
+      "current_price": 75600,
       "opened_at": "2026-12-21"
     },
     "042700": {
       "name": "한미반도체",
       "qty": 2,
       "avg_price": 179000,
-      "current_price": 179800,
+      "current_price": 168100,
       "opened_at": "2026-12-21"
     },
     "091160": {
       "name": "KODEX 반도체",
       "qty": 15,
       "avg_price": 93385,
-      "current_price": 94800,
+      "current_price": 89310,
       "opened_at": "2026-12-21"
     },
     "142760": {
@@ -34,20 +34,9 @@
       "avg_price": 117,
       "current_price": 117,
       "opened_at": "2026-11-12"
-    },
-    "460470": {
-      "name": "아이빔테크놀로지",
-      "qty": 191,
-      "avg_price": 2615,
-      "current_price": 2470,
-      "opened_at": "2026-12-21"
     }
   },
   "history": [
-    {
-      "date": "2026-11-20",
-      "total_eval": 16190425
-    },
     {
       "date": "2026-11-20",
       "total_eval": 16190425
@@ -283,6 +272,10 @@
     {
       "date": "2026-12-21",
       "total_eval": 16138804
+    },
+    {
+      "date": "2026-12-22",
+      "total_eval": 15931989
     }
   ],
   "completed_trades": [
@@ -1432,6 +1425,14 @@
       "date": "2026-12-18",
       "is_win": false,
       "hold_days": 4
+    },
+    {
+      "name": "아이빔테크놀로지",
+      "code": "460470",
+      "return_pct": -9.37,
+      "date": "2026-12-22",
+      "is_win": false,
+      "hold_days": 1
     }
   ]
 }
