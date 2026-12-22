@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-22T22:10:05",
+  "generated_at": "2026-12-23T08:10:05",
   "period_start": "2026-04-18",
   "period_end": "2026-12-22",
   "days": 245,
-  "total_value": 8488180,
-  "cash": 6134903,
-  "cash_weight": 72.3,
-  "bot_return": -15.81,
-  "btc_return": -45.5,
-  "defense_pp": 29.6,
+  "total_value": 8630155,
+  "cash": 6226536,
+  "cash_weight": 72.1,
+  "bot_return": -14.39,
+  "btc_return": -41.8,
+  "defense_pp": 27.4,
   "defense_on": true,
   "coins": [
     {
       "code": "KRW-ETH",
       "name": "이더리움",
-      "balance": 0.69933277,
-      "value": 1388176,
-      "weight": 16.4,
-      "price": 1985000.0,
-      "trend_pct": -43.0,
-      "market_status": "🛡️ 방어 모드",
-      "grid_percent": 3.0,
-      "defense_mode": true
+      "balance": 0.49933277,
+      "value": 1051595,
+      "weight": 12.2,
+      "price": 2106000.0,
+      "trend_pct": -39.5,
+      "market_status": "📈 상승 추세",
+      "grid_percent": 1.8,
+      "defense_mode": false
     },
     {
       "code": "KRW-BTC",
       "name": "비트코인",
-      "balance": 0.00999983,
-      "value": 613540,
-      "weight": 7.2,
-      "price": 61355000.0,
-      "trend_pct": -45.5,
-      "market_status": "🛡️ 방어 모드",
-      "grid_percent": 3.0,
-      "defense_mode": true
+      "balance": 0.01500074,
+      "value": 981573,
+      "weight": 11.4,
+      "price": 65435000.0,
+      "trend_pct": -41.8,
+      "market_status": "🌊 고변동성",
+      "grid_percent": 2.0,
+      "defense_mode": false
     },
     {
       "code": "KRW-XRP",
       "name": "리플",
       "balance": 349.81242152,
-      "value": 351561,
-      "weight": 4.1,
-      "price": 1005.0,
-      "trend_pct": -52.8,
+      "value": 370451,
+      "weight": 4.3,
+      "price": 1059.0,
+      "trend_pct": -50.2,
       "market_status": "🛡️ 방어 모드",
       "grid_percent": 3.0,
       "defense_mode": true
@@ -1275,9 +1275,9 @@
       "btc_hold": 54.91
     },
     {
-      "date": "2026-12-22",
-      "bot": 82.27,
-      "btc_hold": 54.54
+      "date": "2026-12-23",
+      "bot": 83.66,
+      "btc_hold": 58.17
     }
   ]
 }
