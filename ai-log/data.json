@@ -1,65 +1,55 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "start_date": "2026-05-03",
-  "cumulative_return": -20.34,
-  "week_return": -1.28,
-  "day_return": -1.28,
-  "today_realized_avg": -9.37,
-  "today_trade_count": 1,
+  "cumulative_return": -20.4,
+  "week_return": -1.36,
+  "day_return": -0.08,
+  "today_realized_avg": 0.0,
+  "today_trade_count": 0,
   "today_win_count": 0,
-  "today_loss_count": 1,
+  "today_loss_count": 0,
   "win_rate": 39,
   "total_trades": 146,
-  "ai_commentary": "오늘은 SK하이닉스, DB하이텍, 한미반도체 등 신규 편입. 1건은 손절 규칙에 따라 정리. 시작 이후 누적 -20.3%.",
+  "ai_commentary": "오늘은 SK하이닉스, DB하이텍, 한미반도체 등 신규 편입. 시작 이후 누적 -20.4%.",
   "new_buys": [
     {
       "name": "SK하이닉스",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -3.59,
+      "entry_to_current_pct": -4.0,
       "weight_pct": 7,
-      "hold_days": 1,
+      "hold_days": 2,
       "reason": "기관·외국인 수급 흐름 개선 신호 확인."
     },
     {
       "name": "DB하이텍",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -4.06,
+      "entry_to_current_pct": -3.68,
       "weight_pct": 2,
-      "hold_days": 1,
+      "hold_days": 2,
       "reason": "변동성 축소 후 방향성 회복 구간 포착."
     },
     {
       "name": "한미반도체",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -6.09,
+      "entry_to_current_pct": -6.03,
       "weight_pct": 2,
-      "hold_days": 1,
+      "hold_days": 2,
       "reason": "최근 매물대 정리 후 수급 우호 전환 포착."
     },
     {
       "name": "KODEX 반도체",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -4.36,
+      "entry_to_current_pct": -5.02,
       "weight_pct": 8,
-      "hold_days": 1,
+      "hold_days": 2,
       "reason": "변동성 축소 후 방향성 회복 구간 포착."
     }
   ],
-  "exits": [
-    {
-      "type": "loss",
-      "name": "아이빔테크놀로지",
-      "slug": "",
-      "market": "코스피",
-      "return_pct": -9.37,
-      "hold_days": 1,
-      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
-    }
-  ],
+  "exits": [],
   "weekly_losses": [
     {
       "name": "아이빔테크놀로지",
@@ -184,6 +174,10 @@
     {
       "date": "2026-12-22",
       "cumulative_return": -20.34
+    },
+    {
+      "date": "2026-12-23",
+      "cumulative_return": -20.4
     }
   ]
 }
