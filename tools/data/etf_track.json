@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-18T15:20:10",
-  "n_rounds": 25,
-  "n_paired": 12,
+  "generated_at": "2026-12-24T15:20:37",
+  "n_rounds": 26,
+  "n_paired": 13,
   "paired_stock": {
-    "n": 12,
-    "winrate": 42,
-    "mean": -2.16,
-    "cum": -25.9
+    "n": 13,
+    "winrate": 38,
+    "mean": -2.27,
+    "cum": -29.5
   },
   "paired_etf": {
-    "n": 12,
-    "winrate": 50,
-    "mean": 0.84,
-    "cum": 10.0
+    "n": 13,
+    "winrate": 46,
+    "mean": 0.44,
+    "cum": 5.7
   },
   "rounds": [
     {
@@ -239,6 +239,15 @@
       "stock_ret": -6.32,
       "etf_name": "KODEX 반도체",
       "etf_ret": 5.12
+    },
+    {
+      "buy_date": "2026-12-21",
+      "sell_date": "2026-12-24",
+      "round": 34,
+      "stock_name": "SK하이닉스",
+      "stock_ret": -3.59,
+      "etf_name": "KODEX 반도체",
+      "etf_ret": -4.38
     }
   ]
 }
