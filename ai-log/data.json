@@ -1,56 +1,80 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "start_date": "2026-05-03",
-  "cumulative_return": -20.4,
-  "week_return": -0.08,
-  "day_return": -0.08,
-  "today_realized_avg": 0.0,
-  "today_trade_count": 0,
+  "cumulative_return": -20.42,
+  "week_return": -0.09,
+  "day_return": -0.02,
+  "today_realized_avg": -4.83,
+  "today_trade_count": 4,
   "today_win_count": 0,
-  "today_loss_count": 0,
-  "win_rate": 39,
-  "total_trades": 146,
-  "ai_commentary": "오늘은 SK하이닉스, DB하이텍, 한미반도체 등 신규 편입. 시작 이후 누적 -20.4%.",
-  "new_buys": [
+  "today_loss_count": 4,
+  "win_rate": 38,
+  "total_trades": 150,
+  "ai_commentary": "4건은 손절 규칙에 따라 정리. 시작 이후 누적 -20.4%.",
+  "new_buys": [],
+  "exits": [
     {
+      "type": "loss",
       "name": "SK하이닉스",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -4.0,
-      "weight_pct": 7,
-      "hold_days": 2,
-      "reason": "기관·외국인 수급 흐름 개선 신호 확인."
+      "return_pct": -3.67,
+      "hold_days": 3,
+      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
     },
     {
+      "type": "loss",
       "name": "DB하이텍",
       "slug": "",
       "market": "코스피",
-      "entry_to_current_pct": -3.68,
-      "weight_pct": 2,
-      "hold_days": 2,
-      "reason": "변동성 축소 후 방향성 회복 구간 포착."
+      "return_pct": -3.43,
+      "hold_days": 3,
+      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
+    },
+    {
+      "type": "loss",
+      "name": "한미반도체",
+      "slug": "",
+      "market": "코스피",
+      "return_pct": -7.82,
+      "hold_days": 3,
+      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
+    },
+    {
+      "type": "loss",
+      "name": "KODEX 반도체",
+      "slug": "",
+      "market": "코스피",
+      "return_pct": -4.42,
+      "hold_days": 3,
+      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
+    }
+  ],
+  "weekly_losses": [
+    {
+      "name": "KODEX 반도체",
+      "slug": "",
+      "return_pct": -4.42,
+      "lesson": "손절 규칙을 지킨 건 맞지만, 진입 시점 재검토 필요."
     },
     {
       "name": "한미반도체",
       "slug": "",
-      "market": "코스피",
-      "entry_to_current_pct": -6.03,
-      "weight_pct": 2,
-      "hold_days": 2,
-      "reason": "최근 매물대 정리 후 수급 우호 전환 포착."
+      "return_pct": -7.82,
+      "lesson": "손절 규칙을 지킨 건 맞지만, 진입 시점 재검토 필요."
     },
     {
-      "name": "KODEX 반도체",
+      "name": "DB하이텍",
       "slug": "",
-      "market": "코스피",
-      "entry_to_current_pct": -5.02,
-      "weight_pct": 8,
-      "hold_days": 2,
-      "reason": "변동성 축소 후 방향성 회복 구간 포착."
-    }
-  ],
-  "exits": [],
-  "weekly_losses": [
+      "return_pct": -3.43,
+      "lesson": "손절 규칙을 지킨 건 맞지만, 진입 시점 재검토 필요."
+    },
+    {
+      "name": "SK하이닉스",
+      "slug": "",
+      "return_pct": -3.67,
+      "lesson": "손절 규칙을 지킨 건 맞지만, 진입 시점 재검토 필요."
+    },
     {
       "name": "아이빔테크놀로지",
       "slug": "",
@@ -60,34 +84,10 @@
   ],
   "holdings": [
     {
-      "name": "KODEX 반도체",
-      "slug": "",
-      "market": "코스피",
-      "weight_pct": 8
-    },
-    {
-      "name": "SK하이닉스",
-      "slug": "",
-      "market": "코스피",
-      "weight_pct": 7
-    },
-    {
       "name": "모아라이프플러스",
       "slug": "",
       "market": "코스피",
       "weight_pct": 3
-    },
-    {
-      "name": "DB하이텍",
-      "slug": "",
-      "market": "코스피",
-      "weight_pct": 2
-    },
-    {
-      "name": "한미반도체",
-      "slug": "",
-      "market": "코스피",
-      "weight_pct": 2
     }
   ],
   "return_history": [
@@ -174,6 +174,10 @@
     {
       "date": "2026-12-23",
       "cumulative_return": -20.4
+    },
+    {
+      "date": "2026-12-24",
+      "cumulative_return": -20.42
     }
   ]
 }

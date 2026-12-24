@@ -1,33 +1,5 @@
 {
   "last_holdings": {
-    "000660": {
-      "name": "SK하이닉스",
-      "qty": 1,
-      "avg_price": 1226000,
-      "current_price": 1177000,
-      "opened_at": "2026-12-21"
-    },
-    "000990": {
-      "name": "DB하이텍",
-      "qty": 5,
-      "avg_price": 78800,
-      "current_price": 75900,
-      "opened_at": "2026-12-21"
-    },
-    "042700": {
-      "name": "한미반도체",
-      "qty": 2,
-      "avg_price": 179000,
-      "current_price": 168200,
-      "opened_at": "2026-12-21"
-    },
-    "091160": {
-      "name": "KODEX 반도체",
-      "qty": 15,
-      "avg_price": 93385,
-      "current_price": 88700,
-      "opened_at": "2026-12-21"
-    },
     "142760": {
       "name": "모아라이프플러스",
       "qty": 4273,
@@ -37,10 +9,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-11-24",
-      "total_eval": 16615080
-    },
     {
       "date": "2026-11-24",
       "total_eval": 16615080
@@ -276,6 +244,10 @@
     {
       "date": "2026-12-23",
       "total_eval": 15919539
+    },
+    {
+      "date": "2026-12-24",
+      "total_eval": 15916898
     }
   ],
   "completed_trades": [
@@ -1433,6 +1405,38 @@
       "date": "2026-12-22",
       "is_win": false,
       "hold_days": 1
+    },
+    {
+      "name": "SK하이닉스",
+      "code": "000660",
+      "return_pct": -3.67,
+      "date": "2026-12-24",
+      "is_win": false,
+      "hold_days": 3
+    },
+    {
+      "name": "DB하이텍",
+      "code": "000990",
+      "return_pct": -3.43,
+      "date": "2026-12-24",
+      "is_win": false,
+      "hold_days": 3
+    },
+    {
+      "name": "한미반도체",
+      "code": "042700",
+      "return_pct": -7.82,
+      "date": "2026-12-24",
+      "is_win": false,
+      "hold_days": 3
+    },
+    {
+      "name": "KODEX 반도체",
+      "code": "091160",
+      "return_pct": -4.42,
+      "date": "2026-12-24",
+      "is_win": false,
+      "hold_days": 3
     }
   ]
 }
