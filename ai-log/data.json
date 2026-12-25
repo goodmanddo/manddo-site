@@ -1,55 +1,18 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "start_date": "2026-05-03",
   "cumulative_return": -20.42,
   "week_return": -0.02,
-  "day_return": -0.02,
-  "today_realized_avg": -4.83,
-  "today_trade_count": 4,
+  "day_return": 0.0,
+  "today_realized_avg": 0.0,
+  "today_trade_count": 0,
   "today_win_count": 0,
-  "today_loss_count": 4,
+  "today_loss_count": 0,
   "win_rate": 38,
   "total_trades": 150,
-  "ai_commentary": "4건은 손절 규칙에 따라 정리. 시작 이후 누적 -20.4%.",
+  "ai_commentary": "오늘은 신규 매매 없이 포지션 유지 전략. 시작 이후 누적 -20.4%.",
   "new_buys": [],
-  "exits": [
-    {
-      "type": "loss",
-      "name": "SK하이닉스",
-      "slug": "",
-      "market": "코스피",
-      "return_pct": -3.67,
-      "hold_days": 3,
-      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
-    },
-    {
-      "type": "loss",
-      "name": "DB하이텍",
-      "slug": "",
-      "market": "코스피",
-      "return_pct": -3.43,
-      "hold_days": 3,
-      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
-    },
-    {
-      "type": "loss",
-      "name": "한미반도체",
-      "slug": "",
-      "market": "코스피",
-      "return_pct": -7.82,
-      "hold_days": 3,
-      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
-    },
-    {
-      "type": "loss",
-      "name": "KODEX 반도체",
-      "slug": "",
-      "market": "코스피",
-      "return_pct": -4.42,
-      "hold_days": 3,
-      "reason": "손절 규칙 적용. 진입 시나리오 재검토 필요."
-    }
-  ],
+  "exits": [],
   "weekly_losses": [
     {
       "name": "KODEX 반도체",
@@ -173,6 +136,10 @@
     },
     {
       "date": "2026-12-24",
+      "cumulative_return": -20.42
+    },
+    {
+      "date": "2026-12-25",
       "cumulative_return": -20.42
     }
   ]
