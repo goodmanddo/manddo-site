@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T16:01:15",
-  "count": 100,
+  "generated_at": "2026-12-25T22:02:27",
+  "count": 101,
   "milestone_note": "각 수치는 '출시 D-40/D-30/D-7 시점 종가 대비 현재 수익률'. 출시일은 잠정이며 변동될 수 있음.",
   "items": [
     {
@@ -1214,6 +1214,35 @@
     {
       "company": "위메이드",
       "code": "112040",
+      "game": "헌드레드노트(HUNDRED NOTE)",
+      "launch_date": "20270131",
+      "status": "expected",
+      "note": "자동등록 2026-11-19 (출처 인벤)",
+      "tentative": true,
+      "date_label": "2027년 이후 예정",
+      "bench": "229200",
+      "bench_name": "코스닥150",
+      "price": 16630,
+      "dday": 37,
+      "launched": false,
+      "milestones": {
+        "d40": {
+          "status": "done",
+          "ret": -0.2,
+          "excess": 1.3
+        },
+        "d30": {
+          "status": "pending"
+        },
+        "d7": {
+          "status": "pending"
+        }
+      },
+      "post_ret": null
+    },
+    {
+      "company": "위메이드",
+      "code": "112040",
       "game": "미르4 (중국 출시)",
       "launch_date": "20270131",
       "status": "expected",
@@ -1374,36 +1403,7 @@
         "d40": {
           "status": "done",
           "ret": 6.7,
-          "excess": 8.2
-        },
-        "d30": {
-          "status": "pending"
-        },
-        "d7": {
-          "status": "pending"
-        }
-      },
-      "post_ret": null
-    },
-    {
-      "company": "넷마블",
-      "code": "251270",
-      "game": "바벨 프로토콜·다크 프리스트 등 신규 7종 프로젝트",
-      "launch_date": "20270131",
-      "status": "expected",
-      "note": "자동등록 2026-11-25 (출처 ZDNet Korea)",
-      "tentative": true,
-      "date_label": "2027년(잠정)",
-      "bench": "069500",
-      "bench_name": "코스피200",
-      "price": 31750,
-      "dday": 37,
-      "launched": false,
-      "milestones": {
-        "d40": {
-          "status": "done",
-          "ret": 2.8,
-          "excess": 1.1
+          "excess": null
         },
         "d30": {
           "status": "pending"
@@ -2506,6 +2506,35 @@
           "status": "done",
           "ret": 1.7,
           "excess": 3.2
+        },
+        "d30": {
+          "status": "pending"
+        },
+        "d7": {
+          "status": "pending"
+        }
+      },
+      "post_ret": null
+    },
+    {
+      "company": "네오위즈",
+      "code": "095660",
+      "game": "P의 거짓 차기작 외 신작 9종",
+      "launch_date": "20270131",
+      "status": "expected",
+      "note": "자동등록 2026-12-25 (출처 한국경제)",
+      "tentative": true,
+      "date_label": "2027년",
+      "bench": "229200",
+      "bench_name": "코스닥150",
+      "price": 16360,
+      "dday": 37,
+      "launched": false,
+      "milestones": {
+        "d40": {
+          "status": "done",
+          "ret": 1.2,
+          "excess": 2.7
         },
         "d30": {
           "status": "pending"
