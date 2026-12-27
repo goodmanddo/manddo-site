@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T09:02:32",
-  "count": 106,
+  "generated_at": "2026-12-27T22:03:25",
+  "count": 110,
   "milestone_note": "각 수치는 '출시 D-40/D-30/D-7 시점 종가 대비 현재 수익률'. 출시일은 잠정이며 변동될 수 있음.",
   "items": [
     {
@@ -2244,7 +2244,7 @@
         "d40": {
           "status": "done",
           "ret": -0.9,
-          "excess": null
+          "excess": 0.6
         },
         "d30": {
           "status": "pending"
@@ -2691,6 +2691,93 @@
       "post_ret": null
     },
     {
+      "company": "네오위즈",
+      "code": "095660",
+      "game": "굿바이 서울(Goodbye Seoul)",
+      "launch_date": "20270131",
+      "status": "expected",
+      "note": "자동등록 2026-12-27 (출처 Games Press)",
+      "tentative": true,
+      "date_label": "2027년 초 예정",
+      "bench": "229200",
+      "bench_name": "코스닥150",
+      "price": 16360,
+      "dday": 35,
+      "launched": false,
+      "milestones": {
+        "d40": {
+          "status": "done",
+          "ret": 1.2,
+          "excess": 2.7
+        },
+        "d30": {
+          "status": "pending"
+        },
+        "d7": {
+          "status": "pending"
+        }
+      },
+      "post_ret": null
+    },
+    {
+      "company": "넥슨게임즈",
+      "code": "225570",
+      "game": "우치: 더 웨이페어러(Woochi the Wayfarer)",
+      "launch_date": "20270131",
+      "status": "expected",
+      "note": "자동등록 2026-12-27 (출처 Korea Herald)",
+      "tentative": true,
+      "date_label": "2027년 예정",
+      "bench": "229200",
+      "bench_name": "코스닥150",
+      "price": 7910,
+      "dday": 35,
+      "launched": false,
+      "milestones": {
+        "d40": {
+          "status": "done",
+          "ret": 6.7,
+          "excess": 8.2
+        },
+        "d30": {
+          "status": "pending"
+        },
+        "d7": {
+          "status": "pending"
+        }
+      },
+      "post_ret": null
+    },
+    {
+      "company": "NHN",
+      "code": "181710",
+      "game": "프로젝트 MM",
+      "launch_date": "20270131",
+      "status": "expected",
+      "note": "자동등록 2026-12-27 (출처 미디어펜)",
+      "tentative": true,
+      "date_label": "2027년 이후 예정",
+      "bench": "069500",
+      "bench_name": "코스피200",
+      "price": 77000,
+      "dday": 35,
+      "launched": false,
+      "milestones": {
+        "d40": {
+          "status": "done",
+          "ret": 9.1,
+          "excess": 7.4
+        },
+        "d30": {
+          "status": "pending"
+        },
+        "d7": {
+          "status": "pending"
+        }
+      },
+      "post_ret": null
+    },
+    {
       "company": "넥슨",
       "code": "032350",
       "game": "낙원: LAST PARADISE",
@@ -2973,6 +3060,33 @@
       "bench_name": "코스닥150",
       "price": 16630,
       "dday": 400,
+      "launched": false,
+      "milestones": {
+        "d40": {
+          "status": "pending"
+        },
+        "d30": {
+          "status": "pending"
+        },
+        "d7": {
+          "status": "pending"
+        }
+      },
+      "post_ret": null
+    },
+    {
+      "company": "펄어비스",
+      "code": "263750",
+      "game": "도케브(DokeV)",
+      "launch_date": "20280731",
+      "status": "expected",
+      "note": "자동등록 2026-12-27 (출처 JKN뉴스)",
+      "tentative": true,
+      "date_label": "2028년 하반기 예정",
+      "bench": "229200",
+      "bench_name": "코스닥150",
+      "price": 29050,
+      "dday": 582,
       "launched": false,
       "milestones": {
         "d40": {
