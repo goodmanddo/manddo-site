@@ -1,56 +1,70 @@
 {
-  "generated_at": "2026-12-20T21:00:12",
-  "week": "2026-12-21",
+  "generated_at": "2026-12-27T21:00:03",
+  "week": "2026-12-28",
   "window": {
-    "from": "2026-11-19",
-    "to": "2026-12-18",
+    "from": "2026-11-25",
+    "to": "2026-12-24",
     "trading_days": 20
   },
-  "dividend_as_of": "2026-12-13T20:53:38",
-  "nps_as_of": "2026-12-20T19:30:45",
+  "dividend_as_of": "2026-12-27T20:45:49",
+  "nps_as_of": "2026-12-25T19:33:12",
   "trend": [
     {
       "sector": "보안",
       "icon": "🔒",
-      "score": 74.4,
-      "days_up": 10
+      "score": 52.4,
+      "days_up": 11
     },
     {
-      "sector": "전력설비",
-      "icon": "⚡",
-      "score": 26.0,
-      "days_up": 8
+      "sector": "우주항공",
+      "icon": "🛰️",
+      "score": 20.8,
+      "days_up": 6
     },
     {
       "sector": "반도체",
       "icon": "🔲",
-      "score": 26.0,
+      "score": 19.1,
+      "days_up": 7
+    },
+    {
+      "sector": "전력설비",
+      "icon": "⚡",
+      "score": 17.7,
       "days_up": 7
     },
     {
       "sector": "제약/바이오",
       "icon": "💊",
-      "score": 14.5,
-      "days_up": 5
+      "score": 12.7,
+      "days_up": 6
     },
     {
-      "sector": "우주항공",
-      "icon": "🛰️",
-      "score": 14.4,
-      "days_up": 4
-    },
-    {
-      "sector": "원자력",
-      "icon": "⚛️",
-      "score": 11.5,
+      "sector": "자동차",
+      "icon": "🚗",
+      "score": 12.1,
       "days_up": 4
     }
   ],
   "sectors_used": [
     "보안",
-    "전력설비"
+    "우주항공"
   ],
   "picks": [
+    {
+      "code": "003490",
+      "name": "대한항공",
+      "sector": "우주항공",
+      "icon": "🛰️",
+      "kind": "both",
+      "core": false,
+      "dividend_yield": 2.52,
+      "nps_stake": 9.12,
+      "nps_change": 1.02,
+      "nps_date": "20261110",
+      "reason": "항공기 제조 · 국민연금 지분 9.12%로 +1.02%p 늘림 (11/10 공시) · 섹터 배당주 3개 중 배당률 3위",
+      "new": true
+    },
     {
       "code": "136540",
       "name": "윈스테크넷",
@@ -58,11 +72,11 @@
       "icon": "🔒",
       "kind": "div",
       "core": true,
-      "dividend_yield": 4.38,
+      "dividend_yield": 3.05,
       "nps_stake": null,
       "nps_change": null,
       "nps_date": null,
-      "reason": "네크워크보안장비(IPS, 안티 DDoS) · 섹터 배당주 5개 중 배당률 1위 · PBR 0.97 자산가치 이하",
+      "reason": "네크워크보안장비(IPS, 안티 DDoS) · 섹터 배당주 5개 중 배당률 1위",
       "new": false
     },
     {
@@ -72,11 +86,11 @@
       "icon": "🔒",
       "kind": "div",
       "core": true,
-      "dividend_yield": 2.88,
+      "dividend_yield": 2.69,
       "nps_stake": null,
       "nps_change": null,
       "nps_date": null,
-      "reason": "영상보안장치(DVR,NVR,IP-Cam… · 섹터 배당주 5개 중 배당률 2위 · PBR 0.56 자산가치 이하",
+      "reason": "영상보안장치(DVR,NVR,IP-Cam… · 섹터 배당주 5개 중 배당률 2위 · PBR 0.59 자산가치 이하",
       "new": false
     },
     {
@@ -86,11 +100,11 @@
       "icon": "🔒",
       "kind": "div",
       "core": true,
-      "dividend_yield": 2.82,
+      "dividend_yield": 2.39,
       "nps_stake": null,
       "nps_change": null,
       "nps_date": null,
-      "reason": "Autodesk 제품군 및 보안 · 섹터 배당주 5개 중 배당률 3위 · PBR 0.39 자산가치 이하",
+      "reason": "Autodesk 제품군 및 보안 · 섹터 배당주 5개 중 배당률 3위 · PBR 0.48 자산가치 이하",
       "new": false
     },
     {
@@ -100,25 +114,11 @@
       "icon": "🔒",
       "kind": "div",
       "core": true,
-      "dividend_yield": 1.59,
+      "dividend_yield": 1.77,
       "nps_stake": null,
       "nps_change": null,
       "nps_date": null,
       "reason": "통합보안관리솔루션 · 섹터 배당주 5개 중 배당률 4위",
-      "new": false
-    },
-    {
-      "code": "170790",
-      "name": "파이오링크",
-      "sector": "보안",
-      "icon": "🔒",
-      "kind": "div",
-      "core": false,
-      "dividend_yield": 1.85,
-      "nps_stake": null,
-      "nps_change": null,
-      "nps_date": null,
-      "reason": "보안스위치 · 섹터 배당주 5개 중 배당률 5위",
       "new": false
     }
   ],
@@ -130,6 +130,10 @@
     "067920": "이글루",
     "170790": "파이오링크"
   },
-  "dropped": [],
-  "dropped_names": []
+  "dropped": [
+    "170790"
+  ],
+  "dropped_names": [
+    "파이오링크"
+  ]
 }
