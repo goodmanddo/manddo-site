@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-28T08:10:03",
+  "generated_at": "2026-12-28T10:10:16",
   "period_start": "2026-04-18",
   "period_end": "2026-12-27",
   "days": 250,
-  "total_value": 8661814,
-  "cash": 4815445,
+  "total_value": 8661063,
+  "cash": 4815285,
   "cash_weight": 55.6,
-  "bot_return": -14.07,
-  "btc_return": -41.0,
-  "defense_pp": 26.9,
-  "defense_on": false,
+  "bot_return": -14.08,
+  "btc_return": -40.9,
+  "defense_pp": 26.8,
+  "defense_on": true,
   "coins": [
     {
       "code": "KRW-BTC",
       "name": "비트코인",
       "balance": 0.02099999,
-      "value": 1394798,
+      "value": 1396457,
       "weight": 16.1,
-      "price": 66419000.0,
-      "trend_pct": -41.0,
-      "market_status": "🚀 강한 상승",
-      "grid_percent": 2.5,
+      "price": 66498000.0,
+      "trend_pct": -40.9,
+      "market_status": "📈 상승 추세",
+      "grid_percent": 1.8,
       "defense_mode": false
     },
     {
       "code": "KRW-ETH",
       "name": "이더리움",
       "balance": 0.59918549,
-      "value": 1275067,
+      "value": 1276265,
       "weight": 14.7,
-      "price": 2128000.0,
-      "trend_pct": -38.9,
-      "market_status": "🚀 강한 상승",
-      "grid_percent": 2.5,
+      "price": 2130000.0,
+      "trend_pct": -38.8,
+      "market_status": "📈 상승 추세",
+      "grid_percent": 1.8,
       "defense_mode": false
     },
     {
       "code": "KRW-XRP",
       "name": "리플",
-      "balance": 1099.53630408,
-      "value": 1176504,
-      "weight": 13.6,
-      "price": 1070.0,
-      "trend_pct": -49.7,
-      "market_status": "📈 상승 추세",
-      "grid_percent": 1.8,
-      "defense_mode": false
+      "balance": 1099.39532663,
+      "value": 1173055,
+      "weight": 13.5,
+      "price": 1067.0,
+      "trend_pct": -49.8,
+      "market_status": "🛡️ 방어 모드",
+      "grid_percent": 3.0,
+      "defense_mode": true
     }
   ],
   "series": [
@@ -1301,8 +1301,8 @@
     },
     {
       "date": "2026-12-28",
-      "bot": 83.97,
-      "btc_hold": 59.05
+      "bot": 83.96,
+      "btc_hold": 59.12
     }
   ]
 }
