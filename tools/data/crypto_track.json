@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-28T16:10:09",
+  "generated_at": "2026-12-28T18:10:07",
   "period_start": "2026-04-18",
   "period_end": "2026-12-27",
   "days": 250,
-  "total_value": 8566155,
-  "cash": 4764952,
-  "cash_weight": 55.6,
-  "bot_return": -15.03,
+  "total_value": 8551069,
+  "cash": 5498840,
+  "cash_weight": 64.3,
+  "bot_return": -15.18,
   "btc_return": -42.3,
-  "defense_pp": 27.3,
+  "defense_pp": 27.1,
   "defense_on": true,
   "coins": [
     {
-      "code": "KRW-ETH",
-      "name": "이더리움",
-      "balance": 0.69918549,
-      "value": 1449412,
-      "weight": 16.9,
-      "price": 2073000.0,
-      "trend_pct": -40.5,
-      "market_status": "🌊 고변동성",
-      "grid_percent": 2.0,
-      "defense_mode": false
-    },
-    {
       "code": "KRW-BTC",
       "name": "비트코인",
-      "balance": 0.02099999,
-      "value": 1362521,
-      "weight": 15.9,
-      "price": 64882000.0,
+      "balance": 0.01599999,
+      "value": 1038287,
+      "weight": 12.1,
+      "price": 64893000.0,
       "trend_pct": -42.3,
-      "market_status": "🌊 고변동성",
-      "grid_percent": 2.0,
-      "defense_mode": false
+      "market_status": "🛡️ 방어 모드",
+      "grid_percent": 3.0,
+      "defense_mode": true
+    },
+    {
+      "code": "KRW-ETH",
+      "name": "이더리움",
+      "balance": 0.49918549,
+      "value": 1031317,
+      "weight": 12.1,
+      "price": 2066000.0,
+      "trend_pct": -40.7,
+      "market_status": "🛡️ 방어 모드",
+      "grid_percent": 3.0,
+      "defense_mode": true
     },
     {
       "code": "KRW-XRP",
       "name": "리플",
       "balance": 949.39532663,
-      "value": 989270,
+      "value": 982624,
       "weight": 11.5,
-      "price": 1042.0,
-      "trend_pct": -51.0,
+      "price": 1035.0,
+      "trend_pct": -51.3,
       "market_status": "🛡️ 방어 모드",
       "grid_percent": 3.0,
       "defense_mode": true
@@ -1301,8 +1301,8 @@
     },
     {
       "date": "2026-12-28",
-      "bot": 83.04,
-      "btc_hold": 57.68
+      "bot": 82.89,
+      "btc_hold": 57.69
     }
   ]
 }
