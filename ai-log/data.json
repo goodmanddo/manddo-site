@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "start_date": "2026-05-03",
   "cumulative_return": -20.42,
   "week_return": 0.0,
@@ -13,38 +13,7 @@
   "ai_commentary": "오늘은 신규 매매 없이 포지션 유지 전략. 시작 이후 누적 -20.4%.",
   "new_buys": [],
   "exits": [],
-  "weekly_losses": [
-    {
-      "name": "KODEX 반도체",
-      "slug": "",
-      "return_pct": -4.42,
-      "lesson": "손절 규칙을 지킨 건 맞지만, 진입 시점 재검토 필요."
-    },
-    {
-      "name": "한미반도체",
-      "slug": "",
-      "return_pct": -7.82,
-      "lesson": "손절 규칙을 지킨 건 맞지만, 진입 시점 재검토 필요."
-    },
-    {
-      "name": "DB하이텍",
-      "slug": "",
-      "return_pct": -3.43,
-      "lesson": "손절 규칙을 지킨 건 맞지만, 진입 시점 재검토 필요."
-    },
-    {
-      "name": "SK하이닉스",
-      "slug": "",
-      "return_pct": -3.67,
-      "lesson": "손절 규칙을 지킨 건 맞지만, 진입 시점 재검토 필요."
-    },
-    {
-      "name": "아이빔테크놀로지",
-      "slug": "",
-      "return_pct": -9.37,
-      "lesson": "손절 규칙을 지킨 건 맞지만, 진입 시점 재검토 필요."
-    }
-  ],
+  "weekly_losses": [],
   "holdings": [
     {
       "name": "모아라이프플러스",
@@ -136,6 +105,10 @@
     },
     {
       "date": "2026-12-25",
+      "cumulative_return": -20.42
+    },
+    {
+      "date": "2026-12-28",
       "cumulative_return": -20.42
     }
   ]
