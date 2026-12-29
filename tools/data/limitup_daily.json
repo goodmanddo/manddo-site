@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T20:05:10",
+  "updated_at": "2026-12-29T09:10:12",
   "start": "2026-10-26",
   "total": {
-    "days": 17,
-    "avg": 0.6,
-    "win": 5,
-    "cum": -1.2,
+    "days": 18,
+    "avg": 0.69,
+    "win": 6,
+    "cum": 1.03,
     "fill_rate": 21.5
   },
   "days": [
@@ -14,7 +14,8 @@
       "limitup": 4,
       "ordered": 3,
       "filled": 1,
-      "status": "보유중"
+      "status": "완료",
+      "ret": 2.25
     },
     {
       "date": "2026-12-24",
