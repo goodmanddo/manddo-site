@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "start_date": "2026-05-03",
-  "cumulative_return": -20.36,
-  "week_return": 0.07,
-  "day_return": 0.07,
+  "cumulative_return": -20.33,
+  "week_return": 0.11,
+  "day_return": 0.04,
   "today_realized_avg": 0.0,
   "today_trade_count": 0,
   "today_win_count": 0,
   "today_loss_count": 0,
   "win_rate": 38,
   "total_trades": 150,
-  "ai_commentary": "오늘은 신규 매매 없이 포지션 유지 전략. 시작 이후 누적 -20.4%.",
+  "ai_commentary": "오늘은 신규 매매 없이 포지션 유지 전략. 시작 이후 누적 -20.3%.",
   "new_buys": [],
   "exits": [],
   "weekly_losses": [],
@@ -106,6 +106,10 @@
     {
       "date": "2026-12-29",
       "cumulative_return": -20.36
+    },
+    {
+      "date": "2026-12-30",
+      "cumulative_return": -20.33
     }
   ]
 }
